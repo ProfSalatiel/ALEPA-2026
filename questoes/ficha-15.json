@@ -1,0 +1,340 @@
+[
+  {
+    "id": "15-001",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "LINDB",
+    "tags": [
+      "números",
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei de Introdução às Normas do Direito Brasileiro, salvo disposição contrária, a lei começa a vigorar em todo o país:",
+    "alternativas": {
+      "A": "na data de sua publicação.",
+      "B": "30 dias depois de oficialmente publicada.",
+      "C": "45 dias depois de oficialmente publicada.",
+      "D": "90 dias depois de oficialmente publicada.",
+      "E": "3 meses depois de oficialmente publicada."
+    },
+    "correta": "C",
+    "explicacao": "LINDB, art. 1º: 45 dias no Brasil. Os 3 meses valem para os Estados estrangeiros, quando admitida a obrigatoriedade da lei brasileira lá.",
+    "artigo": "LINDB, art. 1º"
+  },
+  {
+    "id": "15-002",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "LINDB",
+    "tags": [
+      "pegadinha",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A Lei A foi revogada pela Lei B. Posteriormente, a Lei C revogou a Lei B, sem nada dispor sobre a Lei A. Nesse caso:",
+    "alternativas": {
+      "A": "a Lei A não se restaura, pois não há repristinação automática.",
+      "B": "a Lei A volta a vigorar automaticamente.",
+      "C": "a Lei A volta a vigorar após 45 dias.",
+      "D": "a Lei A volta a vigorar somente nos Estados estrangeiros.",
+      "E": "a Lei C é nula, por ter revogado lei revogadora."
+    },
+    "correta": "A",
+    "explicacao": "LINDB, art. 2º, § 3º: salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência. Só volta se a Lei C disser expressamente.",
+    "artigo": "LINDB, art. 2º, § 3º"
+  },
+  {
+    "id": "15-003",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Pessoa natural",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "De acordo com o Código Civil, em sua redação atual, são absolutamente incapazes de exercer pessoalmente os atos da vida civil:",
+    "alternativas": {
+      "A": "os maiores de 16 e menores de 18 anos.",
+      "B": "os pródigos.",
+      "C": "os que, por causa transitória ou permanente, não puderem exprimir sua vontade.",
+      "D": "os ébrios habituais e os viciados em tóxico.",
+      "E": "os menores de 16 anos."
+    },
+    "correta": "E",
+    "explicacao": "CC, art. 3º: só os menores de 16 anos. As demais alternativas são casos de incapacidade RELATIVA (art. 4º).",
+    "artigo": "CC, arts. 3º e 4º"
+  },
+  {
+    "id": "15-004",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Pessoa natural",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A emancipação concedida pelos pais ao filho menor:",
+    "alternativas": {
+      "A": "depende de homologação judicial.",
+      "B": "exige que o menor tenha 16 anos completos e é feita por instrumento público, independentemente de homologação judicial.",
+      "C": "pode ser concedida a partir dos 14 anos.",
+      "D": "só é possível por sentença do juiz, ouvido o tutor.",
+      "E": "só produz efeitos após o casamento do menor."
+    },
+    "correta": "B",
+    "explicacao": "CC, art. 5º, parágrafo único, I: concessão dos pais por instrumento público, independentemente de homologação judicial, se o menor tiver 16 anos completos. Sentença do juiz, ouvido o tutor, é para o menor sob tutela.",
+    "artigo": "CC, art. 5º"
+  },
+  {
+    "id": "15-005",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Bens públicos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um terreno do Estado do Pará, sem qualquer destinação específica, integrante de seu patrimônio como objeto de direito pessoal ou real, é classificado como bem:",
+    "alternativas": {
+      "A": "de uso comum do povo, inalienável.",
+      "B": "dominical, podendo ser alienado, observadas as exigências da lei.",
+      "C": "de uso especial, inalienável.",
+      "D": "particular, sujeito a usucapião.",
+      "E": "dominical, sujeito a usucapião após 10 anos."
+    },
+    "correta": "B",
+    "explicacao": "CC, arts. 99 e 101: dominicais podem ser alienados, observada a lei. Art. 102: nenhum bem público está sujeito a usucapião.",
+    "artigo": "CC, arts. 99 a 102"
+  },
+  {
+    "id": "15-006",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Negócio jurídico",
+    "tags": [
+      "comparação",
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considere os negócios jurídicos: I. celebrado por menor de 15 anos; II. celebrado por menor de 17 anos não assistido; III. celebrado sob coação; IV. simulado. São, respectivamente:",
+    "alternativas": {
+      "A": "anulável, nulo, nulo e anulável.",
+      "B": "nulo, nulo, anulável e anulável.",
+      "C": "anulável, anulável, nulo e nulo.",
+      "D": "nulo, anulável, anulável e nulo.",
+      "E": "nulo, anulável, nulo e anulável."
+    },
+    "correta": "D",
+    "explicacao": "Absolutamente incapaz (menor de 16) = nulo (art. 166). Relativamente incapaz = anulável (art. 171). Coação é vício = anulável. Simulação = nulo (art. 167).",
+    "artigo": "CC, arts. 166, 167 e 171"
+  },
+  {
+    "id": "15-007",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Negócio jurídico",
+    "tags": [
+      "prazo",
+      "números"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O prazo para pleitear a anulação de negócio jurídico celebrado sob coação é de:",
+    "alternativas": {
+      "A": "4 anos, decadencial, contado do dia em que ela cessar.",
+      "B": "2 anos, prescricional, contado do dia do negócio.",
+      "C": "3 anos, prescricional, contado do dia em que ela cessar.",
+      "D": "10 anos, decadencial, contado do dia do negócio.",
+      "E": "4 anos, prescricional, contado do dia do negócio."
+    },
+    "correta": "A",
+    "explicacao": "CC, art. 178, I: 4 anos de decadência; na coação, do dia em que cessar. No erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia do negócio.",
+    "artigo": "CC, art. 178"
+  },
+  {
+    "id": "15-008",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Prescrição",
+    "tags": [
+      "números",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pedro sofreu dano em acidente causado por culpa de Paulo e pretende ajuizar ação de reparação civil. Pelo Código Civil, a pretensão prescreve em:",
+    "alternativas": {
+      "A": "1 ano.",
+      "B": "2 anos.",
+      "C": "5 anos.",
+      "D": "3 anos.",
+      "E": "10 anos."
+    },
+    "correta": "D",
+    "explicacao": "CC, art. 206, § 3º, V: 3 anos para a reparação civil. 10 anos é o prazo geral (art. 205), usado só quando a lei não fixar prazo menor.",
+    "artigo": "CC, arts. 205 e 206"
+  },
+  {
+    "id": "15-009",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Prescrição e decadência",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre prescrição e decadência, é correto afirmar:",
+    "alternativas": {
+      "A": "a prescrição atinge o próprio direito e a decadência, a pretensão.",
+      "B": "a decadência legal deve ser conhecida de ofício pelo juiz.",
+      "C": "o juiz deve conhecer de ofício da decadência convencional.",
+      "D": "é válida a renúncia à decadência fixada em lei.",
+      "E": "não corre a prescrição contra os relativamente incapazes."
+    },
+    "correta": "B",
+    "explicacao": "CC, art. 210: o juiz conhece de ofício da decadência legal. Art. 209: é nula a renúncia à decadência legal. Art. 211: a convencional não pode ser suprida pelo juiz. Art. 198: a prescrição não corre contra os ABSOLUTAMENTE incapazes. Prescrição mata a pretensão; decadência, o direito.",
+    "artigo": "CC, arts. 189 e 207 a 211"
+  },
+  {
+    "id": "15-010",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Responsabilidade civil",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Código Civil, o empregador responde pelos atos de seus empregados, no exercício do trabalho que lhes competir:",
+    "alternativas": {
+      "A": "apenas se provada sua culpa na escolha do empregado.",
+      "B": "apenas se o empregado for insolvente.",
+      "C": "ainda que não haja culpa de sua parte.",
+      "D": "somente nos casos de dolo do empregado.",
+      "E": "de forma subsidiária ao Estado."
+    },
+    "correta": "C",
+    "explicacao": "CC, arts. 932, III, e 933: as pessoas do art. 932 respondem ainda que não haja culpa de sua parte (responsabilidade objetiva).",
+    "artigo": "CC, arts. 932 e 933"
+  },
+  {
+    "id": "15-011",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "CDC",
+    "tags": [
+      "regra-exceção",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Código de Defesa do Consumidor, a responsabilidade pelo fato do serviço é, em regra, objetiva. Constitui exceção, apurada mediante verificação de culpa, a responsabilidade:",
+    "alternativas": {
+      "A": "do fabricante.",
+      "B": "do importador.",
+      "C": "do construtor.",
+      "D": "pessoal dos profissionais liberais.",
+      "E": "do comerciante."
+    },
+    "correta": "D",
+    "explicacao": "CDC, art. 14, § 4º: a responsabilidade pessoal dos profissionais liberais é apurada mediante verificação de culpa.",
+    "artigo": "CDC, arts. 12 e 14"
+  },
+  {
+    "id": "15-012",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "CDC",
+    "tags": [
+      "números",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O consumidor que adquiriu uma geladeira com vício aparente tem, para reclamar, prazo decadencial de:",
+    "alternativas": {
+      "A": "7 dias.",
+      "B": "30 dias.",
+      "C": "90 dias.",
+      "D": "180 dias.",
+      "E": "5 anos."
+    },
+    "correta": "C",
+    "explicacao": "CDC, art. 26, II: 90 dias para produto durável; 30 dias para não durável. 5 anos é a prescrição por fato do produto (art. 27); 7 dias é o arrependimento (art. 49).",
+    "artigo": "CDC, art. 26"
+  },
+  {
+    "id": "15-013",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "CDC",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O consumidor pode desistir do contrato, no prazo de 7 dias, quando a contratação ocorrer:",
+    "alternativas": {
+      "A": "fora do estabelecimento comercial, especialmente por telefone ou a domicílio.",
+      "B": "em qualquer hipótese, inclusive dentro da loja.",
+      "C": "apenas quando o produto apresentar vício.",
+      "D": "somente em contratos de serviços públicos.",
+      "E": "apenas mediante autorização judicial."
+    },
+    "correta": "A",
+    "explicacao": "CDC, art. 49: arrependimento em 7 dias da assinatura ou do recebimento, fora do estabelecimento comercial. Os valores pagos são devolvidos de imediato, atualizados.",
+    "artigo": "CDC, art. 49"
+  },
+  {
+    "id": "15-014",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Estatuto da Pessoa Idosa",
+    "tags": [
+      "números",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pelo Estatuto da Pessoa Idosa, os direitos à gratuidade nos transportes coletivos públicos urbanos e à prioridade especial são assegurados, respectivamente, a partir de:",
+    "alternativas": {
+      "A": "60 e 65 anos.",
+      "B": "60 e 80 anos.",
+      "C": "65 e 70 anos.",
+      "D": "70 e 80 anos.",
+      "E": "65 e 80 anos."
+    },
+    "correta": "E",
+    "explicacao": "Art. 39: gratuidade aos maiores de 65 anos. Art. 3º, § 2º: prioridade especial aos maiores de 80. É idoso quem tem 60 anos ou mais (art. 1º).",
+    "artigo": "Lei 10.741/2003, arts. 1º, 3º e 39"
+  },
+  {
+    "id": "15-015",
+    "ficha": "15",
+    "bloco": "Específicos",
+    "assunto": "Estatuto da Pessoa Idosa",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a prioridade na tramitação de processos prevista no Estatuto da Pessoa Idosa, é correto afirmar:",
+    "alternativas": {
+      "A": "aplica-se apenas em primeira instância.",
+      "B": "exige idade mínima de 65 anos.",
+      "C": "cessa com a morte da pessoa idosa, sem exceção.",
+      "D": "não se aplica à Administração Pública.",
+      "E": "estende-se, após a morte, ao cônjuge ou companheiro com mais de 60 anos."
+    },
+    "correta": "E",
+    "explicacao": "Art. 71: prioridade para quem tem 60 anos ou mais, em qualquer instância; não cessa com a morte, estende-se ao cônjuge ou companheiro com mais de 60; vale também na Administração Pública.",
+    "artigo": "Lei 10.741/2003, art. 71"
+  }
+]

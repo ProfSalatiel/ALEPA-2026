@@ -666,5 +666,336 @@
     "correta": "E",
     "explicacao": "Com porcentagem, o verbo concorda com o número ou com o especificador. \"78%\" é plural, e o especificador (\"dos indivíduos\") também.",
     "artigo": "Ficha 11, item 6"
+  },
+  {
+    "id": "11-031",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Porquês",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa em que o emprego da forma do \"porquê\" está de acordo com a norma-padrão.",
+    "alternativas": {
+      "A": "Não entendi porque a sessão foi adiada.",
+      "B": "Os deputados não votaram, por quê?",
+      "C": "Ninguém explicou o por quê do atraso.",
+      "D": "Ele faltou por que estava doente.",
+      "E": "Por quê a reunião foi cancelada?"
+    },
+    "correta": "B",
+    "explicacao": "No fim da frase, \"por quê\" com acento. A: pergunta indireta (= por qual motivo) pede \"por que\". C: substantivo pede \"porquê\". D: explicação pede \"porque\". E: pergunta no início pede \"por que\".",
+    "artigo": "Ficha 11, item 3"
+  },
+  {
+    "id": "11-032",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Porquês",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Este é o caminho por que passam os barcos\", a forma \"por que\" equivale a:",
+    "alternativas": {
+      "A": "por qual motivo.",
+      "B": "pois.",
+      "C": "pelo qual.",
+      "D": "o motivo.",
+      "E": "para que."
+    },
+    "correta": "C",
+    "explicacao": "\"Por que\" separado também equivale a \"pelo qual\" (preposição + pronome relativo).",
+    "artigo": "Ficha 11, item 3"
+  },
+  {
+    "id": "11-033",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Acentuação",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "De acordo com o Acordo Ortográfico de 2009, todas as palavras estão corretamente grafadas em:",
+    "alternativas": {
+      "A": "idéia, vôo, herói.",
+      "B": "assembléia, enjoo, papéis.",
+      "C": "ideia, voo, heroico.",
+      "D": "jibóia, leem, céu.",
+      "E": "heróico, crêem, baú."
+    },
+    "correta": "C",
+    "explicacao": "Sem acento: ditongos abertos ÉI e ÓI em paroxítonas (ideia, assembleia, heroico, jiboia) e hiatos OO e EE (voo, enjoo, leem, creem). Continuam com acento herói, papéis e céu (oxítonas e monossílabos).",
+    "artigo": "Ficha 11, item 2"
+  },
+  {
+    "id": "11-034",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Hífen",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Está correta a grafia de todas as palavras em:",
+    "alternativas": {
+      "A": "micro-ondas, autoestima, antirrábico.",
+      "B": "microondas, auto-estima, anti-rábico.",
+      "C": "micro-ondas, auto-estima, contra-senso.",
+      "D": "microondas, autoestima, contrassenso.",
+      "E": "micro-ondas, extra-oficial, antirrábico."
+    },
+    "correta": "A",
+    "explicacao": "Vogal igual: hífen (micro-ondas). Vogal diferente: junto (autoestima, extraoficial). Prefixo + R ou S: dobra (antirrábico, contrassenso).",
+    "artigo": "Ficha 11, item 2"
+  },
+  {
+    "id": "11-035",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Parônimos",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa em que a palavra destacada está empregada adequadamente.",
+    "alternativas": {
+      "A": "O deputado foi preso em fragrante.",
+      "B": "A Mesa decidiu RETIFICAR a ata, corrigindo o nome do relator.",
+      "C": "O juiz expediu o mandato de prisão.",
+      "D": "O servidor infligiu o regimento ao faltar à sessão.",
+      "E": "O jurista iminente proferiu a palestra."
+    },
+    "correta": "B",
+    "explicacao": "Retificar = corrigir. Em flagrante (não fragrante, perfumado); mandado (ordem judicial); infringir (violar); eminente (importante).",
+    "artigo": "Ficha 11, item 5"
+  },
+  {
+    "id": "11-036",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Homônimos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Preenchem corretamente as lacunas de \"A ____ solene foi aberta; o ____ demográfico do IBGE foi apresentado; a Câmara decidiu ____ o mandato do vereador\":",
+    "alternativas": {
+      "A": "seção, senso, caçar.",
+      "B": "cessão, censo, cassar.",
+      "C": "sessão, senso, caçar.",
+      "D": "seção, censo, cassar.",
+      "E": "sessão, censo, cassar."
+    },
+    "correta": "E",
+    "explicacao": "Sessão (reunião); censo (recenseamento); cassar (anular). Seção é divisão; cessão é ato de ceder; senso é juízo; caçar é perseguir animais.",
+    "artigo": "Ficha 11, item 5"
+  },
+  {
+    "id": "11-037",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Semântica",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Em \"Os moradores compraram uma rabeta. A embarcação foi entregue ontem\", o termo \"embarcação\" retoma \"rabeta\" como seu:",
+    "alternativas": {
+      "A": "hiperônimo.",
+      "B": "hipônimo.",
+      "C": "antônimo.",
+      "D": "parônimo.",
+      "E": "homônimo."
+    },
+    "correta": "A",
+    "explicacao": "Hiperônimo é o termo de sentido geral (embarcação) que retoma o específico (rabeta, hipônimo). É recurso de coesão.",
+    "artigo": "Ficha 11, item 5"
+  },
+  {
+    "id": "11-038",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"A maré suspirou quando a lua apareceu\", há:",
+    "alternativas": {
+      "A": "metonímia.",
+      "B": "eufemismo.",
+      "C": "catacrese.",
+      "D": "prosopopeia.",
+      "E": "antítese."
+    },
+    "correta": "D",
+    "explicacao": "Prosopopeia: dar ações humanas a seres não humanos (a maré \"suspira\").",
+    "artigo": "Ficha 11, item 13"
+  },
+  {
+    "id": "11-039",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Li Dalcídio Jurandir durante as férias\", a figura de linguagem é:",
+    "alternativas": {
+      "A": "metáfora.",
+      "B": "metonímia.",
+      "C": "hipérbole.",
+      "D": "sinestesia.",
+      "E": "ironia."
+    },
+    "correta": "B",
+    "explicacao": "Metonímia: troca de um termo por outro relacionado (o autor pela obra).",
+    "artigo": "Ficha 11, item 13"
+  },
+  {
+    "id": "11-040",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Associe e assinale a alternativa correta: \"Ele partiu ontem\" (no sentido de morreu); \"Chorei um rio\"; \"voz doce\".",
+    "alternativas": {
+      "A": "Eufemismo, metáfora e prosopopeia.",
+      "B": "Ironia, hipérbole e metonímia.",
+      "C": "Eufemismo, hipérbole e catacrese.",
+      "D": "Metonímia, hipérbole e sinestesia.",
+      "E": "Eufemismo, hipérbole e sinestesia."
+    },
+    "correta": "E",
+    "explicacao": "Eufemismo (suavização), hipérbole (exagero) e sinestesia (mistura de sentidos: audição e paladar).",
+    "artigo": "Ficha 11, item 13"
+  },
+  {
+    "id": "11-041",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Discurso direto e indireto",
+    "tags": [
+      "reescrita"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Transpondo para o discurso indireto a frase \"O presidente afirmou: 'Amanhã votaremos o projeto aqui'\", obtém-se, de acordo com a norma-padrão:",
+    "alternativas": {
+      "A": "O presidente afirmou que amanhã votaremos o projeto aqui.",
+      "B": "O presidente afirmou que amanhã votariam o projeto lá.",
+      "C": "O presidente afirmou que no dia seguinte votarão o projeto aqui.",
+      "D": "O presidente afirmou que no dia seguinte votariam o projeto ali.",
+      "E": "O presidente afirmou que na véspera votariam o projeto ali."
+    },
+    "correta": "D",
+    "explicacao": "Futuro do presente (votaremos) vira futuro do pretérito (votariam); amanhã vira no dia seguinte; aqui vira ali/lá; 1ª pessoa vira 3ª.",
+    "artigo": "Ficha 11, item 10"
+  },
+  {
+    "id": "11-042",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Discurso direto e indireto",
+    "tags": [
+      "reescrita"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A secretária disse ao servidor: \"Vá à sala do presidente\". No discurso indireto, a forma correta é:",
+    "alternativas": {
+      "A": "A secretária disse ao servidor que vai à sala do presidente.",
+      "B": "A secretária disse ao servidor que ia à sala do presidente.",
+      "C": "A secretária disse ao servidor que irá à sala do presidente.",
+      "D": "A secretária disse ao servidor que fosse à sala do presidente.",
+      "E": "A secretária disse ao servidor que foi à sala do presidente."
+    },
+    "correta": "D",
+    "explicacao": "Imperativo (vá) vira pretérito imperfeito do subjuntivo (que fosse).",
+    "artigo": "Ficha 11, item 10"
+  },
+  {
+    "id": "11-043",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Colocação pronominal",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Está de acordo com a norma-padrão a colocação do pronome em:",
+    "alternativas": {
+      "A": "Me informaram o resultado da votação.",
+      "B": "Não informaram-me o resultado.",
+      "C": "Far-se-á a leitura da ata na próxima sessão.",
+      "D": "Quem informou-lhe o resultado?",
+      "E": "Os servidores que dedicaram-se ao projeto foram elogiados."
+    },
+    "correta": "C",
+    "explicacao": "Mesóclise com futuro do presente sem palavra atrativa. A: não se inicia frase com oblíquo átono. B, D e E: negação, pronome interrogativo e pronome relativo atraem o pronome (próclise).",
+    "artigo": "Ficha 11, item 8"
+  },
+  {
+    "id": "11-044",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Pontuação",
+    "tags": [
+      "reescrita",
+      "interpretação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere: I. \"Os servidores que fizeram o curso foram promovidos.\" II. \"Os servidores, que fizeram o curso, foram promovidos.\" É correto afirmar:",
+    "alternativas": {
+      "A": "em I, todos os servidores foram promovidos.",
+      "B": "as duas frases têm o mesmo sentido.",
+      "C": "em II, a oração adjetiva é restritiva.",
+      "D": "em I, a oração é explicativa e as vírgulas são facultativas.",
+      "E": "em II, entende-se que todos os servidores fizeram o curso e foram promovidos."
+    },
+    "correta": "E",
+    "explicacao": "Com vírgulas, a oração é explicativa: todos fizeram o curso. Sem vírgulas, restritiva: só os que fizeram o curso foram promovidos.",
+    "artigo": "Ficha 11, item 9"
+  },
+  {
+    "id": "11-045",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Conjunções e reescrita",
+    "tags": [
+      "reescrita"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sem alteração de sentido, \"Embora o prazo fosse curto, a comissão concluiu o relatório\" pode ser reescrita como:",
+    "alternativas": {
+      "A": "Ainda que o prazo fosse curto, a comissão concluiu o relatório.",
+      "B": "Porque o prazo era curto, a comissão concluiu o relatório.",
+      "C": "Como o prazo era curto, a comissão concluiu o relatório.",
+      "D": "O prazo era curto, portanto a comissão concluiu o relatório.",
+      "E": "Se o prazo fosse curto, a comissão concluiria o relatório."
+    },
+    "correta": "A",
+    "explicacao": "Embora = ainda que = conquanto (concessivas). Porque e como iniciam causa; portanto é conclusiva; se é condicional.",
+    "artigo": "Ficha 11, itens 11 e 12"
   }
 ]

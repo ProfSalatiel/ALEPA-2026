@@ -1,0 +1,338 @@
+[
+  {
+    "id": "17-001",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Normas fundamentais",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o CPC, o juiz não pode decidir, em grau algum de jurisdição, com base em fundamento a respeito do qual não se tenha dado às partes oportunidade de se manifestar:",
+    "alternativas": {
+      "A": "salvo quando se tratar de matéria que deva decidir de ofício.",
+      "B": "ainda que se trate de matéria sobre a qual deva decidir de ofício.",
+      "C": "salvo nos tribunais superiores.",
+      "D": "apenas nas ações de família.",
+      "E": "salvo se houver urgência."
+    },
+    "correta": "B",
+    "explicacao": "CPC, art. 10 (vedação da decisão surpresa): ainda que se trate de matéria sobre a qual deva decidir de ofício.",
+    "artigo": "CPC, art. 10"
+  },
+  {
+    "id": "17-002",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Normas fundamentais",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O CPC estabelece que não se proferirá decisão contra uma das partes sem que ela seja previamente ouvida. Essa regra NÃO se aplica:",
+    "alternativas": {
+      "A": "à sentença de mérito no procedimento comum.",
+      "B": "ao julgamento da apelação.",
+      "C": "à tutela provisória de urgência.",
+      "D": "à decisão sobre prescrição.",
+      "E": "à tutela da evidência fundada em abuso do direito de defesa."
+    },
+    "correta": "C",
+    "explicacao": "CPC, art. 9º, parágrafo único: exceções são a tutela de urgência, a tutela da evidência do art. 311, II e III, e a decisão do art. 701 (monitória). A evidência por abuso do direito de defesa é o inciso I, que não está na exceção.",
+    "artigo": "CPC, arts. 9º e 311"
+  },
+  {
+    "id": "17-003",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Prazos",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Na contagem de prazo processual em dias, estabelecido por lei ou pelo juiz, o CPC determina que se computem:",
+    "alternativas": {
+      "A": "os dias corridos, incluindo sábados, domingos e feriados.",
+      "B": "os dias corridos, excluídos apenas os feriados nacionais.",
+      "C": "somente os dias úteis, regra aplicável também aos prazos de direito material.",
+      "D": "os dias corridos, salvo no recesso de fim de ano.",
+      "E": "somente os dias úteis, regra aplicável apenas aos prazos processuais."
+    },
+    "correta": "E",
+    "explicacao": "CPC, art. 219: só dias úteis, e o parágrafo único limita a regra aos prazos processuais.",
+    "artigo": "CPC, art. 219"
+  },
+  {
+    "id": "17-004",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Prazos",
+    "tags": [
+      "pegadinha",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Têm prazo em dobro para todas as suas manifestações processuais, a partir da intimação pessoal:",
+    "alternativas": {
+      "A": "as empresas públicas e as sociedades de economia mista.",
+      "B": "a União, os Estados, o DF, os Municípios e suas autarquias e fundações de direito público.",
+      "C": "apenas a União e suas autarquias.",
+      "D": "os litisconsortes com o mesmo advogado.",
+      "E": "as partes beneficiárias da gratuidade da justiça."
+    },
+    "correta": "B",
+    "explicacao": "CPC, art. 183. Empresa pública e sociedade de economia mista não estão no rol. Litisconsortes só têm dobra com procuradores de escritórios distintos e em autos físicos (art. 229).",
+    "artigo": "CPC, arts. 183 e 229"
+  },
+  {
+    "id": "17-005",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Prazos",
+    "tags": [
+      "datas"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pelo CPC, suspende-se o curso do prazo processual nos dias compreendidos entre:",
+    "alternativas": {
+      "A": "20 de dezembro e 20 de janeiro, inclusive.",
+      "B": "20 de dezembro e 6 de janeiro, inclusive.",
+      "C": "1º de dezembro e 31 de janeiro.",
+      "D": "24 de dezembro e 2 de janeiro.",
+      "E": "15 de dezembro e 15 de janeiro, inclusive."
+    },
+    "correta": "A",
+    "explicacao": "CPC, art. 220: de 20 de dezembro a 20 de janeiro, inclusive. Juízes, MP, Defensoria e servidores continuam trabalhando, mas não há audiências nem sessões.",
+    "artigo": "CPC, art. 220"
+  },
+  {
+    "id": "17-006",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Tutela provisória",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A tutela da evidência, nos termos do CPC:",
+    "alternativas": {
+      "A": "exige a demonstração de perigo de dano.",
+      "B": "só pode ser concedida após a sentença.",
+      "C": "pode ser concedida liminarmente em todas as suas hipóteses.",
+      "D": "é concedida independentemente da demonstração de perigo de dano ou de risco ao resultado útil do processo.",
+      "E": "é espécie de tutela cautelar."
+    },
+    "correta": "D",
+    "explicacao": "CPC, art. 311: independe de perigo de dano. Liminar só nos incisos II e III (parágrafo único). A cautelar é espécie da tutela de urgência (art. 294).",
+    "artigo": "CPC, arts. 294 e 311"
+  },
+  {
+    "id": "17-007",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Tutela provisória",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A tutela de urgência de natureza antecipada:",
+    "alternativas": {
+      "A": "não será concedida quando houver perigo de irreversibilidade dos efeitos da decisão.",
+      "B": "dispensa a probabilidade do direito.",
+      "C": "não pode ser concedida liminarmente.",
+      "D": "não pode ser revogada depois de concedida.",
+      "E": "exige sempre caução, mesmo da parte hipossuficiente."
+    },
+    "correta": "A",
+    "explicacao": "CPC, art. 300, § 3º. Exige probabilidade do direito e perigo de dano (caput), pode ser liminar (§ 2º), a caução é dispensável ao hipossuficiente (§ 1º) e pode ser revogada a qualquer tempo (art. 296).",
+    "artigo": "CPC, arts. 296 e 300"
+  },
+  {
+    "id": "17-008",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Procedimento comum",
+    "tags": [
+      "prazo",
+      "números"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Não sendo caso de improcedência liminar, o juiz designará audiência de conciliação ou de mediação com antecedência mínima de:",
+    "alternativas": {
+      "A": "15 dias, devendo o réu ser citado com pelo menos 10 dias de antecedência.",
+      "B": "20 dias, devendo o réu ser citado com pelo menos 15 dias de antecedência.",
+      "C": "30 dias, devendo o réu ser citado com pelo menos 15 dias de antecedência.",
+      "D": "60 dias, devendo o réu ser citado com pelo menos 30 dias de antecedência.",
+      "E": "30 dias, devendo o réu ser citado com pelo menos 20 dias de antecedência."
+    },
+    "correta": "E",
+    "explicacao": "CPC, art. 334: 30 dias de antecedência para a audiência e citação do réu com pelo menos 20 dias. A contestação é de 15 dias (art. 335).",
+    "artigo": "CPC, arts. 334 e 335"
+  },
+  {
+    "id": "17-009",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Sentença",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Haverá resolução de mérito quando o juiz:",
+    "alternativas": {
+      "A": "homologar a desistência da ação.",
+      "B": "reconhecer a ausência de interesse processual.",
+      "C": "homologar a renúncia à pretensão formulada na ação.",
+      "D": "acolher a alegação de convenção de arbitragem.",
+      "E": "indeferir a petição inicial."
+    },
+    "correta": "C",
+    "explicacao": "CPC, art. 487, III, \"c\": renúncia à pretensão = com mérito. Desistência, falta de interesse, arbitragem e indeferimento da inicial = sem mérito (art. 485).",
+    "artigo": "CPC, arts. 485 e 487"
+  },
+  {
+    "id": "17-010",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Sentença",
+    "tags": [
+      "números"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Não se aplica a remessa necessária quando a condenação ou o proveito econômico obtido na causa for de valor certo e líquido inferior a 100 salários mínimos, em sentença proferida contra:",
+    "alternativas": {
+      "A": "a União.",
+      "B": "Estado-membro.",
+      "C": "o Distrito Federal.",
+      "D": "Município que não seja capital de Estado.",
+      "E": "autarquia federal."
+    },
+    "correta": "D",
+    "explicacao": "CPC, art. 496, § 3º: 1.000 salários mínimos (União e suas autarquias e fundações); 500 (Estados, DF e capitais); 100 (demais Municípios).",
+    "artigo": "CPC, art. 496"
+  },
+  {
+    "id": "17-011",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Recursos",
+    "tags": [
+      "prazo",
+      "regra-exceção"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo o CPC, o prazo para interpor os recursos e para respondê-los é de 15 dias, excetuados:",
+    "alternativas": {
+      "A": "os embargos de declaração.",
+      "B": "a apelação.",
+      "C": "o agravo de instrumento.",
+      "D": "o agravo interno.",
+      "E": "o recurso especial."
+    },
+    "correta": "A",
+    "explicacao": "CPC, art. 1.003, § 5º. Embargos de declaração: 5 dias (art. 1.023).",
+    "artigo": "CPC, arts. 1.003 e 1.023"
+  },
+  {
+    "id": "17-012",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Recursos",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Os embargos de declaração:",
+    "alternativas": {
+      "A": "têm efeito suspensivo e suspendem o prazo para outros recursos.",
+      "B": "não têm efeito suspensivo e interrompem o prazo para a interposição de recurso.",
+      "C": "são cabíveis apenas contra sentenças.",
+      "D": "devem ser opostos em 15 dias, com preparo.",
+      "E": "não admitem multa, ainda que protelatórios."
+    },
+    "correta": "B",
+    "explicacao": "CPC, art. 1.026: sem efeito suspensivo; interrompem o prazo. Art. 1.022: contra qualquer decisão. Art. 1.023: 5 dias, sem preparo. Protelatórios: multa de até 2% (até 10% na reiteração).",
+    "artigo": "CPC, arts. 1.022, 1.023 e 1.026"
+  },
+  {
+    "id": "17-013",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Recursos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Contra decisão proferida pelo relator, no tribunal, cabe:",
+    "alternativas": {
+      "A": "apelação.",
+      "B": "agravo de instrumento.",
+      "C": "recurso ordinário.",
+      "D": "agravo interno, para o respectivo órgão colegiado.",
+      "E": "embargos de divergência."
+    },
+    "correta": "D",
+    "explicacao": "CPC, art. 1.021. Apelação: contra sentença (art. 1.009). Agravo de instrumento: interlocutórias do art. 1.015.",
+    "artigo": "CPC, art. 1.021"
+  },
+  {
+    "id": "17-014",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Inquilinato",
+    "tags": [
+      "números",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na locação residencial ajustada por escrito e por prazo igual ou superior a 30 meses, findo o prazo, se o locatário continuar no imóvel por mais de 30 dias sem oposição do locador, a locação se prorroga por prazo indeterminado e o locador poderá denunciar o contrato:",
+    "alternativas": {
+      "A": "somente nas hipóteses do art. 9º.",
+      "B": "após 5 anos de vigência ininterrupta.",
+      "C": "a qualquer tempo, concedido o prazo de 90 dias para desocupação.",
+      "D": "somente para uso próprio.",
+      "E": "a qualquer tempo, concedido o prazo de 30 dias para desocupação."
+    },
+    "correta": "E",
+    "explicacao": "Lei 8.245, art. 46, § 2º: denúncia a qualquer tempo com 30 dias para desocupar. 90 dias é o prazo do adquirente do imóvel (art. 8º). As hipóteses restritas são do art. 47 (contratos de menos de 30 meses).",
+    "artigo": "Lei 8.245/1991, arts. 46 e 47"
+  },
+  {
+    "id": "17-015",
+    "ficha": "17",
+    "bloco": "Específicos",
+    "assunto": "Inquilinato",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "De acordo com a Lei do Inquilinato:",
+    "alternativas": {
+      "A": "o locador pode exigir, no mesmo contrato, caução e fiança, para maior segurança.",
+      "B": "a locação de vagas autônomas de garagem é regida pela Lei do Inquilinato.",
+      "C": "a sublocação depende de consentimento prévio e escrito do locador, não se presumindo pela simples demora em se opor.",
+      "D": "durante o prazo estipulado, o locador pode reaver o imóvel pagando multa proporcional.",
+      "E": "o contrato de locação por 5 anos depende de vênia conjugal."
+    },
+    "correta": "C",
+    "explicacao": "Art. 13 e § 1º. Mais de uma garantia é nula (art. 37, parágrafo único); garagem segue o Código Civil (art. 1º); o locador NÃO pode reaver o imóvel durante o prazo (art. 4º); vênia conjugal só a partir de 10 anos (art. 3º).",
+    "artigo": "Lei 8.245/1991, arts. 1º, 3º, 4º, 13 e 37"
+  }
+]

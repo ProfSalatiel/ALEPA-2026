@@ -409,7 +409,8 @@ const FICHAS = [
   ["04","Constituição do Pará"],["05","Improbidade e Anticorrupção"],["06","Constitucional"],
   ["07A","Administrativo I"],["07B","Administrativo II"],["08","Financeiro e Orçamento"],
   ["09","Secretaria, Arquivo e Redação Oficial"],["10","Assédio, Seg. da Informação, LGPD e Ética"],
-  ["11","Português"],["12","Raciocínio Lógico"],["13","Informática"],["14","Direitos Humanos"]];
+  ["11","Português"],["12","Raciocínio Lógico"],["13","Informática"],["14","Direitos Humanos"],
+  ["15","Civil, CDC e Pessoa Idosa"],["16","Previdenciário"],["17","Processo Civil e Inquilinato"]];
 const NOME = Object.fromEntries(FICHAS);
 const Q = BANCO.questoes || [];
 const QI = Object.fromEntries(Q.map(q => [q.id, q]));
@@ -936,7 +937,7 @@ function agrupar(fn) {
 }
 
 /* ---------- pegadinhas ---------- */
-const NOMETAG = { "pará-x-cf": "Pará x CF", "regimento-x-ce": "Regimento x Constituição do Pará", "pará-x-federal": "Lei do Pará x lei federal", "dias-úteis-x-corridos": "Dias úteis x corridos", "quórum": "Quórum", "fração": "Frações", "prazo": "Prazos", "competência": "Quem é competente", "iniciativa": "Quem pode propor", "lei-antiga-x-nova": "Lei antiga x lei nova", "conceito": "Conceitos", "cálculo": "Contas", "valores": "Valores e multas", "sanções": "Sanções", "pegadinha-absoluta": "Palavras absolutas (sempre, nunca, basta)", "pegadinha": "Pegadinhas clássicas", "comparação": "Comparações (x)", "números": "Números para decorar", "interpretação": "Interpretação de texto", "regra-exceção": "Regra e exceção", "remédios": "Remédios constitucionais", "atalho": "Atalhos de teclado", "datas": "Datas" };
+const NOMETAG = { "pará-x-cf": "Pará x CF", "regimento-x-ce": "Regimento x Constituição do Pará", "pará-x-federal": "Lei do Pará x lei federal", "dias-úteis-x-corridos": "Dias úteis x corridos", "quórum": "Quórum", "fração": "Frações", "prazo": "Prazos", "competência": "Quem é competente", "iniciativa": "Quem pode propor", "lei-antiga-x-nova": "Lei antiga x lei nova", "conceito": "Conceitos", "cálculo": "Contas", "valores": "Valores e multas", "sanções": "Sanções", "pegadinha-absoluta": "Palavras absolutas (sempre, nunca, basta)", "pegadinha": "Pegadinhas clássicas", "comparação": "Comparações (x)", "números": "Números para decorar", "interpretação": "Interpretação de texto", "regra-exceção": "Regra e exceção", "remédios": "Remédios constitucionais", "atalho": "Atalhos de teclado", "datas": "Datas", "reescrita": "Reescrita de frases" };
 function renderPegadinhas() {
   const cont = {};
   for (const q of Q) if (ativa(q)) for (const t of q.tags) cont[t] = (cont[t] || 0) + 1;

@@ -339,5 +339,116 @@
     "correta": "D",
     "explicacao": "PAR: instaurado e julgado pela autoridade máxima do órgão ou entidade; comissão de 2 ou mais servidores estáveis; 180 dias, prorrogável; defesa em 30 dias (C errada). A letra A mistura o PAD da Lei 5.810 (comissão de 3 estáveis, 60 dias). No Executivo federal a CGU tem competência CONCORRENTE, não exclusiva, e não para todos os entes (E errada).",
     "artigo": "Lei 12.846/2013 (PAR)"
+  },
+  {
+    "id": "05-016",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Decreto 11.129 - programa de integridade",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Decreto 11.129/2022, o programa de integridade consiste no conjunto de mecanismos e procedimentos internos de integridade, auditoria, incentivo à denúncia de irregularidades e aplicação efetiva de códigos de ética e de conduta, com o objetivo de:",
+    "alternativas": {
+      "A": "substituir a responsabilidade objetiva da empresa pela subjetiva.",
+      "B": "prevenir, detectar e remediar desvios, fraudes, irregularidades e atos lesivos, além de fomentar a cultura de integridade.",
+      "C": "isentar a empresa da multa administrativa.",
+      "D": "dispensar a reparação integral do dano.",
+      "E": "permitir a celebração automática de acordo de leniência."
+    },
+    "correta": "B",
+    "explicacao": "O programa serve para prevenir, detectar e remediar desvios e atos lesivos e fomentar a cultura de integridade. Ele pode reduzir a multa, mas não isenta, não muda a responsabilidade objetiva nem dispensa a reparação.",
+    "artigo": "Ficha 05, item 10 (Decreto 11.129/2022)"
+  },
+  {
+    "id": "05-017",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Decreto 11.129 - parâmetros",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "NÃO é parâmetro de avaliação do programa de integridade, conforme o Decreto 11.129/2022:",
+    "alternativas": {
+      "A": "o comprometimento da alta direção.",
+      "B": "os treinamentos periódicos.",
+      "C": "os canais de denúncia com proteção ao denunciante de boa-fé.",
+      "D": "a existência de código de ética apenas formal, sem aplicação efetiva.",
+      "E": "a diligência na contratação de terceiros."
+    },
+    "correta": "D",
+    "explicacao": "O decreto exige aplicação EFETIVA dos códigos; programa só no papel não conta. Os demais são parâmetros listados (alta direção, treinamentos, canal de denúncia, diligência com terceiros, análise de riscos, monitoramento).",
+    "artigo": "Ficha 05, item 10 (Decreto 11.129/2022)"
+  },
+  {
+    "id": "05-018",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Decreto 11.129 - cálculo da multa",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "No cálculo da multa previsto no Decreto 11.129/2022, constitui fator que REDUZ o valor (atenuante):",
+    "alternativas": {
+      "A": "a continuidade dos atos lesivos no tempo.",
+      "B": "a tolerância ou ciência da alta direção.",
+      "C": "o elevado valor dos contratos envolvidos.",
+      "D": "a ausência de colaboração com a investigação.",
+      "E": "a existência de programa de integridade efetivo."
+    },
+    "correta": "E",
+    "explicacao": "Atenuantes: não consumação, ressarcimento, colaboração, programa de integridade efetivo, comunicação espontânea. Continuidade, tolerância da direção e valor dos contratos são agravantes.",
+    "artigo": "Ficha 05, item 10 (Decreto 11.129/2022)"
+  },
+  {
+    "id": "05-019",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Decreto 11.129 - objeto",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O Decreto 11.129/2022:",
+    "alternativas": {
+      "A": "regulamenta a Lei 12.846/2013 no âmbito do Poder Executivo federal, tratando do PAR, do cálculo da multa, do acordo de leniência e do programa de integridade.",
+      "B": "regulamenta a Lei de Improbidade Administrativa.",
+      "C": "revogou a Lei 12.846/2013.",
+      "D": "aplica-se exclusivamente aos Estados e Municípios.",
+      "E": "trata apenas do Cadastro Nacional de Empresas Punidas."
+    },
+    "correta": "A",
+    "explicacao": "É o regulamento da Lei Anticorrupção no Executivo federal: PAR, multa, leniência e programa de integridade.",
+    "artigo": "Ficha 05, item 10 (Decreto 11.129/2022)"
+  },
+  {
+    "id": "05-020",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Decreto 11.129 - programa de integridade",
+    "tags": [
+      "pegadinha",
+      "interpretação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Uma empresa investigada por fraude em licitação comprova que possuía código de ética impresso e arquivado, mas sem treinamentos, canal de denúncia ou monitoramento. À luz da Lei 12.846/2013 e do Decreto 11.129/2022:",
+    "alternativas": {
+      "A": "a empresa fica isenta da multa.",
+      "B": "a empresa terá a responsabilidade afastada, por ausência de culpa.",
+      "C": "o programa, por não funcionar de fato, não deve ser considerado como atenuante.",
+      "D": "a multa será reduzida em 2/3 automaticamente.",
+      "E": "a existência do código impede a instauração do PAR."
+    },
+    "correta": "C",
+    "explicacao": "Só programa de integridade EFETIVO atenua a multa. A responsabilidade da empresa é objetiva, e a redução de até 2/3 é benefício da leniência, não do programa.",
+    "artigo": "Ficha 05, item 10 (Decreto 11.129/2022)"
   }
 ]

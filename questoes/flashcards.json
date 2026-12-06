@@ -677,5 +677,138 @@
   "frente": "Marcos históricos",
   "verso": "1215 Magna Carta; 1789 Declaração francesa; 1917/1919 México e Weimar; 1948 DUDH; 1993 Viena.",
   "artigo": "Ficha 14"
+ },
+ {
+  "id": "F15-01",
+  "ficha": "15",
+  "frente": "LINDB: vigência",
+  "verso": "45 dias no Brasil; 3 meses no exterior. Não há repristinação automática.",
+  "artigo": "LINDB, arts. 1º e 2º"
+ },
+ {
+  "id": "F15-02",
+  "ficha": "15",
+  "frente": "Absolutamente incapaz",
+  "verso": "Só o menor de 16. Quem não pode exprimir a vontade é relativamente incapaz.",
+  "artigo": "CC, arts. 3º e 4º"
+ },
+ {
+  "id": "F15-03",
+  "ficha": "15",
+  "frente": "Nulo x anulável",
+  "verso": "Absolutamente incapaz e simulação: nulo. Relativamente incapaz e vícios (erro, dolo, coação...): anulável, em 4 anos.",
+  "artigo": "CC, arts. 166, 167, 171 e 178"
+ },
+ {
+  "id": "F15-04",
+  "ficha": "15",
+  "frente": "Prescrição: geral x reparação civil",
+  "verso": "Geral 10 anos; reparação civil 3 anos; dívida líquida e profissional liberal 5 anos.",
+  "artigo": "CC, arts. 205 e 206"
+ },
+ {
+  "id": "F15-05",
+  "ficha": "15",
+  "frente": "CDC: 7, 30, 90 dias e 5 anos",
+  "verso": "7 arrependimento; 30 vício em não durável; 90 vício em durável; 5 anos fato do produto.",
+  "artigo": "CDC, arts. 26, 27 e 49"
+ },
+ {
+  "id": "F15-06",
+  "ficha": "15",
+  "frente": "Estatuto da Pessoa Idosa: 60, 65, 80",
+  "verso": "60 é idoso e prioridade processual; 65 transporte gratuito e benefício; 80 prioridade especial.",
+  "artigo": "Lei 10.741/2003"
+ },
+ {
+  "id": "F16-01",
+  "ficha": "16",
+  "frente": "Seguridade: quem é contributiva?",
+  "verso": "Só a previdência. Saúde é universal; assistência a quem necessitar.",
+  "artigo": "CF, arts. 194 a 203"
+ },
+ {
+  "id": "F16-02",
+  "ficha": "16",
+  "frente": "Gestão da seguridade",
+  "verso": "Quadripartite: trabalhadores, empregadores, aposentados e Governo.",
+  "artigo": "CF, art. 194, VII"
+ },
+ {
+  "id": "F16-03",
+  "ficha": "16",
+  "frente": "Contribuição social: anterioridade",
+  "verso": "Só 90 dias (nonagesimal); não espera o exercício seguinte.",
+  "artigo": "CF, art. 195, § 6º"
+ },
+ {
+  "id": "F16-04",
+  "ficha": "16",
+  "frente": "RGPS pós-EC 103",
+  "verso": "Mulher 62 anos e 15 de contribuição; homem 65 e 20. Rural: 55/60.",
+  "artigo": "EC 103, art. 19; CF, art. 201, § 7º"
+ },
+ {
+  "id": "F16-05",
+  "ficha": "16",
+  "frente": "Pensão por morte (EC 103)",
+  "verso": "50% + 10 pontos por dependente, até 100%. Cota não reverte, salvo 5 ou mais.",
+  "artigo": "EC 103, art. 23"
+ },
+ {
+  "id": "F16-06",
+  "ficha": "16",
+  "frente": "Carência",
+  "verso": "12 incapacidade; 180 aposentadorias; 10 maternidade (CI, especial, facultativa); 24 reclusão; pensão zero.",
+  "artigo": "Lei 8.213, arts. 25 e 26"
+ },
+ {
+  "id": "F16-07",
+  "ficha": "16",
+  "frente": "Comissionado puro",
+  "verso": "Vai para o RGPS, não para o regime próprio.",
+  "artigo": "CF, art. 40, § 13"
+ },
+ {
+  "id": "F17-01",
+  "ficha": "17",
+  "frente": "Prazos processuais",
+  "verso": "Só dias úteis; suspensos de 20/12 a 20/01.",
+  "artigo": "CPC, arts. 219 e 220"
+ },
+ {
+  "id": "F17-02",
+  "ficha": "17",
+  "frente": "Prazo em dobro",
+  "verso": "Fazenda (com autarquias e fundações de direito público), MP, Defensoria; litisconsortes com escritórios distintos, só em autos físicos.",
+  "artigo": "CPC, arts. 180, 183, 186 e 229"
+ },
+ {
+  "id": "F17-03",
+  "ficha": "17",
+  "frente": "Urgência x evidência",
+  "verso": "Urgência: probabilidade + perigo. Evidência: sem perigo; liminar só nos incisos II e III.",
+  "artigo": "CPC, arts. 300 e 311"
+ },
+ {
+  "id": "F17-04",
+  "ficha": "17",
+  "frente": "Recursos: prazos",
+  "verso": "Todos 15 dias; embargos de declaração 5 dias, que interrompem o prazo.",
+  "artigo": "CPC, arts. 1.003, 1.023 e 1.026"
+ },
+ {
+  "id": "F17-05",
+  "ficha": "17",
+  "frente": "Desistência x renúncia",
+  "verso": "Desistência da ação: sem mérito. Renúncia à pretensão: com mérito.",
+  "artigo": "CPC, arts. 485 e 487"
+ },
+ {
+  "id": "F17-06",
+  "ficha": "17",
+  "frente": "Inquilinato: números",
+  "verso": "10 anos vênia conjugal; 30 meses denúncia vazia; 90 dias comprador; renovatória 5 anos de contrato e 3 no ramo.",
+  "artigo": "Lei 8.245/1991"
  }
 ]

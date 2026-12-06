@@ -1,0 +1,338 @@
+[
+  {
+    "id": "16-001",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Seguridade social",
+    "tags": [
+      "pegadinha",
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Nos termos da Constituição Federal, entre as áreas que compõem a seguridade social, exige contribuição do beneficiário apenas:",
+    "alternativas": {
+      "A": "a saúde.",
+      "B": "a previdência social.",
+      "C": "a assistência social.",
+      "D": "a saúde e a assistência social.",
+      "E": "a saúde, a previdência e a assistência social."
+    },
+    "correta": "B",
+    "explicacao": "Só a previdência é contributiva (CF, art. 201). Saúde é direito de todos (art. 196) e assistência é prestada a quem dela necessitar, independentemente de contribuição (art. 203).",
+    "artigo": "CF, arts. 194, 196, 201 e 203"
+  },
+  {
+    "id": "16-002",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Seguridade social",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Constituição, a administração da seguridade social tem caráter democrático e descentralizado, mediante gestão:",
+    "alternativas": {
+      "A": "tripartite, com trabalhadores, empregadores e Governo.",
+      "B": "bipartite, com Governo e sociedade civil.",
+      "C": "paritária, com Governo e aposentados.",
+      "D": "quadripartite, com trabalhadores, empregadores, aposentados e Governo.",
+      "E": "unipessoal, a cargo do Ministro da Previdência."
+    },
+    "correta": "D",
+    "explicacao": "CF, art. 194, parágrafo único, VII: gestão quadripartite, incluindo os aposentados.",
+    "artigo": "CF, art. 194, parágrafo único, VII"
+  },
+  {
+    "id": "16-003",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Custeio",
+    "tags": [
+      "prazo",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "As contribuições sociais destinadas à seguridade social, instituídas ou modificadas por lei, podem ser exigidas:",
+    "alternativas": {
+      "A": "após decorridos 90 dias da publicação da lei, não se lhes aplicando a anterioridade do exercício financeiro.",
+      "B": "apenas no exercício financeiro seguinte ao da publicação da lei.",
+      "C": "no exercício seguinte e após 90 dias da publicação da lei.",
+      "D": "imediatamente após a publicação da lei.",
+      "E": "após 45 dias da publicação da lei."
+    },
+    "correta": "A",
+    "explicacao": "CF, art. 195, § 6º: só após 90 dias da publicação, sem aplicação do art. 150, III, \"b\" (anterioridade de exercício).",
+    "artigo": "CF, art. 195, § 6º"
+  },
+  {
+    "id": "16-004",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Custeio",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Dispõe a Constituição que nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido:",
+    "alternativas": {
+      "A": "sem lei complementar.",
+      "B": "sem aprovação do Conselho Nacional de Previdência.",
+      "C": "sem plebiscito.",
+      "D": "sem prévia autorização do Senado Federal.",
+      "E": "sem a correspondente fonte de custeio total."
+    },
+    "correta": "E",
+    "explicacao": "CF, art. 195, § 5º: regra da contrapartida (precedência do custeio).",
+    "artigo": "CF, art. 195, § 5º"
+  },
+  {
+    "id": "16-005",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "RGPS",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Servidor público titular de cargo efetivo, vinculado a regime próprio de previdência, deseja contribuir também para o Regime Geral como segurado facultativo. Pela Constituição, isso é:",
+    "alternativas": {
+      "A": "permitido, desde que haja compensação financeira.",
+      "B": "permitido, se o regime próprio não tiver previdência complementar.",
+      "C": "vedado.",
+      "D": "permitido apenas após 10 anos no serviço público.",
+      "E": "permitido, mediante opção expressa."
+    },
+    "correta": "C",
+    "explicacao": "CF, art. 201, § 5º: é vedada a filiação ao RGPS, como facultativo, de pessoa participante de regime próprio.",
+    "artigo": "CF, art. 201, § 5º"
+  },
+  {
+    "id": "16-006",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "EC 103/2019",
+    "tags": [
+      "números",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pela regra da EC 103/2019 para o segurado que se filiou ao RGPS após sua entrada em vigor, a aposentadoria exige, para homem e mulher, respectivamente:",
+    "alternativas": {
+      "A": "65 anos e 20 anos de contribuição; 62 anos e 15 anos de contribuição.",
+      "B": "65 anos e 15 anos de contribuição; 60 anos e 15 anos de contribuição.",
+      "C": "60 anos e 20 anos de contribuição; 55 anos e 15 anos de contribuição.",
+      "D": "65 anos e 25 anos de contribuição; 62 anos e 25 anos de contribuição.",
+      "E": "62 anos e 20 anos de contribuição; 60 anos e 15 anos de contribuição."
+    },
+    "correta": "A",
+    "explicacao": "EC 103, art. 19: 62 anos (mulher) e 65 (homem), com 15 anos de contribuição (mulher) e 20 (homem). 60/55 é a idade do trabalhador rural (CF, art. 201, § 7º, II).",
+    "artigo": "EC 103/2019, art. 19"
+  },
+  {
+    "id": "16-007",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "EC 103/2019",
+    "tags": [
+      "cálculo"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Um segurado do RGPS faleceu deixando esposa e dois filhos menores de 21 anos, todos dependentes, sem nenhum inválido ou com deficiência. Pela EC 103/2019, a pensão por morte corresponderá a:",
+    "alternativas": {
+      "A": "50% do valor da aposentadoria.",
+      "B": "60% do valor da aposentadoria.",
+      "C": "80% do valor da aposentadoria.",
+      "D": "90% do valor da aposentadoria.",
+      "E": "100% do valor da aposentadoria."
+    },
+    "correta": "C",
+    "explicacao": "EC 103, art. 23: cota familiar de 50% + 10 pontos por dependente. 3 dependentes: 50 + 30 = 80%.",
+    "artigo": "EC 103/2019, art. 23"
+  },
+  {
+    "id": "16-008",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Regime próprio",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um cidadão ocupa, exclusivamente, cargo em comissão declarado em lei de livre nomeação e exoneração no Estado do Pará, sem vínculo efetivo. Ele está vinculado:",
+    "alternativas": {
+      "A": "ao regime próprio do Estado.",
+      "B": "ao regime de previdência complementar do Estado, obrigatoriamente.",
+      "C": "a nenhum regime previdenciário.",
+      "D": "ao regime próprio da União.",
+      "E": "ao Regime Geral de Previdência Social."
+    },
+    "correta": "E",
+    "explicacao": "CF, art. 40, § 13: ao ocupante exclusivamente de cargo em comissão, cargo temporário ou emprego público aplica-se o RGPS.",
+    "artigo": "CF, art. 40, § 13"
+  },
+  {
+    "id": "16-009",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Regime próprio",
+    "tags": [
+      "números",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pela Constituição, após a EC 103/2019, o servidor titular de cargo efetivo será aposentado compulsoriamente:",
+    "alternativas": {
+      "A": "aos 65 anos, com proventos integrais.",
+      "B": "aos 70 anos, ou aos 75 anos na forma de lei complementar, com proventos proporcionais ao tempo de contribuição.",
+      "C": "aos 75 anos, com proventos integrais.",
+      "D": "aos 70 anos, com proventos integrais.",
+      "E": "aos 62 anos se mulher e 65 se homem."
+    },
+    "correta": "B",
+    "explicacao": "CF, art. 40, § 1º, II: compulsória aos 70, ou aos 75 na forma de lei complementar, com proventos PROPORCIONAIS ao tempo de contribuição. 62/65 é a voluntária na União.",
+    "artigo": "CF, art. 40, § 1º, II"
+  },
+  {
+    "id": "16-010",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Regime próprio",
+    "tags": [
+      "números"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Pela EC 103/2019, até que lei federal disponha, o servidor público federal se aposenta voluntariamente com 62 anos (mulher) ou 65 anos (homem) e, cumulativamente:",
+    "alternativas": {
+      "A": "15 anos de contribuição e 5 anos no cargo.",
+      "B": "20 anos de contribuição e 10 anos no serviço público.",
+      "C": "30 anos de contribuição, sem outros requisitos.",
+      "D": "35 anos de contribuição e 5 anos no cargo.",
+      "E": "25 anos de contribuição, 10 anos de efetivo exercício no serviço público e 5 anos no cargo efetivo."
+    },
+    "correta": "E",
+    "explicacao": "EC 103, art. 10, § 1º, I: 25 anos de contribuição, 10 anos de serviço público e 5 no cargo efetivo.",
+    "artigo": "EC 103/2019, art. 10"
+  },
+  {
+    "id": "16-011",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Previdência complementar",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre o regime de previdência complementar dos servidores titulares de cargo efetivo, previsto no art. 40 da Constituição, é correto afirmar:",
+    "alternativas": {
+      "A": "oferece plano de benefícios somente na modalidade de contribuição definida.",
+      "B": "aplica-se automaticamente a todos os servidores, inclusive os que ingressaram antes de sua instituição.",
+      "C": "é instituído por lei de iniciativa do Poder Legislativo.",
+      "D": "permite benefício definido acima do teto do RGPS.",
+      "E": "só pode ser operado por entidade aberta."
+    },
+    "correta": "A",
+    "explicacao": "CF, art. 40, §§ 14 a 16: lei de iniciativa do Executivo; plano somente de contribuição definida; entidade fechada ou aberta; para quem entrou antes, só com prévia e expressa opção.",
+    "artigo": "CF, art. 40, §§ 14 a 16"
+  },
+  {
+    "id": "16-012",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Segurados",
+    "tags": [
+      "prazo",
+      "números"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pela Lei 8.213/1991, mantém a qualidade de segurado, independentemente de contribuições, o segurado facultativo, até:",
+    "alternativas": {
+      "A": "3 meses após a cessação das contribuições.",
+      "B": "6 meses após a cessação das contribuições.",
+      "C": "12 meses após a cessação das contribuições.",
+      "D": "24 meses após a cessação das contribuições.",
+      "E": "36 meses após a cessação das contribuições."
+    },
+    "correta": "B",
+    "explicacao": "Lei 8.213, art. 15, VI: facultativo, 6 meses. Quem deixa de exercer atividade remunerada tem 12 meses (podendo chegar a 24 e 36).",
+    "artigo": "Lei 8.213/1991, art. 15"
+  },
+  {
+    "id": "16-013",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Carência",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Nos termos da Lei 8.213/1991, independe de carência a concessão de:",
+    "alternativas": {
+      "A": "aposentadoria por idade.",
+      "B": "auxílio-reclusão.",
+      "C": "auxílio-doença decorrente de doença comum não listada.",
+      "D": "pensão por morte.",
+      "E": "salário-maternidade da contribuinte individual."
+    },
+    "correta": "D",
+    "explicacao": "Art. 26, I: pensão por morte, salário-família e auxílio-acidente independem de carência. Aposentadoria por idade: 180; auxílio-reclusão: 24; auxílio-doença comum: 12; salário-maternidade da contribuinte individual: 10 (art. 25).",
+    "artigo": "Lei 8.213/1991, arts. 25 e 26"
+  },
+  {
+    "id": "16-014",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Benefícios",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre o auxílio-acidente, é correto afirmar:",
+    "alternativas": {
+      "A": "exige carência de 12 contribuições.",
+      "B": "é devido a todos os segurados, inclusive ao contribuinte individual e ao facultativo.",
+      "C": "pode ser acumulado com qualquer aposentadoria.",
+      "D": "tem natureza indenizatória e é devido mesmo que o segurado continue recebendo salário.",
+      "E": "corresponde a 100% do salário de benefício."
+    },
+    "correta": "D",
+    "explicacao": "Art. 86: indenização, 50% do salário de benefício, não acumula com aposentadoria, e o salário não prejudica o recebimento. Art. 26: sem carência. Art. 18, § 1º: só empregado, doméstico, avulso e segurado especial.",
+    "artigo": "Lei 8.213/1991, arts. 18, 26 e 86"
+  },
+  {
+    "id": "16-015",
+    "ficha": "16",
+    "bloco": "Específicos",
+    "assunto": "Benefícios",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O auxílio-reclusão, segundo a Lei 8.213/1991, é devido aos dependentes do segurado:",
+    "alternativas": {
+      "A": "de qualquer renda, preso em qualquer regime.",
+      "B": "de baixa renda, preso em regime aberto ou semiaberto.",
+      "C": "de baixa renda, recolhido à prisão em regime fechado, cumprida a carência de 24 contribuições.",
+      "D": "que esteja recebendo aposentadoria.",
+      "E": "de baixa renda, sem exigência de carência."
+    },
+    "correta": "C",
+    "explicacao": "Art. 80: dependentes do segurado de baixa renda em regime fechado, que não receba remuneração nem benefício; carência de 24 contribuições (art. 25, IV).",
+    "artigo": "Lei 8.213/1991, arts. 25 e 80"
+  }
+]

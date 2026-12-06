@@ -332,5 +332,115 @@
     "correta": "E",
     "explicacao": "Em incidente que possa causar risco relevante, o controlador comunica à ANPD E ao titular. Quem comunica é o controlador, não o operador.",
     "artigo": "LGPD (incidente de segurança)"
+  },
+  {
+    "id": "10-016",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Ética e lei",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a relação entre ética e lei, é correto afirmar:",
+    "alternativas": {
+      "A": "tudo o que é legal é, necessariamente, ético.",
+      "B": "basta cumprir a lei para que a conduta do servidor seja ética.",
+      "C": "a lei representa o mínimo exigido, e a ética vai além dela.",
+      "D": "toda exigência ética está prevista em lei.",
+      "E": "a ética é igual em todas as culturas e épocas, tal como a moral."
+    },
+    "correta": "C",
+    "explicacao": "A lei é o mínimo; a ética vai além. Nem tudo que é legal é ético, nem toda exigência ética está na lei. Desconfie de \"basta\", \"sempre\" e \"toda\".",
+    "artigo": "Ficha 10, item 4 (Ética no serviço público)"
+  },
+  {
+    "id": "10-017",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Moralidade",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na administração pública, o ato praticado em conformidade com a lei, mas contrário à moralidade administrativa, é:",
+    "alternativas": {
+      "A": "válido, pois a legalidade basta.",
+      "B": "inválido, pois a moralidade é princípio constitucional da administração.",
+      "C": "válido, se praticado por autoridade competente.",
+      "D": "inválido apenas se houver dano ao erário.",
+      "E": "válido, desde que publicado."
+    },
+    "correta": "B",
+    "explicacao": "A moralidade é princípio constitucional (CF, art. 37): o ato legal mas imoral é inválido.",
+    "artigo": "Ficha 10, item 4 (Ética no serviço público)"
+  },
+  {
+    "id": "10-018",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Valores e princípios",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Aquilo que orienta as escolhas das pessoas, como honestidade, respeito e justiça, e que, transformado em regras de conduta, dá origem aos princípios, corresponde aos:",
+    "alternativas": {
+      "A": "costumes.",
+      "B": "deveres funcionais.",
+      "C": "direitos fundamentais.",
+      "D": "códigos disciplinares.",
+      "E": "valores."
+    },
+    "correta": "E",
+    "explicacao": "Valores orientam as escolhas; princípios são os valores transformados em regras de conduta.",
+    "artigo": "Ficha 10, item 4 (Ética no serviço público)"
+  },
+  {
+    "id": "10-019",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Ética e função pública",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um servidor deixa de atender um cidadão porque discorda de suas opiniões políticas. Considerando a ética na função pública, essa conduta:",
+    "alternativas": {
+      "A": "viola a impessoalidade, pois os valores pessoais do servidor não podem se sobrepor ao interesse público.",
+      "B": "é legítima, pois o servidor tem liberdade de consciência no exercício do cargo.",
+      "C": "é antiética apenas se ocorrer fora do horário de serviço.",
+      "D": "não tem relevância ética, por não envolver dinheiro público.",
+      "E": "é permitida, desde que o servidor informe a chefia."
+    },
+    "correta": "A",
+    "explicacao": "O servidor age em nome do Estado e para o interesse público; seus valores pessoais não podem se sobrepor a esse interesse. Impessoalidade e cortesia são deveres típicos.",
+    "artigo": "Ficha 10, item 4 (Ética no serviço público)"
+  },
+  {
+    "id": "10-020",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Ética, democracia e responsabilidade social",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Analise as afirmativas.\nI. Cidadania envolve participar, fiscalizar e exigir transparência.\nII. Responsabilidade social é agir considerando o impacto das decisões sobre a sociedade e o meio ambiente.\nIII. A conduta do servidor fora do serviço nunca afeta a imagem do serviço público.\nEstá correto o que se afirma APENAS em:",
+    "alternativas": {
+      "A": "I.",
+      "B": "II.",
+      "C": "III.",
+      "D": "I e II.",
+      "E": "II e III."
+    },
+    "correta": "D",
+    "explicacao": "I e II estão na ficha. III é falsa: a conduta fora do serviço também pode afetar a imagem do serviço público.",
+    "artigo": "Ficha 10, item 4 (Ética no serviço público)"
   }
 ]
