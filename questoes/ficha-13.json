@@ -335,5 +335,776 @@
     "correta": "E",
     "explicacao": "Streaming é reproduzir áudio ou vídeo pela internet sem baixar o arquivo inteiro; por isso o item III está errado.",
     "artigo": "E-mail, colaboração; Segurança no computador"
+  },
+  {
+    "id": "13-016",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - conceito",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A computação em nuvem pode ser definida como:",
+    "alternativas": {
+      "A": "o uso de programas instalados apenas no disco rígido do computador, sem acesso à internet.",
+      "B": "o uso, por meio da internet, de recursos computacionais como armazenamento, processamento e programas, mantidos em servidores de um provedor.",
+      "C": "um tipo de memória volátil usada pelo processador.",
+      "D": "uma rede local restrita a um único prédio.",
+      "E": "um antivírus que funciona sem servidores."
+    },
+    "correta": "B",
+    "explicacao": "Nuvem é acessar pela internet recursos que ficam em servidores do provedor, pagando em geral pelo uso.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-017",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - modelos de serviço",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O modelo de serviço em nuvem em que o usuário utiliza um programa pronto, pelo navegador ou aplicativo, sem se preocupar com instalação, servidores ou plataforma, como o Gmail e o Microsoft 365, é o:",
+    "alternativas": {
+      "A": "IaaS.",
+      "B": "PaaS.",
+      "C": "SaaS.",
+      "D": "LAN.",
+      "E": "DNS."
+    },
+    "correta": "C",
+    "explicacao": "SaaS (Software como Serviço): o software pronto. PaaS é plataforma para desenvolver; IaaS é infraestrutura (máquinas virtuais).",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-018",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - modelos de serviço",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Uma empresa contrata de um provedor máquinas virtuais, armazenamento e rede, ficando responsável por instalar e administrar o sistema operacional e os programas. Trata-se do modelo:",
+    "alternativas": {
+      "A": "SaaS.",
+      "B": "PaaS.",
+      "C": "nuvem comunitária.",
+      "D": "IaaS.",
+      "E": "intranet."
+    },
+    "correta": "D",
+    "explicacao": "IaaS (Infraestrutura como Serviço): o cliente recebe a infraestrutura \"crua\" e administra o resto. Ex.: Amazon EC2, máquinas virtuais do Azure.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-019",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - modelos de serviço",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O modelo de serviço em nuvem voltado a desenvolvedores, que oferece um ambiente pronto para criar e hospedar aplicações sem a necessidade de gerenciar os servidores, é o:",
+    "alternativas": {
+      "A": "PaaS.",
+      "B": "SaaS.",
+      "C": "IaaS.",
+      "D": "nuvem privada.",
+      "E": "streaming."
+    },
+    "correta": "A",
+    "explicacao": "PaaS (Plataforma como Serviço): ex.: Google App Engine, Heroku.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-020",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - modelos de serviço",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre os modelos de serviço em nuvem, é correto afirmar:",
+    "alternativas": {
+      "A": "no SaaS, o cliente é responsável por administrar o sistema operacional dos servidores.",
+      "B": "o IaaS é o modelo em que o cliente tem menos controle e menos responsabilidade.",
+      "C": "o Google Drive é exemplo típico de IaaS.",
+      "D": "o PaaS dispensa qualquer conhecimento de programação, sendo voltado ao usuário final.",
+      "E": "no IaaS, o cliente tem mais controle e mais responsabilidade do que no SaaS."
+    },
+    "correta": "E",
+    "explicacao": "Do mais pronto ao mais cru: SaaS > PaaS > IaaS. Quanto mais perto do IaaS, mais fica por conta do cliente. Google Drive é SaaS; PaaS é para programadores.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-021",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - características",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um site de inscrições recebe muitos acessos no último dia do prazo, e o provedor de nuvem aumenta automaticamente os recursos, reduzindo-os depois que a demanda cai. Essa característica da computação em nuvem é a:",
+    "alternativas": {
+      "A": "elasticidade rápida.",
+      "B": "serviço medido.",
+      "C": "amplo acesso pela rede.",
+      "D": "autoatendimento sob demanda.",
+      "E": "pool de recursos."
+    },
+    "correta": "A",
+    "explicacao": "Elasticidade rápida: aumentar e diminuir recursos conforme a demanda.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-022",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - características",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A característica da computação em nuvem segundo a qual o uso dos recursos é monitorado e cobrado conforme o consumo, como numa conta de luz, é o(a):",
+    "alternativas": {
+      "A": "elasticidade rápida.",
+      "B": "amplo acesso pela rede.",
+      "C": "serviço medido.",
+      "D": "pool de recursos.",
+      "E": "autoatendimento sob demanda."
+    },
+    "correta": "C",
+    "explicacao": "Serviço medido: o consumo é monitorado e cobrado.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-023",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - características",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "A característica da nuvem em que o provedor atende vários clientes com os mesmos recursos físicos, distribuídos conforme a demanda, sem que o cliente saiba exatamente onde estão os servidores, é o(a):",
+    "alternativas": {
+      "A": "serviço medido.",
+      "B": "pool de recursos.",
+      "C": "elasticidade rápida.",
+      "D": "amplo acesso pela rede.",
+      "E": "sincronização."
+    },
+    "correta": "B",
+    "explicacao": "Pool de recursos: recursos compartilhados entre clientes e alocados conforme a demanda.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-024",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - implantação",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um órgão público mantém os processos sigilosos em uma nuvem de uso exclusivo e publica seu portal da transparência em um provedor de nuvem pública. Esse arranjo caracteriza a nuvem:",
+    "alternativas": {
+      "A": "pública.",
+      "B": "privada.",
+      "C": "comunitária.",
+      "D": "híbrida.",
+      "E": "distribuída."
+    },
+    "correta": "D",
+    "explicacao": "Híbrida: combinação de dois ou mais modelos (aqui, privada + pública).",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-025",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - implantação",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a nuvem privada, é correto afirmar:",
+    "alternativas": {
+      "A": "é exclusiva de uma organização, podendo estar instalada no próprio prédio ou em um provedor.",
+      "B": "obrigatoriamente fica nas dependências físicas da organização.",
+      "C": "é compartilhada por qualquer cliente que pague pelo uso.",
+      "D": "é a combinação de nuvem pública e comunitária.",
+      "E": "não utiliza servidores."
+    },
+    "correta": "A",
+    "explicacao": "O que define a nuvem privada é o uso exclusivo, não o local.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-026",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Armazenamento em nuvem",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "São serviços de armazenamento de arquivos em nuvem:",
+    "alternativas": {
+      "A": "Moodle, Teams e Webex.",
+      "B": "Word, Excel e PowerPoint instalados.",
+      "C": "SMTP, POP3 e IMAP.",
+      "D": "Chrome, Edge e Firefox.",
+      "E": "Google Drive, OneDrive e Dropbox."
+    },
+    "correta": "E",
+    "explicacao": "Google Drive, OneDrive, Dropbox e iCloud são armazenamento em nuvem. Moodle é EAD; Teams e Webex, videoconferência; os outros são navegadores e protocolos.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-027",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Armazenamento em nuvem",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Um servidor mantém a pasta de trabalho sincronizada com o OneDrive no computador e no celular. Ele apaga por engano um arquivo no computador. Nesse caso:",
+    "alternativas": {
+      "A": "o arquivo continua intacto no celular, pois a sincronização só copia arquivos novos.",
+      "B": "a exclusão é sincronizada e o arquivo some também nos outros dispositivos, podendo ser recuperado, por um tempo, na lixeira da nuvem.",
+      "C": "o arquivo é apagado permanentemente, sem qualquer forma de recuperação.",
+      "D": "o OneDrive impede a exclusão de arquivos sincronizados.",
+      "E": "a sincronização funciona como backup, preservando uma cópia separada."
+    },
+    "correta": "B",
+    "explicacao": "Sincronizar replica também a exclusão. A lixeira e o histórico de versões ajudam, mas sincronização não é backup.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-028",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Armazenamento em nuvem",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Google Drive, ao compartilhar um documento com um colega para que ele possa apenas sugerir alterações e fazer observações, sem alterar diretamente o texto, o nível de permissão adequado é:",
+    "alternativas": {
+      "A": "leitor.",
+      "B": "proprietário.",
+      "C": "editor.",
+      "D": "comentarista.",
+      "E": "administrador do domínio."
+    },
+    "correta": "D",
+    "explicacao": "Níveis: leitor (só ver), comentarista (comentar) e editor (alterar).",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-029",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - vantagens e riscos",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "NÃO é vantagem da computação em nuvem:",
+    "alternativas": {
+      "A": "acesso aos arquivos de qualquer lugar e dispositivo.",
+      "B": "colaboração em tempo real em documentos.",
+      "C": "funcionamento pleno sem conexão com a internet.",
+      "D": "dispensa da compra de servidores próprios.",
+      "E": "rapidez para aumentar ou diminuir recursos."
+    },
+    "correta": "C",
+    "explicacao": "A nuvem depende de internet: essa é uma desvantagem. As demais são vantagens.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-030",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Nuvem - vantagens e riscos",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Analise as afirmativas sobre computação em nuvem.\nI. Os dados ficam em servidores de terceiros, o que exige atenção à privacidade e à LGPD.\nII. A computação em nuvem dispensa o uso de servidores físicos.\nIII. A indisponibilidade do provedor pode impedir o acesso aos dados.\nEstá correto o que se afirma APENAS em:",
+    "alternativas": {
+      "A": "I.",
+      "B": "II.",
+      "C": "III.",
+      "D": "I e III.",
+      "E": "II e III."
+    },
+    "correta": "D",
+    "explicacao": "II é falsa: a nuvem usa servidores (datacenters) do provedor. I e III são riscos reais.",
+    "artigo": "Ficha 13, item 11 (nuvem)"
+  },
+  {
+    "id": "13-031",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Hardware",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Sobre os dispositivos de armazenamento, é correto afirmar:",
+    "alternativas": {
+      "A": "o SSD usa memória flash, não tem partes móveis e é mais rápido que o HD.",
+      "B": "o HD é mais rápido que o SSD por usar disco magnético.",
+      "C": "a memória RAM guarda os dados mesmo com o computador desligado.",
+      "D": "a ROM é volátil e apaga ao desligar.",
+      "E": "o pen drive é dispositivo apenas de saída."
+    },
+    "correta": "A",
+    "explicacao": "SSD: flash, sem partes móveis, mais rápido. RAM é volátil; ROM não é; pen drive é de entrada e saída.",
+    "artigo": "Ficha 13, item 1"
+  },
+  {
+    "id": "13-032",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Hardware",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "São, respectivamente, periféricos de entrada, de saída e de entrada e saída:",
+    "alternativas": {
+      "A": "monitor, teclado e impressora.",
+      "B": "scanner, impressora e tela sensível ao toque.",
+      "C": "caixa de som, microfone e mouse.",
+      "D": "impressora multifuncional, webcam e monitor.",
+      "E": "teclado, mouse e microfone."
+    },
+    "correta": "B",
+    "explicacao": "Scanner (entrada), impressora (saída), tela sensível ao toque (entrada e saída).",
+    "artigo": "Ficha 13, item 1"
+  },
+  {
+    "id": "13-033",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Hardware",
+    "tags": [
+      "números"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Um byte corresponde a:",
+    "alternativas": {
+      "A": "4 bits.",
+      "B": "1.024 bits.",
+      "C": "8 bits.",
+      "D": "16 bits.",
+      "E": "1.000 bits."
+    },
+    "correta": "C",
+    "explicacao": "1 byte = 8 bits. Cada unidade seguinte (KB, MB, GB, TB) vale 1.024 da anterior.",
+    "artigo": "Ficha 13, item 1"
+  },
+  {
+    "id": "13-034",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Windows - atalhos",
+    "tags": [
+      "atalho"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "No Windows, o atalho que abre o histórico da área de transferência é:",
+    "alternativas": {
+      "A": "Win + D.",
+      "B": "Win + L.",
+      "C": "Win + E.",
+      "D": "Win + V.",
+      "E": "Win + R."
+    },
+    "correta": "D",
+    "explicacao": "Win + V: histórico da área de transferência. Win + D: área de trabalho; Win + L: bloqueia; Win + E: Explorador; Win + R: Executar.",
+    "artigo": "Ficha 13, item 2"
+  },
+  {
+    "id": "13-035",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Windows - atalhos",
+    "tags": [
+      "atalho"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Windows 10 e 11, para capturar apenas uma parte da tela, o usuário pode usar o atalho:",
+    "alternativas": {
+      "A": "Win + Shift + S.",
+      "B": "Ctrl + Shift + Esc.",
+      "C": "Alt + Tab.",
+      "D": "Win + I.",
+      "E": "Win + . (ponto)."
+    },
+    "correta": "A",
+    "explicacao": "Win + Shift + S: recorte de tela. Ctrl + Shift + Esc: Gerenciador de Tarefas; Alt + Tab: alterna janelas; Win + I: Configurações; Win + ponto: emojis.",
+    "artigo": "Ficha 13, item 2"
+  },
+  {
+    "id": "13-036",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Windows - arquivos",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Windows, ao arrastar com o mouse, sem pressionar nenhuma tecla, um arquivo de uma pasta do disco C: para um pen drive, o arquivo será:",
+    "alternativas": {
+      "A": "movido.",
+      "B": "excluído da origem e enviado à Lixeira.",
+      "C": "renomeado.",
+      "D": "compactado.",
+      "E": "copiado."
+    },
+    "correta": "E",
+    "explicacao": "Para outra unidade, arrastar copia; na mesma unidade, move. Com Ctrl copia; com Shift move.",
+    "artigo": "Ficha 13, item 2"
+  },
+  {
+    "id": "13-037",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Windows - arquivos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um usuário excluiu, com a tecla Delete, um arquivo salvo em um pen drive. Esse arquivo:",
+    "alternativas": {
+      "A": "vai para a Lixeira e pode ser restaurado.",
+      "B": "fica oculto na mesma pasta.",
+      "C": "é excluído diretamente, sem passar pela Lixeira.",
+      "D": "vai para a pasta Downloads.",
+      "E": "só é apagado ao reiniciar o computador."
+    },
+    "correta": "C",
+    "explicacao": "Arquivos apagados de pen drive, de unidades de rede ou maiores que a Lixeira são excluídos direto.",
+    "artigo": "Ficha 13, item 2"
+  },
+  {
+    "id": "13-038",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Word x Writer",
+    "tags": [
+      "atalho",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Microsoft Word em português, os atalhos Ctrl + N, Ctrl + S e Ctrl + T aplicam, respectivamente:",
+    "alternativas": {
+      "A": "novo documento, salvar e tabela.",
+      "B": "negrito, sublinhado e selecionar tudo.",
+      "C": "negrito, salvar e tachado.",
+      "D": "novo documento, sublinhado e títulos.",
+      "E": "negrito, sublinhado e tabulação."
+    },
+    "correta": "B",
+    "explicacao": "Word em português: Ctrl + N negrito, Ctrl + S sublinhado, Ctrl + T selecionar tudo. Salvar é Ctrl + B.",
+    "artigo": "Ficha 13, item 3"
+  },
+  {
+    "id": "13-039",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Word x Writer",
+    "tags": [
+      "atalho"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No LibreOffice Writer, os atalhos para salvar e para localizar são, respectivamente:",
+    "alternativas": {
+      "A": "Ctrl + B e Ctrl + L.",
+      "B": "Ctrl + S e Ctrl + L.",
+      "C": "Ctrl + B e Ctrl + F.",
+      "D": "Ctrl + S e Ctrl + F.",
+      "E": "Ctrl + G e Ctrl + F."
+    },
+    "correta": "D",
+    "explicacao": "Writer mantém os atalhos do inglês: Ctrl + S (Save) e Ctrl + F (Find). No Word em português: Ctrl + B e Ctrl + L.",
+    "artigo": "Ficha 13, item 3"
+  },
+  {
+    "id": "13-040",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Word x Writer",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O formato padrão de arquivo do LibreOffice Writer e o do Microsoft Word são, respectivamente:",
+    "alternativas": {
+      "A": ".docx e .odt.",
+      "B": ".txt e .pdf.",
+      "C": ".odp e .pptx.",
+      "D": ".ods e .xlsx.",
+      "E": ".odt e .docx."
+    },
+    "correta": "E",
+    "explicacao": "Writer: .odt. Word: .docx. Impress: .odp; Calc: .ods.",
+    "artigo": "Ficha 13, itens 3 e 5"
+  },
+  {
+    "id": "13-041",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Excel - funções",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na planilha, a coluna A tem os nomes das cidades e a coluna B, os valores gastos. Para somar apenas os valores gastos em Belém, a fórmula correta é:",
+    "alternativas": {
+      "A": "=SOMA(A1:A10;\"Belém\")",
+      "B": "=CONT.SE(A1:A10;\"Belém\")",
+      "C": "=SE(A1:A10=\"Belém\";B1:B10)",
+      "D": "=PROCV(\"Belém\";B1:B10;1;0)",
+      "E": "=SOMASE(A1:A10;\"Belém\";B1:B10)"
+    },
+    "correta": "E",
+    "explicacao": "SOMASE(intervalo do critério; critério; intervalo a somar). CONT.SE só conta.",
+    "artigo": "Ficha 13, item 4"
+  },
+  {
+    "id": "13-042",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Excel - funções",
+    "tags": [
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na célula B2 está o valor 6,5. A fórmula =SE(B2>=7;\"Aprovado\";\"Reprovado\") retornará:",
+    "alternativas": {
+      "A": "Aprovado.",
+      "B": "Reprovado.",
+      "C": "#VALOR!",
+      "D": "VERDADEIRO.",
+      "E": "6,5."
+    },
+    "correta": "B",
+    "explicacao": "6,5 não é maior ou igual a 7: o teste é falso, e o SE devolve o segundo resultado.",
+    "artigo": "Ficha 13, item 4"
+  },
+  {
+    "id": "13-043",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Excel - referências",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "A célula C1 contém a fórmula =$A$1+B1 e é copiada para a célula C2. A fórmula em C2 será:",
+    "alternativas": {
+      "A": "=$A$2+B2",
+      "B": "=$A$1+B1",
+      "C": "=$A$1+B2",
+      "D": "=A2+B2",
+      "E": "=$A$2+B1"
+    },
+    "correta": "C",
+    "explicacao": "$A$1 é absoluta e não muda; B1 é relativa e vira B2.",
+    "artigo": "Ficha 13, item 4"
+  },
+  {
+    "id": "13-044",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Excel - erros",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Excel, o erro #DIV/0! e o erro #NOME? indicam, respectivamente:",
+    "alternativas": {
+      "A": "divisão por zero e nome de função digitado errado.",
+      "B": "coluna estreita e referência inválida.",
+      "C": "valor não encontrado e divisão por zero.",
+      "D": "tipo de dado errado e célula apagada.",
+      "E": "divisão por zero e valor não encontrado."
+    },
+    "correta": "A",
+    "explicacao": "#DIV/0!: divisão por zero. #NOME?: nome de função errado. #N/D: não encontrado. #REF!: referência inválida. #VALOR!: tipo errado. ####: coluna estreita.",
+    "artigo": "Ficha 13, item 4"
+  },
+  {
+    "id": "13-045",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "PowerPoint",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No PowerPoint, o efeito aplicado na passagem de um slide para o outro e o efeito aplicado a um objeto dentro do slide são chamados, respectivamente, de:",
+    "alternativas": {
+      "A": "animação e transição.",
+      "B": "slide mestre e animação.",
+      "C": "transição e slide mestre.",
+      "D": "transição e animação.",
+      "E": "layout e transição."
+    },
+    "correta": "D",
+    "explicacao": "Transição: passagem de slide. Animação: objeto dentro do slide. Slide mestre: padrão visual de todos.",
+    "artigo": "Ficha 13, item 5"
+  },
+  {
+    "id": "13-046",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Redes",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A rede que abrange uma sala ou um prédio e a rede de longa distância, que liga países, são, respectivamente:",
+    "alternativas": {
+      "A": "MAN e LAN.",
+      "B": "LAN e WAN.",
+      "C": "WAN e MAN.",
+      "D": "LAN e MAN.",
+      "E": "intranet e extranet."
+    },
+    "correta": "B",
+    "explicacao": "LAN: local. MAN: metropolitana (cidade). WAN: longa distância; a internet é a maior.",
+    "artigo": "Ficha 13, item 6"
+  },
+  {
+    "id": "13-047",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Protocolos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O protocolo responsável por traduzir nomes de domínio, como www.alepa.pa.gov.br, para o endereço numérico dos servidores é o:",
+    "alternativas": {
+      "A": "FTP.",
+      "B": "SMTP.",
+      "C": "DNS.",
+      "D": "IMAP.",
+      "E": "HTTP."
+    },
+    "correta": "C",
+    "explicacao": "DNS traduz o nome no endereço. FTP: arquivos; SMTP: envio de e-mail; IMAP: recebimento; HTTP: páginas.",
+    "artigo": "Ficha 13, item 6"
+  },
+  {
+    "id": "13-048",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Redes",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A parte da intranet de uma organização aberta a parceiros externos autorizados, como fornecedores, é a:",
+    "alternativas": {
+      "A": "internet.",
+      "B": "LAN.",
+      "C": "WAN.",
+      "D": "nuvem pública.",
+      "E": "extranet."
+    },
+    "correta": "E",
+    "explicacao": "Extranet: parte da intranet aberta a parceiros autorizados.",
+    "artigo": "Ficha 13, item 6"
+  },
+  {
+    "id": "13-049",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Navegadores",
+    "tags": [
+      "atalho"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Nos navegadores Chrome, Edge e Firefox, o atalho que reabre a última aba fechada é:",
+    "alternativas": {
+      "A": "Ctrl + T.",
+      "B": "Ctrl + W.",
+      "C": "Ctrl + Shift + N.",
+      "D": "Ctrl + H.",
+      "E": "Ctrl + Shift + T."
+    },
+    "correta": "E",
+    "explicacao": "Ctrl + Shift + T reabre. Ctrl + T: nova aba; Ctrl + W: fecha; Ctrl + Shift + N: anônima (Chrome e Edge); Ctrl + H: histórico.",
+    "artigo": "Ficha 13, item 7"
+  },
+  {
+    "id": "13-050",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "E-mail",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um servidor envia um e-mail com o chefe no campo Para, um colega no Cc e a diretora no Cco. É correto afirmar:",
+    "alternativas": {
+      "A": "o chefe e o colega não veem que a diretora recebeu a mensagem.",
+      "B": "a diretora não vê quem está nos campos Para e Cc.",
+      "C": "o colega não sabe que o chefe recebeu a mensagem.",
+      "D": "todos veem que a diretora recebeu a mensagem.",
+      "E": "se o chefe clicar em Responder a todos, a diretora receberá a resposta."
+    },
+    "correta": "A",
+    "explicacao": "Cco é cópia oculta: os outros não veem quem está nela, e o Responder a todos não a inclui. Quem está em Cco vê o Para e o Cc.",
+    "artigo": "Ficha 13, item 8"
   }
 ]

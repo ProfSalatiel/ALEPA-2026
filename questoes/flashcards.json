@@ -658,6 +658,34 @@
   "artigo": "Ficha 13"
  },
  {
+  "id": "F13-06",
+  "ficha": "13",
+  "frente": "SaaS x PaaS x IaaS",
+  "verso": "SaaS: usa o software pronto (Gmail, Microsoft 365). PaaS: plataforma para programar. IaaS: máquinas virtuais, o cliente administra.",
+  "artigo": "Ficha 13, item 11"
+ },
+ {
+  "id": "F13-07",
+  "ficha": "13",
+  "frente": "Nuvem: pública, privada, comunitária, híbrida",
+  "verso": "Pública: aberta a todos. Privada: uso exclusivo (pode estar no provedor). Comunitária: grupo com interesse comum. Híbrida: combinação.",
+  "artigo": "Ficha 13, item 11"
+ },
+ {
+  "id": "F13-08",
+  "ficha": "13",
+  "frente": "5 características da nuvem (NIST)",
+  "verso": "Autoatendimento sob demanda, amplo acesso pela rede, pool de recursos, elasticidade rápida, serviço medido.",
+  "artigo": "Ficha 13, item 11"
+ },
+ {
+  "id": "F13-09",
+  "ficha": "13",
+  "frente": "Sincronização é backup?",
+  "verso": "Não. Apagar ou corromper num dispositivo replica para os outros.",
+  "artigo": "Ficha 13, item 11"
+ },
+ {
   "id": "F14-01",
   "ficha": "14",
   "frente": "Dimensões e o lema francês",
