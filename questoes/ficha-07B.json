@@ -335,5 +335,341 @@
     "correta": "B",
     "explicacao": "Na omissão específica, quando o Estado tem dever especial de guarda (preso na cadeia, aluno dentro da escola pública), a responsabilidade é objetiva. A omissão genérica é que é, em regra, subjetiva (A). O risco integral fica para casos excepcionais, como dano nuclear e ambiental (D). Pela dupla garantia (STF, Tema 940), a vítima processa o Estado, não o agente, que responde depois em ação de regresso se houver dolo ou culpa (E).",
     "artigo": "CF, art. 37, § 6º"
+  },
+  {
+    "id": "07B-016",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Agentes públicos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Jurados e mesários eleitorais são classificados como:",
+    "alternativas": {
+      "A": "agentes políticos.",
+      "B": "servidores estatutários.",
+      "C": "empregados públicos.",
+      "D": "particulares em colaboração (honoríficos).",
+      "E": "servidores temporários."
+    },
+    "correta": "D",
+    "explicacao": "Particulares em colaboração: honoríficos (jurados, mesários), delegados (concessionários, tabeliães), credenciados e gestores de negócio.",
+    "artigo": "Agentes públicos"
+  },
+  {
+    "id": "07B-017",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - provimento e vacância",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 5.810/1994, são simultaneamente formas de provimento e de vacância:",
+    "alternativas": {
+      "A": "nomeação, exoneração e demissão.",
+      "B": "promoção, readaptação e transferência.",
+      "C": "reintegração, reversão e aproveitamento.",
+      "D": "aposentadoria, falecimento e destituição.",
+      "E": "recondução, remoção e redistribuição."
+    },
+    "correta": "B",
+    "explicacao": "Promoção, readaptação e transferência aparecem nas duas listas: o servidor sai de um cargo e entra em outro. Remoção e redistribuição não são provimento nem vacância.",
+    "artigo": "Lei 5.810/94, arts. 5º e 58"
+  },
+  {
+    "id": "07B-018",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - estágio probatório",
+    "tags": [
+      "prazo",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na Lei 5.810/1994, o estágio probatório:",
+    "alternativas": {
+      "A": "dura 2 anos, conforme o art. 67.",
+      "B": "dura 18 meses.",
+      "C": "dura 3 anos, e a avaliação é homologada ao fim do período.",
+      "D": "dura 3 anos, e a avaliação é homologada 4 meses antes do fim do período.",
+      "E": "não existe para cargos de nível superior."
+    },
+    "correta": "D",
+    "explicacao": "Art. 32: 3 anos; fatores assiduidade, disciplina, iniciativa, produtividade e responsabilidade; homologação 4 meses antes do fim. O art. 67 ainda fala em 2 anos (texto antigo): na prova, responda 3, salvo transcrição literal.",
+    "artigo": "Lei 5.810/94, art. 32"
+  },
+  {
+    "id": "07B-019",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - movimentação",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O deslocamento do servidor com o respectivo cargo para outro órgão do mesmo Poder, sempre de ofício, para ajustar o quadro, denomina-se:",
+    "alternativas": {
+      "A": "remoção.",
+      "B": "transferência.",
+      "C": "readaptação.",
+      "D": "recondução.",
+      "E": "redistribuição."
+    },
+    "correta": "E",
+    "explicacao": "Redistribuição: o cargo vai junto para outro órgão do mesmo Poder, de ofício. Remoção: mesmo cargo, mesmo Poder e órgão, outra unidade ou setor.",
+    "artigo": "Lei 5.810/94, arts. 49 e 50"
+  },
+  {
+    "id": "07B-020",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - vantagens",
+    "tags": [
+      "números",
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pela Lei 5.810/1994, o adicional por tempo de serviço é de:",
+    "alternativas": {
+      "A": "5% a cada triênio, até o máximo de 60%, de forma automática.",
+      "B": "10% a cada quinquênio, até o máximo de 50%.",
+      "C": "5% a cada triênio, até o máximo de 35%, mediante requerimento.",
+      "D": "1% ao ano, sem limite.",
+      "E": "5% a cada biênio, até o máximo de 60%."
+    },
+    "correta": "A",
+    "explicacao": "5% aos 3 anos, a cada triênio, até 60% (12 triênios), automático, sem requerimento.",
+    "artigo": "Lei 5.810/94, art. 131"
+  },
+  {
+    "id": "07B-021",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - licenças",
+    "tags": [
+      "números",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre as licenças da Lei 5.810/1994, assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "A licença-maternidade é de 180 dias.",
+      "B": "A licença-paternidade é de 20 dias.",
+      "C": "A licença para tratar de interesse particular pode durar até 2 anos, sem remuneração, e só é concedida ao estável.",
+      "D": "A licença-prêmio por assiduidade é de 60 dias a cada triênio ininterrupto.",
+      "E": "A licença para acompanhar cônjuge é sempre remunerada."
+    },
+    "correta": "E",
+    "explicacao": "A licença para acompanhar cônjuge é sem remuneração. As demais estão de acordo com a ficha.",
+    "artigo": "Lei 5.810/94, art. 77"
+  },
+  {
+    "id": "07B-022",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - proibições",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 5.810/1994, é permitido ao servidor:",
+    "alternativas": {
+      "A": "ser acionista ou cotista de empresa privada.",
+      "B": "gerir empresa privada.",
+      "C": "faltar 30 dias consecutivos sem justificativa.",
+      "D": "atuar como intermediário junto ao serviço público em favor de amigo.",
+      "E": "trabalhar sob chefia imediata de irmão em cargo efetivo."
+    },
+    "correta": "A",
+    "explicacao": "É proibido gerir empresa, mas pode ser acionista ou cotista. Intermediar só é admitido para cônjuge ou dependente; chefia de parente até o 2º grau é vedada, salvo cargo em comissão.",
+    "artigo": "Lei 5.810/94, art. 178"
+  },
+  {
+    "id": "07B-023",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - suspensão e revisão",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre o regime disciplinar da Lei 5.810/1994, é correto afirmar:",
+    "alternativas": {
+      "A": "a suspensão pode ser convertida em multa de 50% por dia de vencimento, permanecendo o servidor em serviço.",
+      "B": "a revisão do processo pode agravar a penalidade.",
+      "C": "na revisão, o ônus da prova é da administração.",
+      "D": "o afastamento preventivo é sem remuneração.",
+      "E": "a revisão só pode ser pedida em até 5 anos."
+    },
+    "correta": "A",
+    "explicacao": "Suspensão (até 90 dias) pode virar multa de 50% por dia de vencimento. Revisão: a qualquer tempo, com fatos novos, ônus do requerente, sem agravar a pena. Afastamento preventivo: até 60 dias, com remuneração.",
+    "artigo": "Lei 5.810/94"
+  },
+  {
+    "id": "07B-024",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 8.972 - impedimento e suspeição",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No processo administrativo do Pará (Lei 8.972/2020), constitui hipótese de suspeição, e não de impedimento:",
+    "alternativas": {
+      "A": "ter interesse direto na matéria.",
+      "B": "ter participado como perito ou testemunha.",
+      "C": "estar litigando com o interessado.",
+      "D": "ser parente do interessado até o 3º grau.",
+      "E": "ter amizade íntima ou inimizade notória com o interessado."
+    },
+    "correta": "E",
+    "explicacao": "Suspeição: amizade íntima ou inimizade notória. As demais são impedimento.",
+    "artigo": "Lei 8.972/2020"
+  },
+  {
+    "id": "07B-025",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Serviços públicos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 8.987/95, a modernidade das técnicas, dos equipamentos e das instalações, sua conservação e a melhoria e expansão do serviço caracterizam a:",
+    "alternativas": {
+      "A": "continuidade.",
+      "B": "generalidade.",
+      "C": "atualidade.",
+      "D": "modicidade.",
+      "E": "regularidade."
+    },
+    "correta": "C",
+    "explicacao": "Atualidade (caiu na tua prova da SEDUC). Também integram o serviço adequado: regularidade, continuidade, eficiência, segurança, generalidade, cortesia e modicidade das tarifas.",
+    "artigo": "Lei 8.987/95, art. 6º, § 1º"
+  },
+  {
+    "id": "07B-026",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Concessão x permissão",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Comparando concessão e permissão de serviço público, é correto afirmar:",
+    "alternativas": {
+      "A": "a concessão é formalizada por ato unilateral e dispensa licitação.",
+      "B": "a permissão exige concorrência ou diálogo competitivo.",
+      "C": "a concessão pode ser outorgada a pessoa física.",
+      "D": "a permissão é formalizada por contrato de adesão, é precária e revogável e pode ser outorgada a pessoa física ou jurídica.",
+      "E": "ambas são precárias e discricionárias, como a autorização."
+    },
+    "correta": "D",
+    "explicacao": "Concessão: contrato, concorrência ou diálogo competitivo, PJ ou consórcio, prazo determinado. Permissão: contrato de adesão, qualquer modalidade cabível, PF ou PJ, precária e revogável. Autorização: ato unilateral, sem licitação.",
+    "artigo": "Lei 8.987/95"
+  },
+  {
+    "id": "07B-027",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Licitações - fases",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na Lei 14.133/2021, como regra, a fase de julgamento:",
+    "alternativas": {
+      "A": "ocorre depois da habilitação.",
+      "B": "ocorre antes da habilitação.",
+      "C": "é dispensada no pregão.",
+      "D": "ocorre depois da homologação.",
+      "E": "é realizada simultaneamente com a fase recursal."
+    },
+    "correta": "B",
+    "explicacao": "Fases: preparatória, edital, propostas e lances, julgamento, habilitação, recursal, homologação. Regra: julga antes de habilitar.",
+    "artigo": "Lei 14.133/2021, art. 17"
+  },
+  {
+    "id": "07B-028",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Contratação direta",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A contratação de artista consagrado pela crítica para um show, em razão da inviabilidade de competição, é hipótese de:",
+    "alternativas": {
+      "A": "dispensa de licitação.",
+      "B": "inexigibilidade de licitação.",
+      "C": "licitação na modalidade concurso.",
+      "D": "licitação na modalidade leilão.",
+      "E": "diálogo competitivo."
+    },
+    "correta": "B",
+    "explicacao": "Inexigibilidade: competição inviável (fornecedor exclusivo, artista consagrado). Dispensa: competição possível, mas a lei permite não licitar (pequeno valor, emergência).",
+    "artigo": "Lei 14.133/2021"
+  },
+  {
+    "id": "07B-029",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Contratos - Lei 14.133",
+    "tags": [
+      "números",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Analise as afirmativas sobre a Lei 14.133/2021.\nI. Os acréscimos ou supressões unilaterais podem chegar a 25%, e a 50% nos acréscimos em reforma de edifício ou equipamento.\nII. A declaração de inidoneidade varia de 3 a 6 anos e vale para todos os entes.\nIII. O impedimento de licitar e contratar pode durar até 5 anos, em todos os entes.\nEstá correto o que se afirma APENAS em:",
+    "alternativas": {
+      "A": "I.",
+      "B": "II.",
+      "C": "I e II.",
+      "D": "II e III.",
+      "E": "I e III."
+    },
+    "correta": "C",
+    "explicacao": "O impedimento é de até 3 anos e vale só no âmbito do ente que aplicou; por isso o item III está errado.",
+    "artigo": "Lei 14.133/2021, art. 156"
+  },
+  {
+    "id": "07B-030",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Controle e responsabilidade",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Tribunal de Contas julga as contas do chefe do Executivo.",
+      "B": "O controle judicial alcança o mérito do ato administrativo.",
+      "C": "Pela tese da dupla garantia, a vítima deve processar o Estado ou a prestadora, e não diretamente o agente.",
+      "D": "A teoria do risco integral, sem excludentes, é a regra no Brasil.",
+      "E": "A concessionária responde objetivamente apenas perante os usuários do serviço."
+    },
+    "correta": "C",
+    "explicacao": "Tema 940 do STF: vítima processa o Estado; ele cobra do agente em regresso, se houver dolo ou culpa. O TC só aprecia (com parecer prévio) as contas do chefe do Executivo; o Judiciário controla só a legalidade; a regra é o risco administrativo; a concessionária responde também perante não usuários.",
+    "artigo": "CF, arts. 37, § 6º, e 71"
   }
 ]

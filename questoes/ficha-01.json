@@ -337,5 +337,341 @@
     "correta": "A",
     "explicacao": "Art. 12: acréscimo usa letra maiúscula (Art. 15-A); nova redação é marcada com '(NR)'; é vedado aproveitar o número de dispositivo revogado ou vetado. Não se renumeram os artigos seguintes.",
     "artigo": "LC 95/1998, art. 12"
+  },
+  {
+    "id": "01-016",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Fases do processo legislativo",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a fase complementar do processo legislativo, é correto afirmar:",
+    "alternativas": {
+      "A": "compreende a promulgação, que atesta a existência da lei, e a publicação, que a torna obrigatória.",
+      "B": "a promulgação cria a lei, e a publicação a torna válida.",
+      "C": "compreende a sanção e o veto.",
+      "D": "compreende a iniciativa e as emendas parlamentares.",
+      "E": "a publicação dispensa a promulgação nas leis ordinárias."
+    },
+    "correta": "A",
+    "explicacao": "Fase complementar: promulgação (atesta que a lei existe) e publicação (dá eficácia). A lei nasce com a sanção ou com a derrubada do veto; sanção e veto são da fase constitutiva.",
+    "artigo": "Ficha 01, item 1"
+  },
+  {
+    "id": "01-017",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Espécies normativas",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A aprovação das contas do chefe do Executivo e a fixação do subsídio do Governador, matérias de competência exclusiva do Legislativo com efeitos externos, são veiculadas por:",
+    "alternativas": {
+      "A": "resolução.",
+      "B": "lei ordinária.",
+      "C": "decreto legislativo.",
+      "D": "lei complementar.",
+      "E": "lei delegada."
+    },
+    "correta": "C",
+    "explicacao": "Decreto legislativo: competência exclusiva com efeitos externos. Resolução: economia interna da Casa (o próprio Regimento da ALEPA é a Resolução nº 02/2022).",
+    "artigo": "Ficha 01, item 2"
+  },
+  {
+    "id": "01-018",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Quóruns na ALEPA",
+    "tags": [
+      "quórum",
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considerando que a ALEPA tem 41 Deputados, a maioria absoluta, os 3/5 e os 2/3 correspondem, respectivamente, a:",
+    "alternativas": {
+      "A": "21, 25 e 28.",
+      "B": "21, 24 e 27.",
+      "C": "20, 25 e 28.",
+      "D": "21, 25 e 27.",
+      "E": "22, 26 e 28."
+    },
+    "correta": "A",
+    "explicacao": "Maioria absoluta: mais da metade dos membros (21). 3/5 de 41 = 24,6, logo 25. 2/3 de 41 = 27,3, logo 28.",
+    "artigo": "Ficha 01, item 2"
+  },
+  {
+    "id": "01-019",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Quóruns",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre os quóruns de aprovação, é correto afirmar:",
+    "alternativas": {
+      "A": "a maioria simples é número fixo, calculado sobre o total de membros.",
+      "B": "a lei ordinária exige maioria absoluta.",
+      "C": "a lei complementar exige maioria absoluta, número fixo calculado sobre os membros da Casa.",
+      "D": "a lei complementar exige 3/5, em dois turnos.",
+      "E": "a maioria absoluta varia conforme os presentes na sessão."
+    },
+    "correta": "C",
+    "explicacao": "Lei complementar: maioria absoluta (mais da metade dos membros, número fixo). Lei ordinária: maioria simples (mais da metade dos presentes), presente a maioria absoluta.",
+    "artigo": "CF, arts. 47 e 69"
+  },
+  {
+    "id": "01-020",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Emenda à Constituição",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "São cláusulas pétreas, que não podem ser abolidas por emenda constitucional, EXCETO:",
+    "alternativas": {
+      "A": "a forma federativa de Estado.",
+      "B": "o voto direto, secreto, universal e periódico.",
+      "C": "a separação dos Poderes.",
+      "D": "os direitos e garantias individuais.",
+      "E": "a forma republicana de governo."
+    },
+    "correta": "E",
+    "explicacao": "Cláusulas pétreas (art. 60, § 4º): forma federativa, voto direto, secreto, universal e periódico, separação dos Poderes e direitos e garantias individuais. A forma republicana não está entre elas.",
+    "artigo": "CF, art. 60"
+  },
+  {
+    "id": "01-021",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Emenda à Constituição",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A Constituição NÃO pode ser emendada na vigência de:",
+    "alternativas": {
+      "A": "recesso parlamentar.",
+      "B": "intervenção federal, estado de defesa ou estado de sítio.",
+      "C": "período eleitoral.",
+      "D": "medida provisória sobre o mesmo tema.",
+      "E": "sessão legislativa extraordinária."
+    },
+    "correta": "B",
+    "explicacao": "Limites circunstanciais: intervenção federal, estado de defesa e estado de sítio.",
+    "artigo": "CF, art. 60"
+  },
+  {
+    "id": "01-022",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Iniciativa privativa",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "É de iniciativa privativa do chefe do Executivo (e, por simetria, do Governador) projeto que trate de, EXCETO:",
+    "alternativas": {
+      "A": "criação de cargos na administração direta e autárquica.",
+      "B": "regime jurídico dos servidores.",
+      "C": "criação e extinção de secretarias e órgãos.",
+      "D": "efetivo da polícia militar.",
+      "E": "organização dos serviços administrativos da Assembleia Legislativa."
+    },
+    "correta": "E",
+    "explicacao": "As quatro primeiras são privativas do Executivo. A organização dos serviços da Assembleia é matéria da própria Casa (no RI-ALEPA, a Mesa propõe privativamente projetos sobre a organização da Assembleia).",
+    "artigo": "CF, art. 61"
+  },
+  {
+    "id": "01-023",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Emendas parlamentares",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Segundo o art. 63 da CF, é vedado o aumento da despesa prevista:",
+    "alternativas": {
+      "A": "em qualquer projeto de lei, sem exceção.",
+      "B": "apenas nas emendas ao orçamento.",
+      "C": "apenas nos projetos de lei complementar.",
+      "D": "nos projetos de iniciativa exclusiva do chefe do Executivo, salvo emendas ao orçamento, e nos projetos sobre organização dos serviços administrativos do Legislativo, dos Tribunais e do MP.",
+      "E": "nos projetos de iniciativa popular."
+    },
+    "correta": "D",
+    "explicacao": "Art. 63: vedado aumentar a despesa nos projetos de iniciativa exclusiva do chefe do Executivo (ressalvadas as emendas ao orçamento) e nos projetos sobre organização dos serviços administrativos do Legislativo, Tribunais e MP.",
+    "artigo": "CF, art. 63"
+  },
+  {
+    "id": "01-024",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Veto",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O veto fundado na inconstitucionalidade do projeto é chamado de:",
+    "alternativas": {
+      "A": "jurídico.",
+      "B": "tácito.",
+      "C": "político.",
+      "D": "parcial.",
+      "E": "absoluto."
+    },
+    "correta": "A",
+    "explicacao": "Jurídico: inconstitucionalidade. Político: contrário ao interesse público. Não existe veto tácito: silêncio é sanção.",
+    "artigo": "CF, art. 66"
+  },
+  {
+    "id": "01-025",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Veto parcial",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O veto parcial:",
+    "alternativas": {
+      "A": "pode recair sobre palavras isoladas do texto.",
+      "B": "dispensa a comunicação dos motivos ao Legislativo.",
+      "C": "pode ser tácito, quando o chefe do Executivo silencia sobre parte do projeto.",
+      "D": "pode ser retratado em até 48 horas.",
+      "E": "só pode abranger texto integral de artigo, parágrafo, inciso ou alínea."
+    },
+    "correta": "E",
+    "explicacao": "Veto parcial: texto integral de artigo, parágrafo, inciso ou alínea. É sempre expresso, motivado (motivos em 48 horas) e irretratável.",
+    "artigo": "CF, art. 66"
+  },
+  {
+    "id": "01-026",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Veto derrubado",
+    "tags": [
+      "competência",
+      "pará-x-cf"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Derrubado o veto, se o chefe do Executivo não promulgar a lei em 48 horas, na ALEPA a promulgação cabe:",
+    "alternativas": {
+      "A": "ao 1º Secretário.",
+      "B": "ao Presidente do Tribunal de Justiça.",
+      "C": "ao Presidente da Assembleia Legislativa.",
+      "D": "ao Vice-Governador.",
+      "E": "à Comissão de Constituição e Justiça."
+    },
+    "correta": "C",
+    "explicacao": "O Regimento da ALEPA (art. 28, § 1º) atribui ao Presidente da Assembleia a promulgação nessa hipótese.",
+    "artigo": "RI-ALEPA, art. 28, § 1º"
+  },
+  {
+    "id": "01-027",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Sessão legislativa e legislatura",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Sessão legislativa é o período de 4 anos do mandato.",
+      "B": "Legislatura é o ano de trabalho do Legislativo.",
+      "C": "Legislatura e sessão legislativa são sinônimos.",
+      "D": "Sessão legislativa é o ano de trabalho; legislatura corresponde aos 4 anos do mandato.",
+      "E": "Legislatura dura 2 anos, coincidindo com o mandato da Mesa."
+    },
+    "correta": "D",
+    "explicacao": "Sessão legislativa = o ano de trabalho. Legislatura = 4 anos.",
+    "artigo": "Ficha 01, item 7"
+  },
+  {
+    "id": "01-028",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "LC 95 - vigência",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a LC 95/1998, a cláusula \"entra em vigor na data de sua publicação\":",
+    "alternativas": {
+      "A": "é obrigatória em todas as leis.",
+      "B": "deve ser reservada às leis de pequena repercussão.",
+      "C": "é vedada em qualquer hipótese.",
+      "D": "só pode ser usada em leis complementares.",
+      "E": "substitui a cláusula de revogação."
+    },
+    "correta": "B",
+    "explicacao": "A vigência deve ser indicada expressamente, com prazo razoável para conhecimento; a vigência imediata fica para leis de pequena repercussão.",
+    "artigo": "LC 95/1998, art. 8º"
+  },
+  {
+    "id": "01-029",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "LC 95 - agrupamento",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Na LC 95/1998, a ordem de agrupamento dos dispositivos, do menor para o maior, é:",
+    "alternativas": {
+      "A": "Seção, Subseção, Capítulo, Título, Livro e Parte.",
+      "B": "Subseção, Seção, Capítulo, Título, Livro e Parte.",
+      "C": "Capítulo, Seção, Subseção, Título, Parte e Livro.",
+      "D": "Subseção, Capítulo, Seção, Livro, Título e Parte.",
+      "E": "Seção, Capítulo, Subseção, Título, Livro e Parte."
+    },
+    "correta": "B",
+    "explicacao": "Do menor para o maior: Subseção, Seção, Capítulo, Título, Livro, Parte.",
+    "artigo": "LC 95/1998, art. 10"
+  },
+  {
+    "id": "01-030",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "LC 95 - objeto e redação",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "De acordo com a LC 95/1998, assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "Cada lei tratará de um único objeto.",
+      "B": "A lei não conterá matéria estranha ao seu objeto.",
+      "C": "Devem ser usadas frases curtas e palavras no sentido comum.",
+      "D": "Recomenda-se o uso de sinônimos com valor estilístico, para evitar repetições.",
+      "E": "O tempo verbal deve ser uniforme, de preferência o presente ou o futuro do presente."
+    },
+    "correta": "D",
+    "explicacao": "O art. 11 manda evitar o preciosismo e a sinonímia com valor estilístico, em nome da clareza.",
+    "artigo": "LC 95/1998, arts. 7º e 11"
   }
 ]

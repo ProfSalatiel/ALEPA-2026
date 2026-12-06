@@ -426,7 +426,7 @@
     },
     "correta": "E",
     "explicacao": "Exceções da ficha: repartição com Estados e Municípios, saúde, educação, administração tributária e garantias. Pessoal do Legislativo não está entre elas.",
-    "artigo": "CF, art. 167"
+    "artigo": "Ficha 08, item 2"
   },
   {
     "id": "08-020",
@@ -449,7 +449,7 @@
     },
     "correta": "D",
     "explicacao": "Além de compatíveis com o PPA e a LDO, as emendas precisam indicar recursos de anulação de despesa, excluídas as dotações de pessoal e encargos, serviço da dívida e transferências constitucionais.",
-    "artigo": "CF, art. 166"
+    "artigo": "Ficha 08, item 3"
   },
   {
     "id": "08-021",
@@ -516,7 +516,7 @@
     },
     "correta": "A",
     "explicacao": "Regra: vigência no exercício da abertura. Exceção: especiais e extraordinários autorizados nos últimos 4 meses, reabertos no ano seguinte pelo saldo. Suplementar não tem essa exceção.",
-    "artigo": "Lei 4.320; CF, art. 167"
+    "artigo": "Lei 4.320, arts. 40 a 46"
   },
   {
     "id": "08-024",
