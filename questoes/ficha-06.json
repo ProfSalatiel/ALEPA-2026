@@ -339,5 +339,341 @@
     "correta": "C",
     "explicacao": "ADPF é subsidiária (só sem outro meio eficaz) e alcança lei municipal e norma pré-1988. Súmula vinculante: 2/3 do STF; não vincula o Legislativo ao legislar; descumprida, cabe reclamação ao STF.",
     "artigo": "Leis 9.882/99 e 11.417/06"
+  },
+  {
+    "id": "06-016",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Princípios fundamentais",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Constituem fundamentos da República Federativa do Brasil (art. 1º), EXCETO:",
+    "alternativas": {
+      "A": "a soberania.",
+      "B": "a cidadania.",
+      "C": "a dignidade da pessoa humana.",
+      "D": "o pluralismo político.",
+      "E": "a erradicação da pobreza."
+    },
+    "correta": "E",
+    "explicacao": "Fundamentos: SO-CI-DI-VA-PLU (soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa, pluralismo político). Erradicar a pobreza é objetivo (art. 3º), e objetivos começam com verbo.",
+    "artigo": "CF, arts. 1º e 3º"
+  },
+  {
+    "id": "06-017",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Princípios fundamentais",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considere:\nI. Construir uma sociedade livre, justa e solidária.\nII. Prevalência dos direitos humanos.\nIII. Garantir o desenvolvimento nacional.\nIV. Concessão de asilo político.\nSão objetivos fundamentais da República (art. 3º) APENAS os itens:",
+    "alternativas": {
+      "A": "I e II.",
+      "B": "I e III.",
+      "C": "II e IV.",
+      "D": "III e IV.",
+      "E": "I, II e III."
+    },
+    "correta": "B",
+    "explicacao": "Objetivos (art. 3º) começam com verbos: construir, garantir, erradicar, promover. Prevalência dos direitos humanos e concessão de asilo político são princípios das relações internacionais (art. 4º).",
+    "artigo": "CF, arts. 3º e 4º"
+  },
+  {
+    "id": "06-018",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Direitos políticos",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre os direitos políticos, é correto afirmar:",
+    "alternativas": {
+      "A": "o voto é facultativo para os maiores de 65 anos.",
+      "B": "a cassação de direitos políticos é admitida nos casos de improbidade administrativa.",
+      "C": "o voto é facultativo para os analfabetos, os maiores de 70 anos e os que têm entre 16 e 18 anos.",
+      "D": "a condenação criminal suspende os direitos políticos desde a denúncia.",
+      "E": "a recusa de cumprir obrigação a todos imposta não gera perda nem suspensão de direitos políticos."
+    },
+    "correta": "C",
+    "explicacao": "Voto obrigatório dos 18 aos 70; facultativo para analfabetos, maiores de 70 e entre 16 e 18. Cassação é vedada; perda ou suspensão só no art. 15 (inclusive condenação transitada em julgado, recusa de obrigação a todos imposta e improbidade).",
+    "artigo": "CF, arts. 14 e 15"
+  },
+  {
+    "id": "06-019",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Remédios constitucionais",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um servidor percebe que não consegue exercer um direito previsto na Constituição porque, passados anos, ainda não foi editada a lei que o regulamenta. O remédio adequado é o:",
+    "alternativas": {
+      "A": "habeas data.",
+      "B": "mandado de segurança.",
+      "C": "mandado de injunção.",
+      "D": "ação popular.",
+      "E": "habeas corpus."
+    },
+    "correta": "C",
+    "explicacao": "Falta de norma regulamentadora que inviabiliza direito constitucional: mandado de injunção (Lei 13.300/16). A decisão vale, em regra, entre as partes e fixa prazo para o órgão omisso editar a norma.",
+    "artigo": "Lei 13.300/16"
+  },
+  {
+    "id": "06-020",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Ação civil pública",
+    "tags": [
+      "competência",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "São legitimados para propor ação civil pública, EXCETO:",
+    "alternativas": {
+      "A": "o Ministério Público.",
+      "B": "a Defensoria Pública.",
+      "C": "os Municípios.",
+      "D": "associação constituída há pelo menos 1 ano.",
+      "E": "o cidadão, isoladamente."
+    },
+    "correta": "E",
+    "explicacao": "ACP (Lei 7.347/85): MP, Defensoria, entes federativos, autarquias, empresas públicas, fundações, sociedades de economia mista e associações com pelo menos 1 ano. Cidadão sozinho não; ele tem a ação popular.",
+    "artigo": "Lei 7.347/85"
+  },
+  {
+    "id": "06-021",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Competências",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A competência privativa da União para legislar (art. 22), como sobre direito civil, penal e do trabalho:",
+    "alternativas": {
+      "A": "pode ser delegada aos Estados por lei complementar.",
+      "B": "pode ser delegada aos Estados por lei ordinária.",
+      "C": "é indelegável.",
+      "D": "é exercida em conjunto com Estados e Municípios.",
+      "E": "permite aos Estados legislar plenamente quando a União se omite."
+    },
+    "correta": "A",
+    "explicacao": "Privativa (art. 22) é delegável aos Estados por lei complementar. Competência plena do Estado na falta de lei federal é regra da concorrente (art. 24).",
+    "artigo": "CF, art. 22"
+  },
+  {
+    "id": "06-022",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Estados - Assembleia",
+    "tags": [
+      "números",
+      "cálculo"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "O número de Deputados Estaduais corresponde ao triplo da representação do Estado na Câmara dos Deputados até 36 e, atingido esse número, será acrescido de tantos quantos forem os Deputados Federais acima de 12. Com 17 Deputados Federais, o Pará tem:",
+    "alternativas": {
+      "A": "36 Deputados Estaduais.",
+      "B": "48 Deputados Estaduais.",
+      "C": "51 Deputados Estaduais.",
+      "D": "41 Deputados Estaduais.",
+      "E": "39 Deputados Estaduais."
+    },
+    "correta": "D",
+    "explicacao": "12 Deputados Federais × 3 = 36; os 5 acima de 12 somam mais 5: 36 + 5 = 41.",
+    "artigo": "CF, art. 27"
+  },
+  {
+    "id": "06-023",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Administração pública",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre funções de confiança e cargos em comissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As funções de confiança são exercidas exclusivamente por servidores efetivos, e ambos destinam-se apenas a direção, chefia e assessoramento.",
+      "B": "Ambos podem ser ocupados por qualquer pessoa, sem vínculo com a administração.",
+      "C": "Os cargos em comissão são exercidos exclusivamente por servidores efetivos.",
+      "D": "As funções de confiança destinam-se a atribuições técnicas permanentes.",
+      "E": "Os cargos em comissão exigem concurso público de provas e títulos."
+    },
+    "correta": "A",
+    "explicacao": "Funções de confiança: só efetivos. Cargos em comissão: parte por servidores de carreira. Ambos só para direção, chefia e assessoramento, e o cargo em comissão é exceção ao concurso.",
+    "artigo": "CF, art. 37, II e V"
+  },
+  {
+    "id": "06-024",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Estabilidade",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O servidor estável perde o cargo nas seguintes hipóteses, EXCETO:",
+    "alternativas": {
+      "A": "sentença judicial transitada em julgado.",
+      "B": "processo administrativo com ampla defesa.",
+      "C": "avaliação periódica de desempenho, na forma de lei complementar.",
+      "D": "excesso de despesa com pessoal, nos termos do art. 169.",
+      "E": "mudança de governo, por conveniência administrativa."
+    },
+    "correta": "E",
+    "explicacao": "As quatro hipóteses estão no art. 41 e no art. 169. Mudança de governo não é causa de perda do cargo do estável.",
+    "artigo": "CF, arts. 41 e 169"
+  },
+  {
+    "id": "06-025",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Poderes - Executivo",
+    "tags": [
+      "quórum"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Nos crimes de responsabilidade, o Presidente da República é processado e julgado:",
+    "alternativas": {
+      "A": "pelo STF, após autorização da Câmara por maioria absoluta.",
+      "B": "pelo STF, após autorização do Senado por 2/3.",
+      "C": "pela Câmara, após autorização do Senado por 2/3.",
+      "D": "pelo Senado, após autorização da Câmara por 2/3.",
+      "E": "pelo Congresso Nacional, em sessão conjunta, por maioria absoluta."
+    },
+    "correta": "D",
+    "explicacao": "Crime de responsabilidade: autorização da Câmara por 2/3 e julgamento pelo Senado. Crime comum: STF.",
+    "artigo": "CF, arts. 51, 52 e 86"
+  },
+  {
+    "id": "06-026",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Judiciário e MP",
+    "tags": [
+      "números",
+      "comparação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere:\nI. A vitaliciedade dos juízes de 1º grau é adquirida após 2 anos de exercício.\nII. O quinto constitucional reserva 1/5 dos lugares dos tribunais a membros do MP e advogados com mais de 10 anos de carreira.\nIII. O Procurador-Geral de Justiça é nomeado pelo Governador, a partir de lista tríplice, para mandato de 4 anos.\nEstá correto o que se afirma APENAS em:",
+    "alternativas": {
+      "A": "I.",
+      "B": "I e II.",
+      "C": "II.",
+      "D": "II e III.",
+      "E": "I e III."
+    },
+    "correta": "B",
+    "explicacao": "O mandato do Procurador-Geral de Justiça é de 2 anos, permitida uma recondução; por isso o item III está errado.",
+    "artigo": "CF, arts. 94, 95 e 128"
+  },
+  {
+    "id": "06-027",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Controle de constitucionalidade",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um professor contesta na Justiça um desconto em seu salário, alegando que a lei que o autorizou é inconstitucional, e o juiz deixa de aplicar a lei apenas para ele. Trata-se de controle:",
+    "alternativas": {
+      "A": "concentrado e abstrato.",
+      "B": "preventivo e político.",
+      "C": "difuso e incidental (concreto), com efeitos entre as partes.",
+      "D": "concentrado, com efeito vinculante.",
+      "E": "difuso, com efeito erga omnes."
+    },
+    "correta": "C",
+    "explicacao": "Qualquer juiz, num caso concreto, como questão prejudicial: difuso e incidental, efeito entre as partes. Se o Governador propusesse ADI no STF, seria concentrado, com efeito para todos.",
+    "artigo": "Ficha 06, item 8"
+  },
+  {
+    "id": "06-028",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Controle de constitucionalidade",
+    "tags": [
+      "quórum",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Segundo a cláusula de reserva de plenário (art. 97), os tribunais somente podem declarar a inconstitucionalidade de lei:",
+    "alternativas": {
+      "A": "pela maioria absoluta de seus membros ou do respectivo órgão especial.",
+      "B": "pela maioria simples de qualquer de suas turmas.",
+      "C": "por 2/3 de seus membros.",
+      "D": "por decisão monocrática do relator, se houver precedente.",
+      "E": "por órgão fracionário que afaste a aplicação da lei sem declarar sua inconstitucionalidade."
+    },
+    "correta": "A",
+    "explicacao": "Maioria absoluta dos membros ou do órgão especial. A Súmula Vinculante 10 diz que o órgão fracionário que afasta a lei sem declarar a inconstitucionalidade também viola a regra.",
+    "artigo": "CF, art. 97; SV 10"
+  },
+  {
+    "id": "06-029",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Ações do controle concentrado",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa correta sobre as ações do controle concentrado.",
+    "alternativas": {
+      "A": "A ADC pode ter por objeto lei estadual e dispensa controvérsia judicial.",
+      "B": "Na ADO, declarada a omissão de órgão administrativo, ele terá prazo de 30 dias para adotar as providências.",
+      "C": "A ADI interventiva pode ser proposta por qualquer dos legitimados do art. 103.",
+      "D": "Na ADI, admite-se a desistência após a propositura.",
+      "E": "Na ADI, o PGR é citado para defender a norma impugnada."
+    },
+    "correta": "B",
+    "explicacao": "ADO: ciência ao Poder; se órgão administrativo, 30 dias. ADC: só lei federal, exige controvérsia relevante. ADI interventiva: só o PGR. Na ADI não cabe desistência. Quem defende a norma é o AGU; o PGR é ouvido.",
+    "artigo": "Leis 9.868/99 e 9.882/99"
+  },
+  {
+    "id": "06-030",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Processo constitucional",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "O incidente em que há várias ações sobre a mesma questão de direito e o tribunal fixa uma tese aplicável a todos os casos é o:",
+    "alternativas": {
+      "A": "IAC (incidente de assunção de competência).",
+      "B": "mandado de injunção coletivo.",
+      "C": "pedido de suspensão de liminar.",
+      "D": "IRDR (incidente de resolução de demandas repetitivas).",
+      "E": "reclamação constitucional."
+    },
+    "correta": "D",
+    "explicacao": "IRDR: questões repetidas em muitos processos. IAC: questão relevante, de grande repercussão, sem repetição em múltiplos processos.",
+    "artigo": "Ficha 06, item 8"
   }
 ]

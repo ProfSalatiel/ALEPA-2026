@@ -331,5 +331,340 @@
     "correta": "E",
     "explicacao": "O texto fala em \"acesso universal e igualitário\". As outras alternativas contradizem o texto ou o restringem.",
     "artigo": "Ficha 11, item 1"
+  },
+  {
+    "id": "11-016",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Interpretação",
+    "tags": [
+      "interpretação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T04",
+    "enunciado": "Depreende-se do texto que o cronista:",
+    "alternativas": {
+      "A": "assistiu à inauguração dos bondes elétricos, mas preferiu não comentá-la.",
+      "B": "censura duramente o cocheiro por se atribuir uma glória que não lhe pertencia.",
+      "C": "comenta com ironia o ar de superioridade do cocheiro, que agia como se ele próprio tivesse inventado a novidade.",
+      "D": "atribui a superioridade do cocheiro às suas qualidades físicas.",
+      "E": "viu o primeiro bonde elétrico subindo a Praia da Lapa, enquanto ele descia em outro elétrico."
+    },
+    "correta": "C",
+    "explicacao": "O cocheiro parecia convicto de ter inventado o bonde elétrico \"e a própria eletricidade\"; o cronista finge simpatia por essas \"glórias de empréstimo\" (ironia). Ele não assistiu à inauguração, diz que não é seu ofício censurar, nega que fossem as prendas físicas e estava num bonde comum.",
+    "artigo": "Ficha 11, itens 1 e 13"
+  },
+  {
+    "id": "11-017",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Crase e regência",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": "T04",
+    "enunciado": "Em \"Não tendo assistido a inauguração dos bonds elétricos\", considerando a norma-padrão atual, é correto afirmar:",
+    "alternativas": {
+      "A": "o verbo assistir, no sentido de ver, dispensa preposição, por isso não há crase.",
+      "B": "deveria haver acento grave, pois assistir, no sentido de ver, exige a preposição a, que se funde com o artigo de \"inauguração\".",
+      "C": "a crase seria proibida, por se tratar de palavra feminina.",
+      "D": "a crase seria facultativa, por anteceder substantivo abstrato.",
+      "E": "o acento grave seria obrigatório apenas se o verbo estivesse no infinitivo."
+    },
+    "correta": "B",
+    "explicacao": "Assistir (= ver) pede a preposição a: assistir a algo. Com o artigo de \"a inauguração\", a norma-padrão atual exige crase: assistido à inauguração. Teste do masculino: assistido ao lançamento.",
+    "artigo": "Ficha 11, itens 4 e 7"
+  },
+  {
+    "id": "11-018",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Conjunções",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T04",
+    "enunciado": "Sem prejuízo do sentido e da correção, o segmento \"Posto não fosse feio\" pode ser substituído por:",
+    "alternativas": {
+      "A": "Porque não era feio.",
+      "B": "Se não fosse feio.",
+      "C": "Para que não fosse feio.",
+      "D": "Embora não fosse feio.",
+      "E": "À medida que não era feio."
+    },
+    "correta": "D",
+    "explicacao": "\"Posto\" introduz ideia de concessão: apesar de não ser feio, não era a aparência que lhe dava aquele ar. Equivale a embora, ainda que, conquanto. As outras são causal, condicional, final e proporcional.",
+    "artigo": "Ficha 11, itens 11 e 12"
+  },
+  {
+    "id": "11-019",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Verbo + SE",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": "T04",
+    "enunciado": "Em \"Sentia-se nele a convicção de que inventara [...] a própria eletricidade\", o termo \"se\" é:",
+    "alternativas": {
+      "A": "pronome apassivador, e o verbo concorda com \"a convicção\", sujeito da oração.",
+      "B": "índice de indeterminação do sujeito, por isso o verbo fica no singular.",
+      "C": "pronome reflexivo, indicando que o cocheiro sentia a si mesmo.",
+      "D": "conjunção condicional.",
+      "E": "conjunção integrante."
+    },
+    "correta": "A",
+    "explicacao": "Sentir é transitivo direto; \"a convicção\" é o sujeito paciente (a convicção era sentida). No plural: sentiam-se nele as convicções. Com verbo transitivo indireto ou intransitivo é que o se indetermina e o verbo fica no singular.",
+    "artigo": "Ficha 11, itens 6 e 11"
+  },
+  {
+    "id": "11-020",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Coesão - referência",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": "T04",
+    "enunciado": "Em \"para receber as impressões da nova tração e contá-las\", o pronome em \"contá-las\" retoma:",
+    "alternativas": {
+      "A": "\"as impressões da nova tração\".",
+      "B": "\"os bonds elétricos\".",
+      "C": "\"a inauguração\".",
+      "D": "\"as glórias de empréstimo\".",
+      "E": "\"as prendas físicas\"."
+    },
+    "correta": "A",
+    "explicacao": "Ele queria receber as impressões e contá-las (contar as impressões) aos leitores.",
+    "artigo": "Ficha 11, item 5"
+  },
+  {
+    "id": "11-021",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Interpretação",
+    "tags": [
+      "interpretação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T05",
+    "enunciado": "De acordo com o texto, o documento do Instituto Unibanco conclui que o sucesso dos sistemas educacionais:",
+    "alternativas": {
+      "A": "depende principalmente da quantidade de cursos ofertados.",
+      "B": "depende do volume de recursos destinados à formação de diretores.",
+      "C": "é garantido pela ampliação de normas nacionais.",
+      "D": "depende da articulação entre todas as etapas da carreira diretiva, sob uma visão comum de liderança.",
+      "E": "já foi alcançado pelo Brasil, que superou os outros oito sistemas comparados."
+    },
+    "correta": "D",
+    "explicacao": "O texto diz que o sucesso \"não depende da quantidade de cursos ofertados ou do volume de recursos, mas da articulação\". As erradas contradizem o texto ou extrapolam.",
+    "artigo": "Ficha 11, item 1"
+  },
+  {
+    "id": "11-022",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Concordância verbal",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T05",
+    "enunciado": "Em \"A falta de articulação entre carreira, formação, apoio no serviço e avaliação é um entrave\", o verbo \"é\" está no singular porque concorda com:",
+    "alternativas": {
+      "A": "\"articulação\".",
+      "B": "\"carreira, formação, apoio no serviço e avaliação\".",
+      "C": "\"falta\", núcleo do sujeito.",
+      "D": "\"entrave\".",
+      "E": "\"o Brasil\"."
+    },
+    "correta": "C",
+    "explicacao": "O núcleo do sujeito é \"falta\"; os termos enumerados apenas a especificam. Por isso não se diz \"são um entrave\".",
+    "artigo": "Ficha 11, item 6"
+  },
+  {
+    "id": "11-023",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Conjunções e orações",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T05",
+    "enunciado": "Mantêm-se o sentido e a correção do primeiro parágrafo se o segmento \"mesmo diante da ampliação de cursos e normas nacionais\" for substituído por:",
+    "alternativas": {
+      "A": "porque houve ampliação de cursos e normas nacionais.",
+      "B": "para que haja ampliação de cursos e normas nacionais.",
+      "C": "à medida que se ampliam cursos e normas nacionais.",
+      "D": "conforme se ampliaram cursos e normas nacionais.",
+      "E": "ainda que tenha havido ampliação de cursos e normas nacionais."
+    },
+    "correta": "E",
+    "explicacao": "\"Mesmo diante de\" tem valor concessivo: apesar da ampliação, o entrave continua. Equivale a ainda que, embora, mesmo que. As demais são causal, final, proporcional e conformativa.",
+    "artigo": "Ficha 11, item 12"
+  },
+  {
+    "id": "11-024",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Classes de palavras - que",
+    "tags": [
+      "conceito",
+      "comparação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": "T05",
+    "enunciado": "No terceiro parágrafo, em \"o documento conclui que o sucesso dos sistemas educacionais não depende [...]\", o \"que\" é:",
+    "alternativas": {
+      "A": "pronome relativo, retomando \"o documento\".",
+      "B": "conjunção integrante, introduzindo oração que completa o sentido de \"conclui\".",
+      "C": "conjunção explicativa, equivalente a \"pois\".",
+      "D": "parte da locução final \"para que\".",
+      "E": "pronome relativo, retomando \"sistemas educacionais\"."
+    },
+    "correta": "B",
+    "explicacao": "O \"que\" inicia a oração que é o objeto de \"conclui\" (o documento conclui isto): conjunção integrante, como em \"Sei que virá\". No mesmo parágrafo, em \"estudo [...] que compara\", o \"que\" é relativo.",
+    "artigo": "Ficha 11, itens 11 e 12"
+  },
+  {
+    "id": "11-025",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Coesão - referência",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T05",
+    "enunciado": "No início do segundo parágrafo, a expressão \"O diagnóstico\" retoma:",
+    "alternativas": {
+      "A": "o nome do Instituto Unibanco.",
+      "B": "a constatação, feita no parágrafo anterior, de que a falta de articulação é um entrave ao desenvolvimento dos diretores.",
+      "C": "a lista dos oito sistemas educacionais comparados.",
+      "D": "a ampliação de cursos e normas nacionais.",
+      "E": "o título do estudo chileno."
+    },
+    "correta": "B",
+    "explicacao": "\"O diagnóstico\" resume e retoma o que foi dito no primeiro parágrafo: recurso de coesão por palavra de sentido geral.",
+    "artigo": "Ficha 11, item 5"
+  },
+  {
+    "id": "11-026",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Conjunções",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": "T06",
+    "enunciado": "O primeiro parágrafo (\"Embora seja cada vez mais comum no dia a dia, muitos ainda desconhecem o que é IA\") mantém o sentido se \"Embora\" for substituído por:",
+    "alternativas": {
+      "A": "Porque.",
+      "B": "Para que.",
+      "C": "Se.",
+      "D": "Ainda que.",
+      "E": "Conforme."
+    },
+    "correta": "D",
+    "explicacao": "Embora = ainda que = conquanto (concessivas). As demais trocariam o sentido para causa, condição, finalidade ou conformidade.",
+    "artigo": "Ficha 11, itens 11 e 12"
+  },
+  {
+    "id": "11-027",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Pontuação",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": "T06",
+    "enunciado": "Considerando a norma-padrão, sobre a vírgula em \"Já a parcela dos que dizem não entender o termo IA, caiu de 46%\", é correto afirmar:",
+    "alternativas": {
+      "A": "separa indevidamente o sujeito do verbo.",
+      "B": "isola um aposto explicativo.",
+      "C": "é obrigatória, por marcar adjunto adverbial longo deslocado.",
+      "D": "isola um vocativo.",
+      "E": "marca a elipse do verbo."
+    },
+    "correta": "A",
+    "explicacao": "O sujeito é \"a parcela dos que dizem não entender o termo IA\" e o verbo é \"caiu\". Na ordem direta, não se separa o sujeito do verbo por vírgula.",
+    "artigo": "Ficha 11, item 9"
+  },
+  {
+    "id": "11-028",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Interpretação",
+    "tags": [
+      "interpretação",
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T06",
+    "enunciado": "Com base nos dados do texto, é correto afirmar:",
+    "alternativas": {
+      "A": "a maioria dos indivíduos da Classe DE diz entender o que é a tecnologia.",
+      "B": "o percentual dos que já ouviram falar de IA diminuiu de 2025 para este ano.",
+      "C": "entre quem tem ensino superior, o índice de entendimento é mais que o dobro do registrado entre quem tem apenas o ensino fundamental.",
+      "D": "o avanço da IA ocorre de forma homogênea entre as classes sociais.",
+      "E": "o percentual dos que dizem não entender o termo IA aumentou para 46%."
+    },
+    "correta": "C",
+    "explicacao": "83% contra 37%: mais que o dobro. Na Classe DE são 44% (não é maioria); quem ouviu falar subiu de 82% para 91%; o texto diz que o avanço é desigual; quem não entende caiu de 46% para 39%.",
+    "artigo": "Ficha 11, item 1"
+  },
+  {
+    "id": "11-029",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Conjunções",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T06",
+    "enunciado": "Em \"Segundo o levantamento, o avanço da IA, no entanto, é desigual\", a expressão \"no entanto\" pode ser substituída, sem alteração de sentido, por:",
+    "alternativas": {
+      "A": "portanto.",
+      "B": "pois.",
+      "C": "por isso.",
+      "D": "conforme.",
+      "E": "contudo."
+    },
+    "correta": "E",
+    "explicacao": "\"No entanto\" é adversativa: equivale a mas, porém, contudo, todavia, entretanto. Portanto e por isso são conclusivas; pois, explicativa; conforme, conformativa.",
+    "artigo": "Ficha 11, item 11"
+  },
+  {
+    "id": "11-030",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Concordância verbal",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T06",
+    "enunciado": "Em \"Entre os indivíduos da Classe AB, 78% dizem entender o que é a tecnologia\", a forma verbal no plural:",
+    "alternativas": {
+      "A": "está errada, pois o verbo deve ficar sempre no singular com porcentagem.",
+      "B": "concorda com \"Classe AB\".",
+      "C": "indica sujeito indeterminado.",
+      "D": "concorda com \"a tecnologia\".",
+      "E": "concorda com o número percentual, o que a norma admite."
+    },
+    "correta": "E",
+    "explicacao": "Com porcentagem, o verbo concorda com o número ou com o especificador. \"78%\" é plural, e o especificador (\"dos indivíduos\") também.",
+    "artigo": "Ficha 11, item 6"
   }
 ]
