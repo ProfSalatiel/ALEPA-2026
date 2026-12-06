@@ -334,5 +334,339 @@
     "correta": "A",
     "explicacao": "México (1917) e Weimar (1919) trouxeram os primeiros direitos sociais constitucionais. A Magna Carta (1215) limitou o poder do rei; o Bill of Rights (1689) afirmou a supremacia do Parlamento.",
     "artigo": "Afirmação histórica"
+  },
+  {
+    "id": "14-016",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Afirmação histórica",
+    "tags": [
+      "datas"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O documento de 1215 que limitou o poder do rei inglês e é apontado como origem do devido processo legal é a:",
+    "alternativas": {
+      "A": "Declaração de Direitos da Virgínia.",
+      "B": "Constituição de Weimar.",
+      "C": "Bill of Rights.",
+      "D": "Declaração dos Direitos do Homem e do Cidadão.",
+      "E": "Magna Carta."
+    },
+    "correta": "E",
+    "explicacao": "Magna Carta (1215). Bill of Rights (1689): supremacia do Parlamento. Virgínia (1776): direitos naturais. Declaração francesa (1789): caráter universal. Weimar (1919): direitos sociais.",
+    "artigo": "Afirmação histórica"
+  },
+  {
+    "id": "14-017",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Afirmação histórica",
+    "tags": [
+      "datas",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A internacionalização dos direitos humanos, como resposta às atrocidades da Segunda Guerra Mundial, está associada:",
+    "alternativas": {
+      "A": "à Magna Carta e ao Habeas Corpus Act.",
+      "B": "às Constituições do México e de Weimar.",
+      "C": "à Declaração da Virgínia e à Independência dos EUA.",
+      "D": "à Carta da ONU (1945) e à Declaração Universal dos Direitos Humanos (1948).",
+      "E": "à Revolução Francesa."
+    },
+    "correta": "D",
+    "explicacao": "Carta da ONU (1945) e DUDH (1948): resposta à Segunda Guerra e internacionalização dos direitos humanos.",
+    "artigo": "Afirmação histórica"
+  },
+  {
+    "id": "14-018",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Afirmação histórica",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A Declaração dos Direitos do Homem e do Cidadão (1789) destacou-se por:",
+    "alternativas": {
+      "A": "inaugurar os direitos sociais nas Constituições.",
+      "B": "afirmar a supremacia do Parlamento inglês.",
+      "C": "proclamar liberdade, igualdade e propriedade com caráter universal.",
+      "D": "criar a Organização das Nações Unidas.",
+      "E": "adotar o relativismo cultural."
+    },
+    "correta": "C",
+    "explicacao": "Revolução Francesa, 1789: liberdade, igualdade, propriedade, com pretensão universal.",
+    "artigo": "Afirmação histórica"
+  },
+  {
+    "id": "14-019",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Fundamentação",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A corrente que entende os direitos humanos como conquistas surgidas de lutas sociais em momentos históricos determinados, que \"nascem quando devem ou podem nascer\", é o:",
+    "alternativas": {
+      "A": "jusnaturalismo.",
+      "B": "positivismo.",
+      "C": "historicismo.",
+      "D": "relativismo cultural.",
+      "E": "universalismo."
+    },
+    "correta": "C",
+    "explicacao": "Historicismo (Bobbio). Jusnaturalismo: direitos anteriores ao Estado. Positivismo: só existem quando previstos em norma escrita.",
+    "artigo": "Fundamentação e genealogia"
+  },
+  {
+    "id": "14-020",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Fundamentação",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Para o positivismo, os direitos humanos:",
+    "alternativas": {
+      "A": "decorrem da natureza humana e são anteriores ao Estado.",
+      "B": "só existem como direitos quando previstos em norma escrita.",
+      "C": "são conquistas de lutas sociais.",
+      "D": "dependem da cultura de cada povo.",
+      "E": "são universais e indivisíveis por natureza."
+    },
+    "correta": "B",
+    "explicacao": "Positivismo: só há direito com norma escrita. Natureza humana é o jusnaturalismo; lutas sociais, o historicismo; cultura de cada povo, o relativismo.",
+    "artigo": "Fundamentação e genealogia"
+  },
+  {
+    "id": "14-021",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Universalismo x relativismo",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Os críticos do relativismo cultural apontam o risco de:",
+    "alternativas": {
+      "A": "impor valores ocidentais a outros povos.",
+      "B": "reduzir os direitos humanos aos direitos fundamentais.",
+      "C": "positivar excessivamente os direitos.",
+      "D": "eliminar as particularidades nacionais.",
+      "E": "justificar violações de direitos em nome da tradição."
+    },
+    "correta": "E",
+    "explicacao": "Contra o relativismo: justificar violações em nome da tradição. Contra o universalismo: impor valores ocidentais.",
+    "artigo": "Universalismo x relativismo cultural"
+  },
+  {
+    "id": "14-022",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Universalismo x relativismo",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "A Declaração de Viena (1993) afirma que todos os direitos humanos são:",
+    "alternativas": {
+      "A": "universais, indivisíveis, interdependentes e inter-relacionados.",
+      "B": "absolutos, renunciáveis e divisíveis.",
+      "C": "relativos à cultura de cada povo.",
+      "D": "exclusivamente civis e políticos.",
+      "E": "hierarquizados por gerações."
+    },
+    "correta": "A",
+    "explicacao": "Viena adotou o universalismo, levando em conta as particularidades nacionais e regionais.",
+    "artigo": "Declaração de Viena (1993)"
+  },
+  {
+    "id": "14-023",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Dimensões",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Os direitos de primeira dimensão são chamados de direitos negativos porque:",
+    "alternativas": {
+      "A": "exigem prestações positivas do Estado.",
+      "B": "referem-se à biotecnologia e à genética.",
+      "C": "têm titularidade coletiva.",
+      "D": "exigem que o Estado se abstenha de interferir na esfera do indivíduo.",
+      "E": "foram negados pela Declaração Universal."
+    },
+    "correta": "D",
+    "explicacao": "1ª dimensão: civis e políticos, abstenção do Estado (direitos negativos). 2ª: prestação (positivos). 3ª: titularidade coletiva.",
+    "artigo": "Dimensões (gerações)"
+  },
+  {
+    "id": "14-024",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Dimensões",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre a quarta dimensão dos direitos humanos, é correto afirmar:",
+    "alternativas": {
+      "A": "para Bobbio, relaciona-se à biotecnologia e à genética; para Bonavides, à democracia, à informação e ao pluralismo.",
+      "B": "para Bonavides, corresponde ao direito à paz.",
+      "C": "abrange os direitos civis e políticos.",
+      "D": "corresponde ao valor da fraternidade.",
+      "E": "foi reconhecida pela Magna Carta."
+    },
+    "correta": "A",
+    "explicacao": "4ª: biotecnologia e genética (Bobbio); democracia, informação e pluralismo (Bonavides). A paz é a 5ª dimensão para Bonavides; a fraternidade é a 3ª.",
+    "artigo": "Dimensões (gerações)"
+  },
+  {
+    "id": "14-025",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Dimensões",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "São exemplos de direitos de segunda dimensão:",
+    "alternativas": {
+      "A": "saúde, educação, trabalho e previdência.",
+      "B": "meio ambiente e paz.",
+      "C": "vida, liberdade e voto.",
+      "D": "biotecnologia e genética.",
+      "E": "patrimônio comum da humanidade."
+    },
+    "correta": "A",
+    "explicacao": "2ª dimensão (igualdade): sociais, econômicos e culturais, como saúde, educação, trabalho e previdência.",
+    "artigo": "Dimensões (gerações)"
+  },
+  {
+    "id": "14-026",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Características",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A característica segundo a qual ninguém pode abrir mão dos direitos humanos, embora possa deixar de exercê-los, é a:",
+    "alternativas": {
+      "A": "inalienabilidade.",
+      "B": "imprescritibilidade.",
+      "C": "relatividade.",
+      "D": "irrenunciabilidade.",
+      "E": "universalidade."
+    },
+    "correta": "D",
+    "explicacao": "Irrenunciabilidade: pode deixar de exercer, mas não renunciar. Inalienabilidade: não podem ser vendidos ou transferidos.",
+    "artigo": "Características"
+  },
+  {
+    "id": "14-027",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Características",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A característica segundo a qual os direitos humanos formam um todo, de modo que a violação de um afeta os outros, é a:",
+    "alternativas": {
+      "A": "historicidade.",
+      "B": "indivisibilidade e interdependência.",
+      "C": "imprescritibilidade.",
+      "D": "inalienabilidade.",
+      "E": "vedação do retrocesso."
+    },
+    "correta": "B",
+    "explicacao": "Indivisibilidade e interdependência: formam um todo. Complementaridade: devem ser interpretados em conjunto.",
+    "artigo": "Características"
+  },
+  {
+    "id": "14-028",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Características",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Analise as afirmativas.\nI. Inalienabilidade significa que os direitos humanos não podem ser vendidos ou transferidos.\nII. Historicidade significa que os direitos humanos surgem e evoluem com a história.\nIII. Universalidade significa que os direitos humanos valem apenas para os cidadãos do Estado que os positivou.\nEstá correto o que se afirma APENAS em:",
+    "alternativas": {
+      "A": "I.",
+      "B": "II.",
+      "C": "I e II.",
+      "D": "II e III.",
+      "E": "I e III."
+    },
+    "correta": "C",
+    "explicacao": "Universalidade: pertencem a todas as pessoas. Valer só dentro de um ordenamento é traço dos direitos fundamentais.",
+    "artigo": "Características"
+  },
+  {
+    "id": "14-029",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Direitos humanos x fundamentais",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O direito à educação previsto na Declaração Universal dos Direitos Humanos e o mesmo direito previsto na Constituição Federal são classificados, respectivamente, como:",
+    "alternativas": {
+      "A": "direito fundamental e direito humano.",
+      "B": "direito humano e direito fundamental.",
+      "C": "direito natural e direito positivo de segunda geração.",
+      "D": "direitos humanos, em ambos os casos, sem distinção.",
+      "E": "direito fundamental, em ambos os casos."
+    },
+    "correta": "B",
+    "explicacao": "O conteúdo pode ser o mesmo; o que muda é onde está escrito. Plano internacional: direito humano. Constituição de um Estado: direito fundamental.",
+    "artigo": "Direitos humanos x direitos fundamentais"
+  },
+  {
+    "id": "14-030",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Dimensões",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Prefere-se o termo \"dimensões\" ao termo \"gerações\" de direitos humanos porque:",
+    "alternativas": {
+      "A": "as dimensões se substituem umas às outras ao longo do tempo.",
+      "B": "as novas dimensões revogam as anteriores.",
+      "C": "o termo \"dimensões\" foi criado pela Declaração de Viena.",
+      "D": "o termo \"gerações\" só se aplica aos direitos sociais.",
+      "E": "uma dimensão não substitui a outra: elas se somam."
+    },
+    "correta": "E",
+    "explicacao": "As dimensões se somam e convivem; \"gerações\" sugere, erradamente, substituição.",
+    "artigo": "Dimensões (gerações)"
   }
 ]

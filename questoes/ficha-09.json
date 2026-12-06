@@ -332,5 +332,337 @@
     "correta": "A",
     "explicacao": "Eficiência: fazer bem, usando bem os recursos. Eficácia: atingir a meta. Efetividade: impacto real na sociedade. A ordem correta é eficiência, eficácia e efetividade.",
     "artigo": "Modelos de gestão"
+  },
+  {
+    "id": "09-016",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Redação oficial - atributos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Manual de Redação, dizer o máximo com o mínimo de palavras, cortando o que sobra, corresponde à:",
+    "alternativas": {
+      "A": "concisão.",
+      "B": "impessoalidade.",
+      "C": "objetividade.",
+      "D": "formalidade.",
+      "E": "coerência."
+    },
+    "correta": "A",
+    "explicacao": "Concisão: o máximo com o mínimo de palavras. Objetividade: ir direto ao assunto principal. Impessoalidade: quem fala é o órgão, sem impressões pessoais.",
+    "artigo": "Manual de Redação, 2018"
+  },
+  {
+    "id": "09-017",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Redação oficial - tratamento",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa em que o pronome de tratamento está empregado corretamente.",
+    "alternativas": {
+      "A": "Vossa Excelência o Governador viajou ontem a Soure.",
+      "B": "Sua Excelência o Governador viajou ontem a Soure.",
+      "C": "Comunico a Sua Excelência, Senhor Deputado, que o prazo terminou.",
+      "D": "Vossa Magnificência, Senhor Deputado, receba nossos cumprimentos.",
+      "E": "Vossa Senhoria, Magnífico Reitor, está convidado."
+    },
+    "correta": "B",
+    "explicacao": "Sua: quando se fala sobre a autoridade. Vossa: quando se fala com ela. Magnificência é para Reitor; Deputado é Vossa Excelência.",
+    "artigo": "Manual de Redação, 2018"
+  },
+  {
+    "id": "09-018",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Redação oficial - tratamento",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Manual de Redação de 2018, é correto afirmar:",
+    "alternativas": {
+      "A": "\"Digníssimo\" (DD) continua recomendado para autoridades.",
+      "B": "\"Ilustríssimo\" (Ilmo.) é usado para particulares.",
+      "C": "\"Doutor\" é forma de tratamento obrigatória para bacharéis em Direito.",
+      "D": "\"Doutor\" não é forma de tratamento, mas título acadêmico; \"Digníssimo\" e \"Ilustríssimo\" foram abolidos.",
+      "E": "comunicações assinadas pelo Presidente da República terminam com \"Respeitosamente\"."
+    },
+    "correta": "D",
+    "explicacao": "O Manual de 2018 aboliu DD e Ilmo. \"Doutor\" é título acadêmico. Comunicações assinadas pelo Presidente da República não têm fecho.",
+    "artigo": "Manual de Redação, 2018"
+  },
+  {
+    "id": "09-019",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Padrão ofício",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Quanto às partes do documento no padrão ofício, está correto:",
+    "alternativas": {
+      "A": "Identificação: \"Ofício nº 652/2026/SEDUC\", centralizada.",
+      "B": "Local e data: \"Belém, 1 de dezembro de 2026\", à esquerda, sem ponto final.",
+      "C": "Assunto: \"Assunto: Encaminhamento de relatório.\", em negrito, com ponto final.",
+      "D": "Texto: todos os parágrafos numerados, inclusive o primeiro e o fecho.",
+      "E": "Endereçamento: \"Ilustríssimo Senhor\" + nome + cargo."
+    },
+    "correta": "C",
+    "explicacao": "Identificação à esquerda (tipo, número, ano e sigla). Data à direita, por extenso, com ponto final, e dia 1 escrito \"1º\". Parágrafos numerados, exceto o primeiro e o fecho, quando há mais de um assunto. Endereçamento: \"A Sua Excelência o Senhor\" ou \"Ao Senhor\".",
+    "artigo": "Manual de Redação, 2018"
+  },
+  {
+    "id": "09-020",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Documentos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A estrutura básica de um relatório compreende:",
+    "alternativas": {
+      "A": "cabeçalho, vocativo e fecho.",
+      "B": "número, data, origem, destino e assunto.",
+      "C": "campos padronizados para preenchimento e instruções.",
+      "D": "linhas e colunas que permitem cálculos.",
+      "E": "introdução (objetivo e período), desenvolvimento (fatos, dados, análise) e conclusão (resultados e recomendações)."
+    },
+    "correta": "E",
+    "explicacao": "Relatório: introdução, desenvolvimento e conclusão, em linguagem impessoal e objetiva. Campos a preencher são do formulário; linhas e colunas, da planilha; número, data, origem e destino, do registro de protocolo.",
+    "artigo": "Documentos e relatórios"
+  },
+  {
+    "id": "09-021",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - valores",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O valor que o documento tem para a sociedade e a pesquisa, de natureza histórica, denomina-se valor:",
+    "alternativas": {
+      "A": "primário.",
+      "B": "administrativo.",
+      "C": "probatório imediato.",
+      "D": "corrente.",
+      "E": "secundário."
+    },
+    "correta": "E",
+    "explicacao": "Primário: administrativo, para o órgão que produziu. Secundário: histórico, para a sociedade e a pesquisa.",
+    "artigo": "Arquivologia"
+  },
+  {
+    "id": "09-022",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - três idades",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Os documentos de uso pouco frequente, que aguardam o prazo para eliminação ou recolhimento à guarda permanente, ficando em arquivo central ou depósito, integram o arquivo:",
+    "alternativas": {
+      "A": "corrente.",
+      "B": "intermediário.",
+      "C": "permanente.",
+      "D": "setorial.",
+      "E": "histórico."
+    },
+    "correta": "B",
+    "explicacao": "Corrente: uso frequente, no setor. Intermediário: uso pouco frequente, arquivo central, aguarda destinação. Permanente: valor histórico, guarda definitiva.",
+    "artigo": "Lei 8.159/1991"
+  },
+  {
+    "id": "09-023",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - gêneros",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Fotografias e desenhos pertencem ao gênero documental:",
+    "alternativas": {
+      "A": "iconográfico.",
+      "B": "textual.",
+      "C": "cartográfico.",
+      "D": "filmográfico.",
+      "E": "micrográfico."
+    },
+    "correta": "A",
+    "explicacao": "Iconográfico: fotos e desenhos. Cartográfico: mapas. Textual: documentos escritos.",
+    "artigo": "Arquivologia"
+  },
+  {
+    "id": "09-024",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - dígito-terminal",
+    "tags": [
+      "cálculo",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "No método dígito-terminal, o documento nº 359.072 será arquivado na gaveta (grupo primário), na pasta (grupo secundário) e na posição (grupo terciário), respectivamente:",
+    "alternativas": {
+      "A": "35, 90 e 72.",
+      "B": "72, 90 e 35.",
+      "C": "90, 72 e 35.",
+      "D": "72, 35 e 90.",
+      "E": "35, 72 e 90."
+    },
+    "correta": "B",
+    "explicacao": "Pares: 35 - 90 - 72. Lê-se da direita para a esquerda: primário 72, secundário 90, terciário 35.",
+    "artigo": "Métodos de arquivamento"
+  },
+  {
+    "id": "09-025",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Protocolo",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O setor responsável pelo recebimento, registro, classificação, distribuição, controle da tramitação e expedição de documentos é o:",
+    "alternativas": {
+      "A": "protocolo.",
+      "B": "arquivo permanente.",
+      "C": "almoxarifado.",
+      "D": "setor de gestão de pessoas.",
+      "E": "arquivo intermediário."
+    },
+    "correta": "A",
+    "explicacao": "O protocolo é a porta de entrada e saída da correspondência do órgão.",
+    "artigo": "Protocolo"
+  },
+  {
+    "id": "09-026",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Atendimento ao público",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Constitui boa prática no atendimento ao público:",
+    "alternativas": {
+      "A": "prometer solução imediata para acalmar o usuário insatisfeito.",
+      "B": "usar termos técnicos para demonstrar conhecimento do serviço.",
+      "C": "ouvir com atenção antes de responder e encaminhar corretamente quando o assunto for de outro setor.",
+      "D": "atender primeiro quem chegou, sem exceção, mesmo havendo idosos e gestantes na fila.",
+      "E": "responder rapidamente, antes de o usuário terminar de expor o problema."
+    },
+    "correta": "C",
+    "explicacao": "Ouvir antes de responder, linguagem simples, não prometer o que não pode cumprir, encaminhar corretamente e dar prioridade legal a idosos, pessoas com deficiência, gestantes e lactantes.",
+    "artigo": "Atendimento ao público"
+  },
+  {
+    "id": "09-027",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Gestão por competências",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na gestão por competências, a sigla CHA corresponde a:",
+    "alternativas": {
+      "A": "controle, hierarquia e autoridade.",
+      "B": "capacitação, hierarquia e atendimento.",
+      "C": "cronograma, habilidades e avaliação.",
+      "D": "conhecimentos, habilidades e atitudes.",
+      "E": "conhecimentos, hierarquia e auditoria."
+    },
+    "correta": "D",
+    "explicacao": "CHA: conhecimentos, habilidades e atitudes. Mapeia-se a lacuna (gap) entre as competências necessárias e as existentes.",
+    "artigo": "Modelos de gestão"
+  },
+  {
+    "id": "09-028",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Planejamento",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Programas, projetos e orçamentos, por serem usados uma única vez, são exemplos de planos:",
+    "alternativas": {
+      "A": "permanentes.",
+      "B": "estratégicos.",
+      "C": "operacionais.",
+      "D": "singulares.",
+      "E": "normativos."
+    },
+    "correta": "D",
+    "explicacao": "Planos permanentes (usados sempre): políticas, procedimentos, regras. Singulares (usados uma vez): programas, projetos, orçamentos.",
+    "artigo": "Planejamento"
+  },
+  {
+    "id": "09-029",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Gerenciamento de projetos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre o ciclo de vida de um projeto, é correto afirmar:",
+    "alternativas": {
+      "A": "o custo e o número de pessoas são altos no início e caem na execução.",
+      "B": "a influência das partes interessadas é menor no início.",
+      "C": "o custo e o número de pessoas são baixos no início, sobem na execução e caem no encerramento.",
+      "D": "a restrição tripla é formada por qualidade, riscos e comunicação.",
+      "E": "o gerente de projetos tem mais autoridade na estrutura funcional do que na projetizada."
+    },
+    "correta": "C",
+    "explicacao": "Custo e pessoal: baixos no início, sobem na execução, caem no fim; a influência das partes é maior no início. Restrição tripla: escopo, tempo e custo. O gerente tem mais autoridade na estrutura projetizada.",
+    "artigo": "Gerenciamento de projetos"
+  },
+  {
+    "id": "09-030",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Gerenciamento de projetos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Todos aqueles que afetam ou são afetados pelo projeto, como patrocinador, equipe, usuários, fornecedores e comunidade, são chamados de:",
+    "alternativas": {
+      "A": "escopo.",
+      "B": "processos.",
+      "C": "cronograma.",
+      "D": "entregáveis.",
+      "E": "stakeholders (partes interessadas)."
+    },
+    "correta": "E",
+    "explicacao": "Stakeholders: as partes interessadas no projeto.",
+    "artigo": "Gerenciamento de projetos"
   }
 ]

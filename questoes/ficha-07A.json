@@ -336,5 +336,341 @@
     "correta": "D",
     "explicacao": "Proíbe o crime de hermenêutica. Exige dolo específico (não há forma culposa); alcança juízes, MP e todo agente público; ação penal pública incondicionada; perda do cargo depende de reincidência e deve ser declarada motivadamente.",
     "artigo": "Lei 13.869/2019, art. 1º, § 2º"
+  },
+  {
+    "id": "07A-016",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Princípios",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo o princípio da legalidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O administrador só pode fazer o que a lei autoriza, enquanto o particular pode fazer tudo o que a lei não proíbe.",
+      "B": "O particular só pode fazer o que a lei autoriza.",
+      "C": "O administrador pode fazer tudo o que a lei não proíbe.",
+      "D": "Administrador e particular estão sujeitos à mesma regra de liberdade.",
+      "E": "A legalidade foi incluída na Constituição pela EC 19/1998."
+    },
+    "correta": "A",
+    "explicacao": "Legalidade administrativa: só o que a lei autoriza. Particular: tudo o que a lei não proíbe. Quem veio com a EC 19/1998 foi a eficiência.",
+    "artigo": "Princípios"
+  },
+  {
+    "id": "07A-017",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Princípios",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A Súmula 473 do STF, segundo a qual a administração pode anular seus atos ilegais e revogar os inconvenientes, expressa o princípio da:",
+    "alternativas": {
+      "A": "autotutela.",
+      "B": "impessoalidade.",
+      "C": "publicidade.",
+      "D": "continuidade.",
+      "E": "supremacia do interesse público."
+    },
+    "correta": "A",
+    "explicacao": "Autotutela: a administração revê os próprios atos, anulando os ilegais e revogando os inconvenientes ou inoportunos.",
+    "artigo": "Súmula 473 do STF"
+  },
+  {
+    "id": "07A-018",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Princípios",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A obrigatoriedade de licitar e de realizar concurso público decorre, mais diretamente, do princípio da:",
+    "alternativas": {
+      "A": "supremacia do interesse público, que fundamenta as prerrogativas.",
+      "B": "indisponibilidade do interesse público, que fundamenta as restrições.",
+      "C": "autotutela.",
+      "D": "segurança jurídica.",
+      "E": "eficiência, incluída pela EC 19/1998."
+    },
+    "correta": "B",
+    "explicacao": "Supremacia: fundamenta as prerrogativas. Indisponibilidade: o administrador não é dono do interesse público e por isso sofre restrições, como licitar e fazer concurso.",
+    "artigo": "Princípios"
+  },
+  {
+    "id": "07A-019",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Órgãos públicos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Quanto à posição estatal, as Secretarias de Estado, situadas logo abaixo dos órgãos de cúpula e dotadas de autonomia administrativa e financeira, são órgãos:",
+    "alternativas": {
+      "A": "independentes.",
+      "B": "superiores.",
+      "C": "subalternos.",
+      "D": "autônomos.",
+      "E": "colegiados."
+    },
+    "correta": "D",
+    "explicacao": "Independentes: topo, previstos na CF (Casas Legislativas, Tribunais, MP). Autônomos: Ministérios e Secretarias. Superiores: direção sem autonomia. Subalternos: execução.",
+    "artigo": "Órgãos públicos"
+  },
+  {
+    "id": "07A-020",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Órgãos públicos",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre os órgãos públicos, é correto afirmar:",
+    "alternativas": {
+      "A": "não possuem personalidade jurídica, embora alguns tenham capacidade processual para defender suas prerrogativas, como a Assembleia Legislativa em mandado de segurança.",
+      "B": "são criados por contrato entre entes federativos.",
+      "C": "possuem personalidade jurídica própria.",
+      "D": "integram a administração indireta.",
+      "E": "respondem diretamente com patrimônio próprio pelos danos que causarem."
+    },
+    "correta": "A",
+    "explicacao": "Órgão é centro de competência sem personalidade jurídica, dentro de uma pessoa jurídica. Alguns, como a Assembleia, têm capacidade processual para defender suas prerrogativas.",
+    "artigo": "Órgãos públicos"
+  },
+  {
+    "id": "07A-021",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Terceiro setor",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre os serviços sociais autônomos (Sistema S), é correto afirmar:",
+    "alternativas": {
+      "A": "integram a administração indireta.",
+      "B": "são pessoas de direito público.",
+      "C": "devem contratar pessoal mediante concurso público.",
+      "D": "recebem contribuições parafiscais e prestam contas ao TCU.",
+      "E": "são obrigados a seguir integralmente a Lei 14.133/2021."
+    },
+    "correta": "D",
+    "explicacao": "Sistema S: direito privado, sem fins lucrativos, criados com autorização legal; contribuições parafiscais; prestam contas ao TCU; sem concurso; regulamento próprio de compras. É paraestatal, não administração indireta.",
+    "artigo": "Terceiro setor"
+  },
+  {
+    "id": "07A-022",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Lei das Estatais",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre a Lei 13.303/2016 (Lei das Estatais), assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "Estabelece requisitos técnicos para dirigentes e conselheiros.",
+      "B": "Prevê conselho de administração, comitê de auditoria e área de compliance.",
+      "C": "Aplica-se a empresas públicas e sociedades de economia mista.",
+      "D": "Determina que as estatais sigam integralmente a Lei 14.133/2021 em suas licitações.",
+      "E": "Prevê vedações à nomeação de políticos e dirigentes partidários recentes."
+    },
+    "correta": "D",
+    "explicacao": "A Lei das Estatais tem regime próprio de licitações e contratos; as estatais não seguem a 14.133.",
+    "artigo": "Lei 13.303/2016"
+  },
+  {
+    "id": "07A-023",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Atos administrativos - conceito",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A morte de um servidor e a construção de uma escola, acontecimentos materiais sem manifestação de vontade, são exemplos de:",
+    "alternativas": {
+      "A": "atos administrativos vinculados.",
+      "B": "atos da administração regidos pelo direito privado.",
+      "C": "atos administrativos enunciativos.",
+      "D": "atos normativos.",
+      "E": "fatos administrativos."
+    },
+    "correta": "E",
+    "explicacao": "Fato administrativo: acontecimento material, sem manifestação de vontade. Ato da administração regido pelo direito privado é, por exemplo, a locação de um imóvel.",
+    "artigo": "Atos administrativos"
+  },
+  {
+    "id": "07A-024",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Atos administrativos - classificação",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "A nomeação de dirigente que depende de aprovação da Assembleia Legislativa, em que a vontade de dois órgãos se funde para formar um único ato, é exemplo de ato:",
+    "alternativas": {
+      "A": "simples.",
+      "B": "composto.",
+      "C": "complexo.",
+      "D": "enunciativo.",
+      "E": "ordinatório."
+    },
+    "correta": "C",
+    "explicacao": "Complexo: dois ou mais órgãos se fundem para formar um ato. Composto: um ato principal mais um acessório que o confirma (visto, homologação).",
+    "artigo": "Atos administrativos"
+  },
+  {
+    "id": "07A-025",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Atos administrativos - espécies",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a licença e a autorização, é correto afirmar:",
+    "alternativas": {
+      "A": "ambas são discricionárias e precárias.",
+      "B": "a licença é vinculada e definitiva; a autorização é discricionária e precária.",
+      "C": "a licença é discricionária; a autorização é vinculada.",
+      "D": "a autorização para construir é o exemplo típico de ato vinculado.",
+      "E": "o porte de arma é exemplo de licença."
+    },
+    "correta": "B",
+    "explicacao": "Licença: vinculada e definitiva (licença para construir). Autorização: discricionária e precária (porte de arma, uso de bem público para evento).",
+    "artigo": "Atos administrativos"
+  },
+  {
+    "id": "07A-026",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Atos administrativos - atributos",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O atributo da imperatividade NÃO está presente:",
+    "alternativas": {
+      "A": "nas multas de trânsito.",
+      "B": "nas interdições de estabelecimentos.",
+      "C": "nos atos que conferem direitos solicitados pelo particular, como licenças e permissões.",
+      "D": "nas ordens de demolição de construção irregular.",
+      "E": "nos atos punitivos em geral."
+    },
+    "correta": "C",
+    "explicacao": "Imperatividade impõe obrigações independentemente de concordância. Não existe nos atos que conferem direitos pedidos pelo particular.",
+    "artigo": "Atributos (PATI)"
+  },
+  {
+    "id": "07A-027",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Silêncio administrativo",
+    "tags": [
+      "prazo",
+      "pará-x-federal"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em regra, o silêncio da administração:",
+    "alternativas": {
+      "A": "significa aprovação tácita do pedido.",
+      "B": "significa rejeição tácita do pedido.",
+      "C": "impede o interessado de recorrer ao Judiciário.",
+      "D": "é ato administrativo discricionário.",
+      "E": "é fato administrativo e não produz efeito, salvo se a lei o previr; no Pará, a Lei 8.972/2020 impõe o dever de decidir em 30 dias úteis após a instrução."
+    },
+    "correta": "E",
+    "explicacao": "O silêncio não é aprovação nem rejeição, salvo previsão legal; o interessado pode ir ao Judiciário para obrigar a decisão. No Pará: 30 dias úteis após a instrução.",
+    "artigo": "Lei 8.972/2020"
+  },
+  {
+    "id": "07A-028",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Extinção dos atos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A licença de funcionamento de um bar é extinta porque o proprietário passou a vender bebidas a menores, descumprindo as condições impostas. Trata-se de:",
+    "alternativas": {
+      "A": "revogação.",
+      "B": "anulação.",
+      "C": "caducidade.",
+      "D": "contraposição.",
+      "E": "cassação."
+    },
+    "correta": "E",
+    "explicacao": "Cassação: o beneficiário descumpriu condições (ex nunc). Caducidade: lei nova incompatível. Contraposição: ato novo de efeitos opostos (exoneração extingue nomeação).",
+    "artigo": "Extinção dos atos"
+  },
+  {
+    "id": "07A-029",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Poderes administrativos",
+    "tags": [
+      "conceito",
+      "regra-exceção"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre o poder de polícia, é correto afirmar:",
+    "alternativas": {
+      "A": "seus atributos são a vinculação, a tipicidade e a imperatividade.",
+      "B": "pode ser integralmente delegado a particulares, inclusive a fase de ordem.",
+      "C": "seu ciclo compreende ordem, consentimento, fiscalização e sanção, sendo a ordem indelegável.",
+      "D": "alcança apenas os servidores públicos.",
+      "E": "dispensa qualquer limite de proporcionalidade."
+    },
+    "correta": "C",
+    "explicacao": "Atributos: discricionariedade, autoexecutoriedade e coercibilidade. Ciclo: ordem, consentimento, fiscalização e sanção. Consentimento, fiscalização e sanção podem ser delegados a estatal de capital majoritariamente público que preste só serviço público em regime não concorrencial; a ordem é indelegável.",
+    "artigo": "Poderes administrativos"
+  },
+  {
+    "id": "07A-030",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Poderes administrativos",
+    "tags": [
+      "regra-exceção",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 9.784/99 e a Lei 8.972/2020 do Pará, NÃO pode ser objeto de delegação:",
+    "alternativas": {
+      "A": "a assinatura de ofícios de rotina.",
+      "B": "a decisão de recursos administrativos.",
+      "C": "a instrução de processos.",
+      "D": "a expedição de certidões.",
+      "E": "a fiscalização de contratos."
+    },
+    "correta": "B",
+    "explicacao": "Não se delegam: atos normativos, decisão de recursos e matérias de competência exclusiva. A avocação é excepcional e temporária, por motivo relevante justificado.",
+    "artigo": "Lei 9.784, art. 13; Lei 8.972, art. 22"
   }
 ]
