@@ -997,5 +997,665 @@
     "correta": "A",
     "explicacao": "Embora = ainda que = conquanto (concessivas). Porque e como iniciam causa; portanto é conclusiva; se é condicional.",
     "artigo": "Ficha 11, itens 11 e 12"
+  },
+  {
+    "id": "11-046",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Ele gosta de açaí; ela, de cupuaçu\", a omissão do verbo \"gosta\", já expresso antes, caracteriza:",
+    "alternativas": {
+      "A": "zeugma.",
+      "B": "elipse de termo não mencionado.",
+      "C": "pleonasmo.",
+      "D": "assíndeto.",
+      "E": "catacrese."
+    },
+    "correta": "A",
+    "explicacao": "Zeugma é a omissão de termo JÁ DITO antes. Elipse, em sentido estrito, omite termo que apenas se subentende.",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-047",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"E corre, e grita, e chora, e implora\", a repetição da conjunção \"e\" constitui:",
+    "alternativas": {
+      "A": "assíndeto.",
+      "B": "anáfora.",
+      "C": "polissíndeto.",
+      "D": "gradação.",
+      "E": "hipérbato."
+    },
+    "correta": "C",
+    "explicacao": "Polissíndeto: repetição de conjunção. Assíndeto é a ausência dela (\"Vim, vi, venci\").",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-048",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Vim, vi, venci\", a figura de linguagem predominante é:",
+    "alternativas": {
+      "A": "assíndeto.",
+      "B": "polissíndeto.",
+      "C": "pleonasmo.",
+      "D": "silepse.",
+      "E": "onomatopeia."
+    },
+    "correta": "A",
+    "explicacao": "Assíndeto: orações coordenadas sem conjunção.",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-049",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Em \"Vossa Excelência está cansado\", dito a um deputado, a concordância do adjetivo com o sexo da pessoa, e não com a forma gramatical feminina do pronome de tratamento, é exemplo de:",
+    "alternativas": {
+      "A": "silepse de gênero.",
+      "B": "silepse de número.",
+      "C": "zeugma.",
+      "D": "hipérbato.",
+      "E": "metonímia."
+    },
+    "correta": "A",
+    "explicacao": "Silepse: concordância com a ideia, não com a palavra. Aqui, de gênero.",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-050",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "As expressões \"pé da mesa\" e \"braço da cadeira\" são exemplos de:",
+    "alternativas": {
+      "A": "metonímia.",
+      "B": "eufemismo.",
+      "C": "prosopopeia.",
+      "D": "catacrese.",
+      "E": "sinestesia."
+    },
+    "correta": "D",
+    "explicacao": "Catacrese: metáfora desgastada, usada por falta de palavra própria.",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-051",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Lutou, sofreu, chorou, venceu\", a sequência de ações em ordem crescente de intensidade configura:",
+    "alternativas": {
+      "A": "gradação.",
+      "B": "antítese.",
+      "C": "paradoxo.",
+      "D": "ironia.",
+      "E": "catacrese."
+    },
+    "correta": "A",
+    "explicacao": "Gradação: ideias em ordem crescente ou decrescente.",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-052",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Ouviram do Ipiranga as margens plácidas\", a inversão da ordem direta da frase é chamada de:",
+    "alternativas": {
+      "A": "anáfora.",
+      "B": "zeugma.",
+      "C": "silepse.",
+      "D": "polissíndeto.",
+      "E": "hipérbato."
+    },
+    "correta": "E",
+    "explicacao": "Hipérbato: inversão da ordem direta (ordem direta: As margens plácidas do Ipiranga ouviram).",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-053",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa em que há comparação, e não metáfora.",
+    "alternativas": {
+      "A": "\"Aquele servidor é uma máquina.\"",
+      "B": "\"O rio é uma estrada.\"",
+      "C": "\"Sua voz era veludo.\"",
+      "D": "\"O plenário virou um campo de batalha.\"",
+      "E": "\"O rio é como uma estrada para os ribeirinhos.\""
+    },
+    "correta": "E",
+    "explicacao": "Comparação tem conectivo (como, tal qual); metáfora é a comparação implícita, sem conectivo.",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-054",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Figuras de linguagem",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere: I. \"Vi com meus próprios olhos.\" II. \"É pau, é pedra, é o fim do caminho.\" III. \"O tic-tac do relógio não deixava ninguém dormir.\" As figuras são, respectivamente:",
+    "alternativas": {
+      "A": "pleonasmo, anáfora e onomatopeia.",
+      "B": "pleonasmo, gradação e sinestesia.",
+      "C": "hipérbole, anáfora e onomatopeia.",
+      "D": "pleonasmo, polissíndeto e prosopopeia.",
+      "E": "eufemismo, anáfora e onomatopeia."
+    },
+    "correta": "A",
+    "explicacao": "Pleonasmo (repetição de ideia com ênfase), anáfora (repetição no início) e onomatopeia (imita som).",
+    "artigo": "Ficha 11, itens 13 e 17"
+  },
+  {
+    "id": "11-055",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - sujeito",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Precisa-se de técnicos legislativos\", o sujeito é classificado como:",
+    "alternativas": {
+      "A": "simples.",
+      "B": "oculto.",
+      "C": "indeterminado.",
+      "D": "composto.",
+      "E": "inexistente (oração sem sujeito)."
+    },
+    "correta": "C",
+    "explicacao": "Verbo transitivo indireto + SE: índice de indeterminação do sujeito, verbo no singular.",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-056",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - sujeito",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Há oração sem sujeito em:",
+    "alternativas": {
+      "A": "Existem muitos projetos em tramitação.",
+      "B": "Os deputados chegaram cedo.",
+      "C": "Votamos o projeto ontem.",
+      "D": "Roubaram o barco do pescador.",
+      "E": "Há muitos projetos em tramitação."
+    },
+    "correta": "E",
+    "explicacao": "Haver = existir é impessoal: oração sem sujeito. Com \"existir\", \"projetos\" é sujeito. \"Votamos\": sujeito oculto. \"Roubaram\": indeterminado.",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-057",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - sujeito",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Roubaram os documentos do arquivo\", não havendo referente para o verbo no contexto, o sujeito é:",
+    "alternativas": {
+      "A": "oculto.",
+      "B": "indeterminado.",
+      "C": "simples.",
+      "D": "composto.",
+      "E": "inexistente."
+    },
+    "correta": "B",
+    "explicacao": "Verbo na 3ª pessoa do plural sem referente: sujeito indeterminado.",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-058",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - predicado",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Em \"Os deputados saíram satisfeitos da sessão\", o predicado é:",
+    "alternativas": {
+      "A": "verbal, pois só há verbo de ação.",
+      "B": "nominal, pois \"satisfeitos\" é predicativo.",
+      "C": "verbo-nominal, com verbo de ação e predicativo do sujeito.",
+      "D": "nominal, com verbo de ligação.",
+      "E": "verbal, e \"satisfeitos\" é adjunto adverbial."
+    },
+    "correta": "C",
+    "explicacao": "Dois núcleos: \"saíram\" (ação) e \"satisfeitos\" (predicativo do sujeito).",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-059",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - predicado",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"A sessão permaneceu tensa até o fim\", o termo \"tensa\" exerce a função de:",
+    "alternativas": {
+      "A": "objeto direto.",
+      "B": "adjunto adnominal.",
+      "C": "adjunto adverbial de modo.",
+      "D": "predicativo do sujeito.",
+      "E": "complemento nominal."
+    },
+    "correta": "D",
+    "explicacao": "\"Permanecer\" é verbo de ligação; \"tensa\" é predicativo do sujeito (predicado nominal).",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-060",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - complementos",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Há complemento nominal, e não adjunto adnominal, no termo destacado em:",
+    "alternativas": {
+      "A": "\"O livro DO SERVIDOR sumiu.\"",
+      "B": "\"A casa DE MADEIRA foi reformada.\"",
+      "C": "\"A defesa DA AMAZÔNIA é urgente.\"",
+      "D": "\"O barco DE PEDRO afundou.\"",
+      "E": "\"A chegada DOS DEPUTADOS atrasou.\""
+    },
+    "correta": "C",
+    "explicacao": "\"Da Amazônia\" tem sentido passivo (a Amazônia é defendida): complemento nominal. Posse (do servidor, de Pedro), matéria (de madeira) e agente (os deputados chegam) são adjuntos adnominais.",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-061",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - complementos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"O parecer foi favorável à proposta\", o termo \"à proposta\" é:",
+    "alternativas": {
+      "A": "adjunto adnominal.",
+      "B": "objeto indireto.",
+      "C": "agente da passiva.",
+      "D": "complemento nominal.",
+      "E": "adjunto adverbial."
+    },
+    "correta": "D",
+    "explicacao": "Completa o adjetivo \"favorável\", e termo que completa adjetivo é sempre complemento nominal.",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-062",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - complementos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Entreguei-lhe o ofício\", os termos \"lhe\" e \"o ofício\" são, respectivamente:",
+    "alternativas": {
+      "A": "objeto indireto e objeto direto.",
+      "B": "objeto direto e objeto indireto.",
+      "C": "objeto direto e adjunto adnominal.",
+      "D": "complemento nominal e objeto direto.",
+      "E": "sujeito e objeto direto."
+    },
+    "correta": "A",
+    "explicacao": "\"Lhe\" é objeto indireto (entregar algo A alguém); \"o ofício\" é objeto direto.",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-063",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - aposto e vocativo",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Senhor Presidente, Belém, capital do Pará, sediará o encontro\", os termos \"Senhor Presidente\" e \"capital do Pará\" são, respectivamente:",
+    "alternativas": {
+      "A": "aposto e vocativo.",
+      "B": "vocativo e aposto.",
+      "C": "sujeito e aposto.",
+      "D": "vocativo e predicativo.",
+      "E": "sujeito e vocativo."
+    },
+    "correta": "B",
+    "explicacao": "Vocativo: chamamento, sem relação sintática. Aposto: explica outro termo (Belém).",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-064",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Sintaxe - predicativo do objeto",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Em \"A Mesa considerou o requerimento inválido\", o termo \"inválido\" é:",
+    "alternativas": {
+      "A": "adjunto adnominal.",
+      "B": "predicativo do sujeito.",
+      "C": "objeto direto.",
+      "D": "adjunto adverbial.",
+      "E": "predicativo do objeto."
+    },
+    "correta": "E",
+    "explicacao": "Qualifica o objeto \"o requerimento\" por meio do verbo: predicativo do objeto.",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-065",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Vozes verbais",
+    "tags": [
+      "reescrita"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Passando para a voz passiva analítica a frase \"Os deputados aprovaram o projeto\", obtém-se:",
+    "alternativas": {
+      "A": "O projeto é aprovado pelos deputados.",
+      "B": "O projeto foi aprovado pelos deputados.",
+      "C": "O projeto era aprovado pelos deputados.",
+      "D": "Aprovou-se o projeto pelos deputados.",
+      "E": "O projeto tinha sido aprovado pelos deputados."
+    },
+    "correta": "B",
+    "explicacao": "O verbo \"ser\" fica no tempo do verbo da ativa: aprovaram (pretérito perfeito) → foi aprovado. O objeto direto vira sujeito; o sujeito vira agente da passiva.",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-066",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Vozes verbais",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"O projeto foi aprovado pelos deputados\", o termo \"pelos deputados\" exerce a função de:",
+    "alternativas": {
+      "A": "objeto indireto.",
+      "B": "adjunto adverbial de causa.",
+      "C": "complemento nominal.",
+      "D": "agente da passiva.",
+      "E": "sujeito."
+    },
+    "correta": "D",
+    "explicacao": "Agente da passiva: quem pratica a ação na voz passiva, introduzido por \"por\".",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-067",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Vozes verbais",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "NÃO admite transposição para a voz passiva, na norma-padrão, a oração:",
+    "alternativas": {
+      "A": "A comissão analisou o processo.",
+      "B": "O servidor obedeceu ao regimento.",
+      "C": "A Mesa publicou o edital.",
+      "D": "Os técnicos revisaram as atas.",
+      "E": "O plenário rejeitou a emenda."
+    },
+    "correta": "B",
+    "explicacao": "Só verbo transitivo direto vai para a passiva. \"Obedecer\" é transitivo indireto (obedecer A).",
+    "artigo": "Ficha 11, item 15"
+  },
+  {
+    "id": "11-068",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Pronomes relativos",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Está de acordo com a norma-padrão o emprego do pronome relativo em:",
+    "alternativas": {
+      "A": "O servidor cujo o processo foi arquivado recorreu.",
+      "B": "O ano onde a lei foi aprovada foi 2015.",
+      "C": "Esta é a lei sobre a qual falamos ontem.",
+      "D": "O cargo que aspiro exige nível superior.",
+      "E": "O filme que assisti era longo."
+    },
+    "correta": "C",
+    "explicacao": "A: cujo não admite artigo depois. B: onde só para lugar; use \"em que\". D e E: a preposição do verbo vem antes do relativo (a que aspiro; a que assisti).",
+    "artigo": "Ficha 11, item 16"
+  },
+  {
+    "id": "11-069",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Pronomes relativos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na frase \"A cidade ____ nasci fica às margens do rio, e o servidor ____ relatório foi elogiado é paraense\", as lacunas são preenchidas corretamente por:",
+    "alternativas": {
+      "A": "que e cujo o.",
+      "B": "onde e cujo.",
+      "C": "onde e que o.",
+      "D": "em que e do qual o.",
+      "E": "aonde e cujo."
+    },
+    "correta": "B",
+    "explicacao": "Onde: lugar físico. Cujo: posse, sem artigo depois.",
+    "artigo": "Ficha 11, item 16"
+  },
+  {
+    "id": "11-070",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Tipologia textual",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O texto que orienta o leitor a agir, com predomínio de verbos no imperativo, como manuais, receitas e instruções de editais, é do tipo:",
+    "alternativas": {
+      "A": "narrativo.",
+      "B": "descritivo.",
+      "C": "dissertativo-argumentativo.",
+      "D": "injuntivo.",
+      "E": "expositivo."
+    },
+    "correta": "D",
+    "explicacao": "Injunção (instrucional): orienta a ação, com imperativo.",
+    "artigo": "Ficha 11, item 16"
+  },
+  {
+    "id": "11-071",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Tipologia textual",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre gênero e tipo textual, é correto afirmar:",
+    "alternativas": {
+      "A": "ofício, crônica e notícia são tipos textuais.",
+      "B": "narração e descrição são gêneros textuais.",
+      "C": "um mesmo gênero não pode conter mais de um tipo textual.",
+      "D": "a dissertação expositiva defende obrigatoriamente uma tese.",
+      "E": "gênero é a forma concreta do texto, e tipo é a estrutura predominante, como narrar, descrever ou argumentar."
+    },
+    "correta": "E",
+    "explicacao": "Ofício, crônica e notícia são gêneros; narração, descrição e argumentação são tipos. A expositiva informa sem defender tese.",
+    "artigo": "Ficha 11, item 16"
+  },
+  {
+    "id": "11-072",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Discurso indireto livre",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "\"Maria olhou o rio escuro. Como ia atravessar com aquela chuva? Esperaria o barco da tarde.\" No trecho, a pergunta revela o pensamento da personagem sem verbo de elocução e sem marcas gráficas de fala. Trata-se de:",
+    "alternativas": {
+      "A": "discurso direto.",
+      "B": "discurso indireto.",
+      "C": "discurso indireto livre.",
+      "D": "função fática.",
+      "E": "descrição objetiva."
+    },
+    "correta": "C",
+    "explicacao": "Discurso indireto livre: mistura a voz do narrador e a da personagem, sem \"disse\" ou \"pensou\" e sem aspas.",
+    "artigo": "Ficha 11, item 16"
+  },
+  {
+    "id": "11-073",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Coesão e coerência",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre coesão e coerência, é correto afirmar:",
+    "alternativas": {
+      "A": "coesão e coerência são sinônimos.",
+      "B": "um texto pode ser coeso e, ainda assim, incoerente.",
+      "C": "coerência é a ligação entre as palavras por meio de conjunções.",
+      "D": "a elipse prejudica a coesão do texto.",
+      "E": "um texto coerente precisa ter conjunções em todas as frases."
+    },
+    "correta": "B",
+    "explicacao": "Coesão: ligação entre as partes (pronomes, conjunções, elipse). Coerência: sentido lógico do todo. Um texto bem amarrado pode conter contradição.",
+    "artigo": "Ficha 11, item 16"
+  },
+  {
+    "id": "11-074",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Coesão e coerência",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"Os deputados chegaram cedo; os senadores, à tarde\", o mecanismo de coesão empregado na segunda oração é a:",
+    "alternativas": {
+      "A": "repetição.",
+      "B": "substituição por pronome.",
+      "C": "hiperonímia.",
+      "D": "elipse do verbo.",
+      "E": "sinonímia."
+    },
+    "correta": "D",
+    "explicacao": "O verbo \"chegaram\" é omitido (elipse), e a vírgula marca a omissão.",
+    "artigo": "Ficha 11, item 16"
+  },
+  {
+    "id": "11-075",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Significação contextual",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em \"O deputado é uma voz respeitada na Assembleia\", a palavra \"voz\" foi empregada em sentido:",
+    "alternativas": {
+      "A": "denotativo, significando som produzido pelas cordas vocais.",
+      "B": "técnico, significando timbre.",
+      "C": "denotativo, significando direito de voto.",
+      "D": "conotativo, significando grito.",
+      "E": "conotativo, significando pessoa com opinião influente."
+    },
+    "correta": "E",
+    "explicacao": "Sentido figurado (conotação): \"voz\" representa a pessoa e sua influência.",
+    "artigo": "Ficha 11, item 5"
   }
 ]

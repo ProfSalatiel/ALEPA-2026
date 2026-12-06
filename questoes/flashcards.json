@@ -588,6 +588,41 @@
   "artigo": "Ficha 11"
  },
  {
+  "id": "F11-06",
+  "ficha": "11",
+  "frente": "Complemento nominal x adjunto adnominal",
+  "verso": "CN: sentido passivo, completa substantivo abstrato, adjetivo ou advérbio (defesa da Amazônia). AA: ativo ou posse (livro do servidor).",
+  "artigo": "Ficha 11, item 15"
+ },
+ {
+  "id": "F11-07",
+  "ficha": "11",
+  "frente": "Passiva analítica",
+  "verso": "Ser no tempo do verbo da ativa + particípio: aprovaram → foi aprovado. Só verbo transitivo direto.",
+  "artigo": "Ficha 11, item 15"
+ },
+ {
+  "id": "F11-08",
+  "ficha": "11",
+  "frente": "Zeugma, polissíndeto, assíndeto",
+  "verso": "Zeugma: omite termo já dito. Polissíndeto: repete conjunção. Assíndeto: sem conjunção.",
+  "artigo": "Ficha 11, item 17"
+ },
+ {
+  "id": "F11-09",
+  "ficha": "11",
+  "frente": "Silepse",
+  "verso": "Concordância com a ideia: Vossa Excelência está cansado (a um homem).",
+  "artigo": "Ficha 11, item 17"
+ },
+ {
+  "id": "F11-10",
+  "ficha": "11",
+  "frente": "Cujo e onde",
+  "verso": "Cujo: posse, sem artigo depois. Onde: só lugar físico; tempo é em que.",
+  "artigo": "Ficha 11, item 16"
+ },
+ {
   "id": "F12-01",
   "ficha": "12",
   "frente": "Negação de p → q",
