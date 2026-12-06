@@ -1,0 +1,335 @@
+[
+  {
+    "id": "11-001",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Colocação pronominal",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T01",
+    "enunciado": "Em \"impondo-se ao Poder Público e à coletividade o dever\", a ênclise se justifica porque:",
+    "alternativas": {
+      "A": "há palavra atrativa antes do verbo.",
+      "B": "o verbo está no futuro do presente.",
+      "C": "o verbo está no gerúndio.",
+      "D": "o verbo está no imperativo afirmativo.",
+      "E": "o pronome inicia oração interrogativa."
+    },
+    "correta": "C",
+    "explicacao": "Usa-se ênclise com gerúndio, imperativo afirmativo, infinitivo impessoal e no início da frase. Palavra atrativa exigiria próclise; futuro do presente, sem atrativo, pede mesóclise.",
+    "artigo": "Ficha 11, item 8"
+  },
+  {
+    "id": "11-002",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Crase",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T01",
+    "enunciado": "No texto, há crase em \"essencial à sadia qualidade de vida\". Assinale a alternativa em que o acento grave também está empregado corretamente.",
+    "alternativas": {
+      "A": "Refiro-me à pessoas que preservam o rio.",
+      "B": "A reunião começa às 8h.",
+      "C": "Amanhã vou à Belém.",
+      "D": "Ele começou à estudar cedo.",
+      "E": "Fizemos o trajeto à cavalo."
+    },
+    "correta": "B",
+    "explicacao": "Crase obrigatória antes de horas (às 8h). É proibida com \"a\" singular antes de plural, antes de verbo e antes de masculino. Belém sem especificação não leva crase (vou a Belém, volto de Belém).",
+    "artigo": "Ficha 11, item 4"
+  },
+  {
+    "id": "11-003",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Pontuação",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T01",
+    "enunciado": "As vírgulas que isolam o trecho \"bem de uso comum do povo e essencial à sadia qualidade de vida\" justificam-se por se tratar de:",
+    "alternativas": {
+      "A": "vocativo.",
+      "B": "oração adjetiva restritiva.",
+      "C": "adjunto adverbial curto deslocado.",
+      "D": "elipse do verbo.",
+      "E": "aposto explicativo."
+    },
+    "correta": "E",
+    "explicacao": "O trecho explica o que é o \"meio ambiente ecologicamente equilibrado\": aposto explicativo, isolado por vírgulas obrigatórias.",
+    "artigo": "Ficha 11, item 9"
+  },
+  {
+    "id": "11-004",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Coesão - referência",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": "T01",
+    "enunciado": "No texto, os pronomes em \"defendê-lo e preservá-lo\" retomam:",
+    "alternativas": {
+      "A": "o meio ambiente ecologicamente equilibrado.",
+      "B": "o Poder Público.",
+      "C": "o dever.",
+      "D": "o uso comum do povo.",
+      "E": "a coletividade."
+    },
+    "correta": "A",
+    "explicacao": "O que deve ser defendido e preservado é o meio ambiente ecologicamente equilibrado. \"Coletividade\" é feminino e não poderia ser retomada por \"o\".",
+    "artigo": "Ficha 11, itens 1 e 5"
+  },
+  {
+    "id": "11-005",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Interpretação",
+    "tags": [
+      "interpretação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T01",
+    "enunciado": "Segundo o texto, é correto afirmar:",
+    "alternativas": {
+      "A": "o dever de defender e preservar o meio ambiente cabe exclusivamente ao Poder Público.",
+      "B": "o meio ambiente equilibrado é direito apenas das presentes gerações.",
+      "C": "o dever de defender e preservar o meio ambiente cabe ao Poder Público e à coletividade.",
+      "D": "a qualidade de vida independe do meio ambiente.",
+      "E": "somente os cidadãos brasileiros natos têm direito ao meio ambiente equilibrado."
+    },
+    "correta": "C",
+    "explicacao": "O texto impõe o dever \"ao Poder Público e à coletividade\", para \"as presentes e futuras gerações\". As erradas fazem redução (\"exclusivamente\", \"apenas\") ou extrapolação.",
+    "artigo": "Ficha 11, item 1"
+  },
+  {
+    "id": "11-006",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Regência verbal",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T02",
+    "enunciado": "Assim como em \"visando ao pleno desenvolvimento da pessoa\", a regência está de acordo com a norma culta em:",
+    "alternativas": {
+      "A": "Os servidores assistiram o debate no Plenário.",
+      "B": "O projeto visa ao interesse público.",
+      "C": "Prefiro mais ler do que assistir à televisão.",
+      "D": "Os Deputados chegaram em Belém pela manhã.",
+      "E": "Todos devem obedecer o regimento."
+    },
+    "correta": "B",
+    "explicacao": "Visar (objetivar) pede a preposição a: visa ao interesse público. Assistir (ver) a; preferir algo a algo; chegar a; obedecer a.",
+    "artigo": "Ficha 11, item 7"
+  },
+  {
+    "id": "11-007",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Pontuação",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T02",
+    "enunciado": "No texto, o trecho \"direito de todos e dever do Estado e da família\", isolado por vírgulas, exerce a função de:",
+    "alternativas": {
+      "A": "vocativo.",
+      "B": "sujeito da oração.",
+      "C": "oração adjetiva restritiva.",
+      "D": "aposto explicativo.",
+      "E": "oração intercalada de citação."
+    },
+    "correta": "D",
+    "explicacao": "Explica o que é \"a educação\": aposto explicativo, com vírgulas obrigatórias.",
+    "artigo": "Ficha 11, item 9"
+  },
+  {
+    "id": "11-008",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Concordância nominal",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": "T02",
+    "enunciado": "As formas \"promovida\" e \"incentivada\" estão no feminino singular porque concordam com:",
+    "alternativas": {
+      "A": "\"a família\".",
+      "B": "\"a colaboração\".",
+      "C": "\"a sociedade\".",
+      "D": "\"a educação\".",
+      "E": "\"a pessoa\"."
+    },
+    "correta": "D",
+    "explicacao": "O sujeito de \"será promovida e incentivada\" é \"A educação\". As demais palavras também são femininas e singulares, mas não são o sujeito: é a pegadinha.",
+    "artigo": "Ficha 11, item 6"
+  },
+  {
+    "id": "11-009",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Coesão - referência",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T02",
+    "enunciado": "Em \"seu preparo para o exercício da cidadania e sua qualificação para o trabalho\", os possessivos \"seu\" e \"sua\" referem-se a:",
+    "alternativas": {
+      "A": "Estado.",
+      "B": "família.",
+      "C": "sociedade.",
+      "D": "educação.",
+      "E": "pessoa."
+    },
+    "correta": "E",
+    "explicacao": "O texto fala do pleno desenvolvimento da pessoa, do preparo dela para a cidadania e da qualificação dela para o trabalho.",
+    "artigo": "Ficha 11, item 1"
+  },
+  {
+    "id": "11-010",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Interpretação",
+    "tags": [
+      "interpretação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T02",
+    "enunciado": "De acordo com o texto, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A educação é dever do Estado e da família, com a colaboração da sociedade.",
+      "B": "A educação é dever exclusivo do Estado.",
+      "C": "A sociedade é a principal responsável pela educação.",
+      "D": "A educação visa unicamente à qualificação para o trabalho.",
+      "E": "A família está dispensada do dever de educar quando o Estado oferece ensino."
+    },
+    "correta": "A",
+    "explicacao": "O texto põe o dever no Estado e na família, com colaboração da sociedade, e cita três objetivos. Palavras absolutas (\"exclusivo\", \"unicamente\") marcam as erradas.",
+    "artigo": "Ficha 11, item 1"
+  },
+  {
+    "id": "11-011",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Crase",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T03",
+    "enunciado": "Em \"que visem à redução do risco de doença\", o acento grave se justifica pela:",
+    "alternativas": {
+      "A": "presença de locução adverbial feminina.",
+      "B": "indicação de hora.",
+      "C": "fusão da preposição exigida por \"visar\" (objetivar) com o artigo feminino de \"redução\".",
+      "D": "anteposição a pronome possessivo, caso em que é facultativa.",
+      "E": "anteposição a verbo no infinitivo."
+    },
+    "correta": "C",
+    "explicacao": "Visar (objetivar) pede a preposição a; \"redução\" aceita o artigo a. Preposição + artigo = crase.",
+    "artigo": "Ficha 11, itens 4 e 7"
+  },
+  {
+    "id": "11-012",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Crase - teste do masculino",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": "T03",
+    "enunciado": "No mesmo período, aparece \"ao acesso universal e igualitário\", regido pelo mesmo verbo de \"à redução\". Esse paralelismo confirma a crase em \"à redução\" porque:",
+    "alternativas": {
+      "A": "diante de palavra masculina surge \"ao\", sinal de que há preposição mais artigo.",
+      "B": "a crase é facultativa diante de substantivo abstrato.",
+      "C": "diante de palavra masculina a crase é obrigatória.",
+      "D": "\"acesso\" é palavra feminina.",
+      "E": "a preposição \"a\" não pode ser usada antes de masculino."
+    },
+    "correta": "A",
+    "explicacao": "Teste: troque por masculino; se virar \"ao\", há crase. É exatamente o que ocorre com \"ao acesso\". Crase antes de masculino é proibida.",
+    "artigo": "Ficha 11, item 4"
+  },
+  {
+    "id": "11-013",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Classes de palavras - que",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T03",
+    "enunciado": "Em \"políticas sociais e econômicas que visem à redução\", a palavra \"que\" é:",
+    "alternativas": {
+      "A": "conjunção integrante, iniciando oração substantiva.",
+      "B": "conjunção explicativa.",
+      "C": "partícula expletiva, sem função sintática.",
+      "D": "pronome relativo, retomando \"políticas sociais e econômicas\".",
+      "E": "conjunção consecutiva."
+    },
+    "correta": "D",
+    "explicacao": "O \"que\" retoma \"políticas\" (as políticas visam): pronome relativo. Por isso o verbo \"visem\" vai ao plural.",
+    "artigo": "Ficha 11, itens 11 e 12"
+  },
+  {
+    "id": "11-014",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Coesão - referência",
+    "tags": [
+      "interpretação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": "T03",
+    "enunciado": "Em \"para sua promoção, proteção e recuperação\", o possessivo \"sua\" refere-se a:",
+    "alternativas": {
+      "A": "doença.",
+      "B": "saúde.",
+      "C": "redução.",
+      "D": "política.",
+      "E": "coletividade."
+    },
+    "correta": "B",
+    "explicacao": "Promover, proteger e recuperar a saúde, tema do período.",
+    "artigo": "Ficha 11, item 1"
+  },
+  {
+    "id": "11-015",
+    "ficha": "11",
+    "bloco": "Português",
+    "assunto": "Interpretação",
+    "tags": [
+      "interpretação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": "T03",
+    "enunciado": "Infere-se do texto que:",
+    "alternativas": {
+      "A": "o acesso às ações de saúde deve ser restrito a quem contribui para a previdência.",
+      "B": "o Estado tem o dever de garantir a saúde apenas por meio de hospitais.",
+      "C": "a redução do risco de doença não é objetivo das políticas públicas.",
+      "D": "a saúde é direito de alguns e dever exclusivo da família.",
+      "E": "o acesso às ações e serviços de saúde deve ser universal e igualitário."
+    },
+    "correta": "E",
+    "explicacao": "O texto fala em \"acesso universal e igualitário\". As outras alternativas contradizem o texto ou o restringem.",
+    "artigo": "Ficha 11, item 1"
+  }
+]

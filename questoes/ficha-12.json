@@ -1,0 +1,336 @@
+[
+  {
+    "id": "12-001",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Negação de quantificadores",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A negação de \"Todo servidor da Assembleia é pontual\" é:",
+    "alternativas": {
+      "A": "Nenhum servidor da Assembleia é pontual.",
+      "B": "Algum servidor da Assembleia não é pontual.",
+      "C": "Todo servidor da Assembleia é impontual.",
+      "D": "Algum servidor da Assembleia é pontual.",
+      "E": "Nenhum servidor da Assembleia é impontual."
+    },
+    "correta": "B",
+    "explicacao": "Negação de \"todo\" = \"algum... não\". \"Nenhum é pontual\" é o extremo oposto, não a negação.",
+    "artigo": "Negações - quantificadores"
+  },
+  {
+    "id": "12-002",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Negação da condicional",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A negação de \"Se a maré baixar, então o barco não sai\" é:",
+    "alternativas": {
+      "A": "Se a maré não baixar, então o barco sai.",
+      "B": "A maré não baixa ou o barco sai.",
+      "C": "A maré não baixa e o barco não sai.",
+      "D": "A maré baixa e o barco sai.",
+      "E": "Se o barco sai, então a maré não baixou."
+    },
+    "correta": "D",
+    "explicacao": "Negação de p → q é p ∧ ~q (MANÉ: mantém a 1ª, E, nega a 2ª). Mantém \"a maré baixa\" e nega \"o barco não sai\": \"o barco sai\".",
+    "artigo": "Negações - condicional"
+  },
+  {
+    "id": "12-003",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Equivalências",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "É equivalente a \"Se chove, então o rio enche\":",
+    "alternativas": {
+      "A": "Se o rio não enche, então não choveu.",
+      "B": "Se o rio enche, então choveu.",
+      "C": "Se não chove, então o rio não enche.",
+      "D": "Chove e o rio enche.",
+      "E": "Chove ou o rio não enche."
+    },
+    "correta": "A",
+    "explicacao": "Contrapositiva: inverte e nega as duas (~q → ~p). Só inverter ou só negar não gera equivalência. Também seria equivalente \"Não chove ou o rio enche\" (NEyMAR).",
+    "artigo": "Equivalências"
+  },
+  {
+    "id": "12-004",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Equivalências",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pela regra \"NEyMAR\", a proposição \"Se estudo, então passo\" é equivalente a:",
+    "alternativas": {
+      "A": "Estudo e não passo.",
+      "B": "Estudo ou passo.",
+      "C": "Não estudo e passo.",
+      "D": "Não estudo ou não passo.",
+      "E": "Não estudo ou passo."
+    },
+    "correta": "E",
+    "explicacao": "p → q ≡ ~p ∨ q: nega a 1ª, troca por \"ou\" e mantém a 2ª. \"Estudo e não passo\" é a negação.",
+    "artigo": "Equivalências"
+  },
+  {
+    "id": "12-005",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Valor lógico da condicional",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere a proposição \"Se Z > 4, então W > 8 ou Z = 3\". Ela é FALSA quando:",
+    "alternativas": {
+      "A": "Z = 3 e W = 1.",
+      "B": "Z = 5 e W = 9.",
+      "C": "Z = 5 e W = 7.",
+      "D": "Z = 4 e W = 2.",
+      "E": "Z = 10 e W = 10."
+    },
+    "correta": "C",
+    "explicacao": "A condicional só é falsa em V → F. Com Z = 5 e W = 7: 5 > 4 (V); 7 > 8 (F) ou 5 = 3 (F) = F. Logo V → F = falsa. Com Z = 3 ou Z = 4, o antecedente é F e a frase é verdadeira; com W = 9 ou 10, o consequente é V.",
+    "artigo": "Proposições e conectivos"
+  },
+  {
+    "id": "12-006",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Tabela-verdade",
+    "tags": [
+      "números"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A tabela-verdade de uma proposição composta por 5 proposições simples tem:",
+    "alternativas": {
+      "A": "5 linhas.",
+      "B": "10 linhas.",
+      "C": "16 linhas.",
+      "D": "32 linhas.",
+      "E": "25 linhas."
+    },
+    "correta": "D",
+    "explicacao": "Número de linhas = 2ⁿ. Com n = 5: 2⁵ = 32.",
+    "artigo": "Proposições e conectivos"
+  },
+  {
+    "id": "12-007",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Negação de quantificadores",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A negação de \"Nenhum ribeirinho gosta de frio\" é:",
+    "alternativas": {
+      "A": "Todo ribeirinho gosta de frio.",
+      "B": "Algum ribeirinho gosta de frio.",
+      "C": "Algum ribeirinho não gosta de frio.",
+      "D": "Nenhum ribeirinho deixa de gostar de frio.",
+      "E": "Todo ribeirinho não gosta de frio."
+    },
+    "correta": "B",
+    "explicacao": "Para desmentir \"nenhum\", basta um caso: \"algum é\". A negação de \"todo\" e de \"nenhum\" sempre começa com \"algum\".",
+    "artigo": "Negações - quantificadores"
+  },
+  {
+    "id": "12-008",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Argumentos",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considere verdadeiras as premissas: \"Se Pedro pesca, então Ana vende peixe\" e \"Ana não vendeu peixe\". Conclui-se, de forma válida, que:",
+    "alternativas": {
+      "A": "Pedro pescou.",
+      "B": "Ana vendeu peixe.",
+      "C": "Pedro não pescou.",
+      "D": "Pedro pescou e Ana não vendeu peixe.",
+      "E": "nada se pode concluir sobre Pedro."
+    },
+    "correta": "C",
+    "explicacao": "Modus tollens: p → q; ~q; logo ~p. Ana não vendeu, então Pedro não pescou.",
+    "artigo": "Argumentos"
+  },
+  {
+    "id": "12-009",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Conjuntos",
+    "tags": [
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Numa turma de 50 alunos, 30 gostam de açaí, 25 gostam de cupuaçu e 5 não gostam de nenhum dos dois. Quantos gostam só de cupuaçu?",
+    "alternativas": {
+      "A": "10",
+      "B": "20",
+      "C": "25",
+      "D": "5",
+      "E": "15"
+    },
+    "correta": "E",
+    "explicacao": "Pelo menos um: 50 - 5 = 45. 30 + 25 - x = 45, logo x = 10 gostam dos dois. Só cupuaçu: 25 - 10 = 15.",
+    "artigo": "Conjuntos"
+  },
+  {
+    "id": "12-010",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Sequências",
+    "tags": [
+      "cálculo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Na sequência 3, 7, 15, 31, ..., o próximo termo é:",
+    "alternativas": {
+      "A": "63",
+      "B": "62",
+      "C": "47",
+      "D": "61",
+      "E": "64"
+    },
+    "correta": "A",
+    "explicacao": "Padrão: cada termo × 2 + 1. 31 × 2 + 1 = 63.",
+    "artigo": "Sequências"
+  },
+  {
+    "id": "12-011",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Sequências cíclicas",
+    "tags": [
+      "cálculo",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A palavra ALEPA é escrita repetidamente: ALEPAALEPAALEPA... A 103ª letra escrita é:",
+    "alternativas": {
+      "A": "A",
+      "B": "L",
+      "C": "P",
+      "D": "E",
+      "E": "M"
+    },
+    "correta": "D",
+    "explicacao": "O ciclo tem 5 letras. 103 ÷ 5 = 20, resto 3. A 3ª letra de A-L-E é E.",
+    "artigo": "Sequências"
+  },
+  {
+    "id": "12-012",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Orientação temporal",
+    "tags": [
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Se hoje é terça-feira, daqui a 45 dias será:",
+    "alternativas": {
+      "A": "sexta-feira.",
+      "B": "quinta-feira.",
+      "C": "sábado.",
+      "D": "segunda-feira.",
+      "E": "quarta-feira."
+    },
+    "correta": "A",
+    "explicacao": "45 ÷ 7 = 6, resto 3. Terça + 3 = sexta-feira.",
+    "artigo": "Sequências e orientação temporal"
+  },
+  {
+    "id": "12-013",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Divisão proporcional",
+    "tags": [
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "R$ 1.500 serão divididos entre três pescadores, de forma diretamente proporcional a 2, 3 e 5 dias de trabalho. A maior parte é:",
+    "alternativas": {
+      "A": "R$ 300.",
+      "B": "R$ 750.",
+      "C": "R$ 600.",
+      "D": "R$ 450.",
+      "E": "R$ 500."
+    },
+    "correta": "B",
+    "explicacao": "Soma das partes: 10. k = 1.500 ÷ 10 = 150. Partes: 300, 450 e 750.",
+    "artigo": "Razão, proporção e divisão proporcional"
+  },
+  {
+    "id": "12-014",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Regra de três",
+    "tags": [
+      "cálculo",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Seis barqueiros fazem um serviço em 10 horas. Quatro barqueiros, no mesmo ritmo, fariam o mesmo serviço em:",
+    "alternativas": {
+      "A": "6 horas e 40 minutos.",
+      "B": "12 horas.",
+      "C": "15 horas.",
+      "D": "14 horas.",
+      "E": "8 horas."
+    },
+    "correta": "C",
+    "explicacao": "Menos barqueiros, mais horas (inversa): 6 × 10 = 4 × x, logo x = 15 horas.",
+    "artigo": "Regra de três"
+  },
+  {
+    "id": "12-015",
+    "ficha": "12",
+    "bloco": "RL",
+    "assunto": "Porcentagem",
+    "tags": [
+      "cálculo",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O preço de uma passagem de barco teve aumento de 10% e, depois, desconto de 10%. Em relação ao preço inicial, o preço final:",
+    "alternativas": {
+      "A": "é igual.",
+      "B": "aumentou 1%.",
+      "C": "diminuiu 10%.",
+      "D": "aumentou 10%.",
+      "E": "diminuiu 1%."
+    },
+    "correta": "E",
+    "explicacao": "Multiplique os fatores: 1,10 × 0,90 = 0,99. O preço final é 1% menor.",
+    "artigo": "Porcentagem"
+  }
+]

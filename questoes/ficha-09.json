@@ -1,0 +1,336 @@
+[
+  {
+    "id": "09-001",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Redação oficial - fechos",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Manual de Redação da Presidência da República, o fecho \"Respeitosamente\" é empregado para:",
+    "alternativas": {
+      "A": "autoridades de mesma hierarquia.",
+      "B": "particulares.",
+      "C": "autoridades de hierarquia superior, inclusive o Presidente da República.",
+      "D": "subordinados.",
+      "E": "qualquer destinatário, por ser o fecho padrão."
+    },
+    "correta": "C",
+    "explicacao": "\"Respeitosamente\": hierarquia superior (inclusive o Presidente). \"Atenciosamente\": mesma hierarquia ou inferior. Comunicações assinadas pelo Presidente não têm fecho.",
+    "artigo": "Manual de Redação da Presidência, 3ª ed., 2018"
+  },
+  {
+    "id": "09-002",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Redação oficial - tratamento",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Em ofício dirigido a um Deputado Estadual, o vocativo adequado é:",
+    "alternativas": {
+      "A": "Excelentíssimo Senhor Deputado.",
+      "B": "Senhor Deputado.",
+      "C": "Ilustríssimo Senhor Deputado.",
+      "D": "Digníssimo Deputado.",
+      "E": "Magnífico Deputado."
+    },
+    "correta": "B",
+    "explicacao": "\"Excelentíssimo Senhor\" só para chefes de Poder. Demais autoridades tratadas por Vossa Excelência: Senhor + cargo. \"Ilustríssimo\" e \"Digníssimo\" foram abolidos em 2018; \"Magnífico\" é para Reitor.",
+    "artigo": "Manual de Redação, 2018"
+  },
+  {
+    "id": "09-003",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Redação oficial - concordância",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Está correta a concordância em:",
+    "alternativas": {
+      "A": "Vossa Excelência deveis comparecer à sessão.",
+      "B": "Vossa Excelência deve comparecer à sessão com vossos assessores.",
+      "C": "Vossa Excelência devem comparecer à sessão.",
+      "D": "Vossa Excelência está atarefado, Senhora Deputada.",
+      "E": "Vossa Excelência deve comparecer à sessão com seus assessores."
+    },
+    "correta": "E",
+    "explicacao": "Pronome de tratamento leva verbo e possessivos para a 3ª pessoa (deve, seus). O adjetivo concorda com o sexo da pessoa: para uma Deputada, \"atarefada\".",
+    "artigo": "Manual de Redação, 2018"
+  },
+  {
+    "id": "09-004",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Redação oficial - padrão ofício",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre o padrão ofício adotado pelo Manual de Redação de 2018, assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "Ofício, memorando e aviso foram unificados, usando-se apenas \"ofício\".",
+      "B": "A exposição de motivos e a mensagem continuam com forma própria.",
+      "C": "O local e a data ficam à direita, por extenso, com ponto final.",
+      "D": "O e-mail é aceito como comunicação oficial.",
+      "E": "O memorando continua sendo o documento próprio para comunicações internas."
+    },
+    "correta": "E",
+    "explicacao": "Desde 2018 o memorando virou ofício, inclusive nas comunicações internas. Para ter valor documental, o e-mail precisa de certificação digital.",
+    "artigo": "Manual de Redação, 2018"
+  },
+  {
+    "id": "09-005",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Redação oficial - formatação",
+    "tags": [
+      "números"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Pelo Manual de Redação de 2018, as margens do documento no padrão ofício são:",
+    "alternativas": {
+      "A": "esquerda 3 cm, direita 1,5 cm, superior e inferior 2 cm.",
+      "B": "esquerda 2 cm, direita 2 cm, superior e inferior 3 cm.",
+      "C": "esquerda 3 cm, direita 2 cm, superior e inferior 2,5 cm.",
+      "D": "esquerda 2,5 cm, direita 1,5 cm, superior e inferior 2 cm.",
+      "E": "todas de 2,5 cm."
+    },
+    "correta": "A",
+    "explicacao": "Margens: esquerda 3 cm, direita 1,5 cm, superior e inferior 2 cm. Fonte Calibri ou Carlito, corpo 12 no texto, 11 nas citações e 10 nas notas.",
+    "artigo": "Manual de Redação, 2018"
+  },
+  {
+    "id": "09-006",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - três idades",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Os documentos que, encerrado seu uso administrativo, são preservados por seu valor histórico e probatório, sendo inalienáveis e imprescritíveis, compõem o arquivo:",
+    "alternativas": {
+      "A": "corrente.",
+      "B": "intermediário.",
+      "C": "setorial.",
+      "D": "permanente.",
+      "E": "de protocolo."
+    },
+    "correta": "D",
+    "explicacao": "Corrente: uso frequente, no setor. Intermediário: uso pouco frequente, aguarda destinação. Permanente: valor histórico, guarda para sempre, inalienável e imprescritível.",
+    "artigo": "Lei 8.159/1991"
+  },
+  {
+    "id": "09-007",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - tabela de temporalidade",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O instrumento que define o prazo de guarda de cada tipo de documento e sua destinação final (eliminação ou guarda permanente) é a:",
+    "alternativas": {
+      "A": "guia de remessa.",
+      "B": "tabela de temporalidade.",
+      "C": "ficha de protocolo.",
+      "D": "planilha de controle.",
+      "E": "aviso de recebimento."
+    },
+    "correta": "B",
+    "explicacao": "Tabela de temporalidade: resulta da avaliação e fixa prazos de guarda e destinação final.",
+    "artigo": "Arquivologia"
+  },
+  {
+    "id": "09-008",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - dígito-terminal",
+    "tags": [
+      "pegadinha",
+      "números"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No método dígito-terminal, o documento número 286.415 será arquivado tendo como grupo primário:",
+    "alternativas": {
+      "A": "28.",
+      "B": "64.",
+      "C": "15.",
+      "D": "86.",
+      "E": "41."
+    },
+    "correta": "C",
+    "explicacao": "Divide-se em pares: 28 - 64 - 15. Lê-se da direita para a esquerda: primário 15, secundário 64, terciário 28.",
+    "artigo": "Métodos de arquivamento"
+  },
+  {
+    "id": "09-009",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - métodos",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "São métodos de arquivamento diretos:",
+    "alternativas": {
+      "A": "numérico simples e dígito-terminal.",
+      "B": "numérico cronológico e ideográfico numérico.",
+      "C": "dígito-terminal e geográfico.",
+      "D": "alfabético e geográfico.",
+      "E": "numérico simples e alfabético."
+    },
+    "correta": "D",
+    "explicacao": "Diretos (sem índice): alfabético, geográfico e variadex. Numéricos (simples, cronológico, dígito-terminal) são indiretos.",
+    "artigo": "Métodos de arquivamento"
+  },
+  {
+    "id": "09-010",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Arquivo - princípios",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O princípio segundo o qual documentos de uma mesma origem não devem ser misturados aos de outra origem é o da:",
+    "alternativas": {
+      "A": "proveniência (respeito aos fundos).",
+      "B": "temporalidade.",
+      "C": "universalidade.",
+      "D": "publicidade.",
+      "E": "indivisibilidade."
+    },
+    "correta": "A",
+    "explicacao": "Princípio da proveniência ou respeito aos fundos.",
+    "artigo": "Arquivologia"
+  },
+  {
+    "id": "09-011",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Administração - 5W2H",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Na ferramenta 5W2H, a pergunta \"How much\" corresponde a:",
+    "alternativas": {
+      "A": "como será feito.",
+      "B": "quem fará.",
+      "C": "onde será feito.",
+      "D": "quanto custará.",
+      "E": "por que será feito."
+    },
+    "correta": "D",
+    "explicacao": "5 W: What (o quê), Why (por quê), Where (onde), When (quando), Who (quem). 2 H: How (como) e How much (quanto custa).",
+    "artigo": "Plano de ação 5W2H"
+  },
+  {
+    "id": "09-012",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Administração - PDCA",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O gestor de uma escola já comparou os resultados de um procedimento com a meta e verificou que ficaram abaixo do esperado. Segundo o ciclo PDCA, o próximo passo é:",
+    "alternativas": {
+      "A": "planejar novas metas sem analisar as causas.",
+      "B": "agir corretivamente sobre as causas do desvio (Act).",
+      "C": "encerrar o ciclo definitivamente.",
+      "D": "executar novamente o mesmo plano (Do).",
+      "E": "verificar novamente os resultados (Check)."
+    },
+    "correta": "B",
+    "explicacao": "Comparar com a meta é o Check. Depois vem o Act: ação corretiva se deu errado, padronização se deu certo, e o ciclo recomeça.",
+    "artigo": "Ciclo PDCA"
+  },
+  {
+    "id": "09-013",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Administração - projetos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Diferencia o projeto do processo o fato de o projeto ser:",
+    "alternativas": {
+      "A": "contínuo e repetitivo.",
+      "B": "permanente e padronizado.",
+      "C": "temporário e voltado a um resultado único.",
+      "D": "executado apenas pela alta direção.",
+      "E": "dispensado de planejamento."
+    },
+    "correta": "C",
+    "explicacao": "Projeto: temporário e único (construir uma escola). Processo: contínuo e repetitivo (matrícula todo ano).",
+    "artigo": "Gerenciamento de projetos"
+  },
+  {
+    "id": "09-014",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Administração - planejamento",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O planejamento de longo prazo, que abrange a organização como um todo e é elaborado pela alta direção, é o:",
+    "alternativas": {
+      "A": "operacional.",
+      "B": "tático.",
+      "C": "departamental.",
+      "D": "singular.",
+      "E": "estratégico."
+    },
+    "correta": "E",
+    "explicacao": "Estratégico: organização inteira, longo prazo, alta direção. Tático: cada área, médio prazo. Operacional: cada tarefa, curto prazo.",
+    "artigo": "Planejamento"
+  },
+  {
+    "id": "09-015",
+    "ficha": "09",
+    "bloco": "Específicos",
+    "assunto": "Gestão por resultados",
+    "tags": [
+      "conceito",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na merenda escolar, comprar pelo menor custo e sem desperdício, entregar em todas as escolas como planejado e fazer os alunos se alimentarem melhor e faltarem menos correspondem, respectivamente, a:",
+    "alternativas": {
+      "A": "eficiência, eficácia e efetividade.",
+      "B": "efetividade, eficácia e eficiência.",
+      "C": "eficiência, efetividade e eficácia.",
+      "D": "eficácia, eficiência e efetividade.",
+      "E": "eficácia, efetividade e eficiência."
+    },
+    "correta": "A",
+    "explicacao": "Eficiência: fazer bem, usando bem os recursos. Eficácia: atingir a meta. Efetividade: impacto real na sociedade. A ordem correta é eficiência, eficácia e efetividade.",
+    "artigo": "Modelos de gestão"
+  }
+]

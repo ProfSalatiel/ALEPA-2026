@@ -1,0 +1,336 @@
+[
+  {
+    "id": "10-001",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "LGPD - controlador, operador e encarregado",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A Secretaria de Educação decide cadastrar os alunos da rede estadual num sistema. Para isso, contrata uma empresa que hospeda o sistema e processa os cadastros seguindo as ordens da Secretaria, e indica um servidor para responder às dúvidas dos pais e da ANPD. Segundo a LGPD, a Secretaria, a empresa e o servidor são, respectivamente:",
+    "alternativas": {
+      "A": "operadora, controladora e titular.",
+      "B": "controladora, encarregada e operador.",
+      "C": "titular, operadora e controlador.",
+      "D": "encarregada, operadora e controlador.",
+      "E": "controladora, operadora e encarregado."
+    },
+    "correta": "E",
+    "explicacao": "Controlador é quem toma as decisões sobre o tratamento (a Secretaria). Operador é quem trata os dados em nome do controlador (a empresa contratada). Encarregado é o canal de comunicação entre controlador, titulares e ANPD (o servidor indicado). O aluno é o titular.",
+    "artigo": "LGPD (Lei 13.709/2018), art. 5º"
+  },
+  {
+    "id": "10-002",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "LGPD - dado pessoal sensível",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo a LGPD, é exemplo de dado pessoal sensível:",
+    "alternativas": {
+      "A": "o número do CPF.",
+      "B": "a filiação a sindicato.",
+      "C": "o endereço IP do computador.",
+      "D": "o endereço de e-mail.",
+      "E": "o endereço residencial."
+    },
+    "correta": "B",
+    "explicacao": "São sensíveis: origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização religiosa, filosófica ou política, dado de saúde ou vida sexual, dado genético ou biométrico. CPF, IP, e-mail e endereço são dados pessoais comuns.",
+    "artigo": "LGPD, art. 5º, II"
+  },
+  {
+    "id": "10-003",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "LGPD - conceitos do art. 5º",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre os conceitos da LGPD, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "O dado anonimizado não é considerado dado pessoal, salvo se a anonimização puder ser revertida.",
+      "B": "Titular é a pessoa natural a quem se referem os dados pessoais.",
+      "C": "A ANPD é autarquia de natureza especial, responsável por fiscalizar e aplicar sanções.",
+      "D": "São agentes de tratamento o controlador, o operador e o encarregado.",
+      "E": "Tratamento abrange toda operação com dados, como coleta, armazenamento, compartilhamento e eliminação."
+    },
+    "correta": "D",
+    "explicacao": "Agentes de tratamento são só o controlador e o operador. O encarregado (DPO) é o canal de comunicação, mas NÃO é agente de tratamento. As demais afirmações reproduzem os conceitos da lei.",
+    "artigo": "LGPD, art. 5º"
+  },
+  {
+    "id": "10-004",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "LGPD - bases legais e consentimento",
+    "tags": [
+      "conceito",
+      "pegadinha-absoluta"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Quanto às bases legais para o tratamento de dados pessoais na LGPD, é correto afirmar:",
+    "alternativas": {
+      "A": "O consentimento é uma das bases legais, deve ser livre, informado e inequívoco, e pode ser revogado a qualquer momento.",
+      "B": "O tratamento de dados pessoais depende sempre do consentimento do titular.",
+      "C": "Uma vez dado, o consentimento é irrevogável.",
+      "D": "A administração pública precisa do consentimento dos pais para tratar os dados de matrícula dos alunos da rede estadual.",
+      "E": "O cumprimento de obrigação legal ou regulatória não autoriza o tratamento de dados."
+    },
+    "correta": "A",
+    "explicacao": "Consentimento é só UMA das bases legais (B errada) e é revogável a qualquer momento (C errada). O poder público trata dados para executar políticas públicas previstas em lei, sem precisar de consentimento (D errada). Cumprimento de obrigação legal ou regulatória é base legal expressa (E errada).",
+    "artigo": "LGPD, art. 7º"
+  },
+  {
+    "id": "10-005",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "LGPD - sanções da ANPD",
+    "tags": [
+      "valores",
+      "sanções"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre as sanções administrativas aplicáveis pela ANPD, é correto afirmar:",
+    "alternativas": {
+      "A": "A multa simples é de até 2% do faturamento, limitada a R$ 60 milhões por infração.",
+      "B": "Órgãos e entidades públicas não estão sujeitos a nenhuma sanção da LGPD.",
+      "C": "Órgãos e entidades públicas podem sofrer as sanções da LGPD, exceto as multas.",
+      "D": "A multa simples é de até 20% do faturamento bruto.",
+      "E": "A multa simples não tem limite de valor."
+    },
+    "correta": "C",
+    "explicacao": "Órgãos públicos levam as sanções (advertência, publicização, bloqueio e eliminação dos dados etc.), menos as multas. A multa simples é de até 2% do faturamento, limitada a R$ 50 milhões por infração. 'R$ 60 milhões' e '20%' são números da Lei Anticorrupção (12.846), que a banca usa para confundir.",
+    "artigo": "LGPD, art. 52"
+  },
+  {
+    "id": "10-006",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "LGPD - dados de crianças",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a LGPD, o tratamento de dados pessoais de crianças deve ser realizado no seu melhor interesse e exige:",
+    "alternativas": {
+      "A": "consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal.",
+      "B": "consentimento conjunto de ambos os pais, com firma reconhecida.",
+      "C": "consentimento da própria criança, a partir dos sete anos.",
+      "D": "dispensa de qualquer consentimento, por se tratar de pessoa incapaz.",
+      "E": "autorização prévia do Conselho Tutelar."
+    },
+    "correta": "A",
+    "explicacao": "Dados de crianças exigem consentimento específico e em destaque de pelo menos UM dos pais ou do responsável legal, sempre no melhor interesse da criança. Não se exige a assinatura dos dois pais nem autorização do Conselho Tutelar.",
+    "artigo": "LGPD, art. 14"
+  },
+  {
+    "id": "10-007",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Segurança da informação - assinatura digital",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A assinatura digital é um mecanismo de segurança da informação que NÃO garante, por si só, a:",
+    "alternativas": {
+      "A": "autenticidade.",
+      "B": "integridade.",
+      "C": "irretratabilidade (não repúdio).",
+      "D": "confidencialidade.",
+      "E": "comprovação da origem da mensagem."
+    },
+    "correta": "D",
+    "explicacao": "A assinatura digital garante autenticidade (origem), integridade e não repúdio, mas NÃO garante confidencialidade: quem assina não esconde o conteúdo. Para esconder, é preciso criptografar. 'Comprovação da origem' é a própria autenticidade.",
+    "artigo": "Segurança da informação (princípios CID + A)"
+  },
+  {
+    "id": "10-008",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Segurança da informação - ameaças e mecanismos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considere as afirmações sobre segurança da informação:\nI. O vírus precisa de um hospedeiro (arquivo ou programa) e de ser executado para se espalhar.\nII. O firewall é um tipo de antivírus que detecta e remove programas maliciosos.\nIII. O ataque DoS ou DDoS sobrecarrega um serviço para derrubá-lo, atingindo a disponibilidade.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "C",
+    "explicacao": "I e III estão corretas. II está errada: o firewall filtra o tráfego de rede segundo regras, bloqueando conexões não autorizadas; ele NÃO é antivírus. Quem detecta e remove programas maliciosos é o antimalware ou antivírus.",
+    "artigo": "Segurança da informação (ameaças e mecanismos)"
+  },
+  {
+    "id": "10-009",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Segurança da informação - tipos de backup",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O tipo de backup que copia apenas os arquivos alterados desde o último backup completo, sendo mais rápido de restaurar do que o incremental, é o backup:",
+    "alternativas": {
+      "A": "completo.",
+      "B": "incremental.",
+      "C": "espelhado.",
+      "D": "de sistema.",
+      "E": "diferencial."
+    },
+    "correta": "E",
+    "explicacao": "Diferencial: copia o que mudou desde o último backup COMPLETO; é mais rápido de restaurar. Incremental: copia só o que mudou desde o último backup de QUALQUER tipo; é mais rápido de fazer. Completo: copia tudo.",
+    "artigo": "Segurança da informação (backup)"
+  },
+  {
+    "id": "10-010",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Segurança da informação - criptografia assimétrica",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Na criptografia assimétrica, para enviar uma mensagem sigilosa que só o destinatário consiga ler, o remetente deve cifrá-la com a:",
+    "alternativas": {
+      "A": "chave privada do destinatário.",
+      "B": "chave pública do destinatário.",
+      "C": "chave pública do remetente.",
+      "D": "chave privada do remetente.",
+      "E": "mesma chave secreta, compartilhada previamente entre as partes."
+    },
+    "correta": "B",
+    "explicacao": "Para sigilo, cifra-se com a chave PÚBLICA do destinatário, e só a chave privada dele decifra. Para ASSINAR, usa-se a chave privada do remetente (D). A mesma chave para cifrar e decifrar é a criptografia simétrica (E).",
+    "artigo": "Segurança da informação (criptografia)"
+  },
+  {
+    "id": "10-011",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Assédio sexual - Código Penal",
+    "tags": [
+      "fração",
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre o crime de assédio sexual previsto no art. 216-A do Código Penal, é correto afirmar:",
+    "alternativas": {
+      "A": "A pena é de reclusão de 2 a 4 anos.",
+      "B": "Exige, para sua configuração, a repetição da conduta por período prolongado.",
+      "C": "Dispensa qualquer relação de superioridade hierárquica ou ascendência entre agente e vítima.",
+      "D": "A pena é de detenção de 1 a 2 anos, aumentada em até um terço se a vítima é menor de 18 anos.",
+      "E": "A pena é aumentada até a metade se a vítima é menor de 18 anos."
+    },
+    "correta": "D",
+    "explicacao": "Assédio sexual (CP, art. 216-A): constranger alguém para obter vantagem ou favorecimento sexual, prevalecendo-se de superioridade hierárquica ou ascendência do cargo (C errada). Detenção de 1 a 2 anos, aumentada em até 1/3 se a vítima é menor de 18. Um único ato pode bastar (B errada). O assédio sexual por intimidação (ambiental), sem hierarquia, é reconhecido nas esferas trabalhista e administrativa, não como o crime do art. 216-A.",
+    "artigo": "Código Penal, art. 216-A"
+  },
+  {
+    "id": "10-012",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Assédio moral - tipos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Um grupo de servidores de um setor passa a boicotar e humilhar, de forma reiterada, a nova chefe imediata, espalhando boatos e desqualificando suas orientações. Trata-se de assédio moral:",
+    "alternativas": {
+      "A": "vertical descendente.",
+      "B": "vertical ascendente.",
+      "C": "horizontal.",
+      "D": "organizacional.",
+      "E": "sexual por intimidação."
+    },
+    "correta": "B",
+    "explicacao": "Subordinados contra o chefe: vertical ascendente. Vertical descendente é chefe contra subordinado (o mais comum). Horizontal é entre colegas do mesmo nível. Organizacional é quando a própria gestão usa a pressão abusiva como método.",
+    "artigo": "Assédio moral (tipos)"
+  },
+  {
+    "id": "10-013",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Assédio moral - o que não é assédio",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "NÃO configura assédio moral no trabalho:",
+    "alternativas": {
+      "A": "a cobrança de metas razoáveis, acompanhada de feedback respeitoso.",
+      "B": "isolar o servidor e retirar suas tarefas.",
+      "C": "atribuir ao servidor, de forma reiterada, tarefas impossíveis de cumprir.",
+      "D": "humilhar o servidor em público.",
+      "E": "espalhar boatos sobre o servidor."
+    },
+    "correta": "A",
+    "explicacao": "Cobrança de metas razoáveis, feedback respeitoso, conflito pontual e transferência por necessidade do serviço não são assédio. Isolar, retirar tarefas, dar tarefas impossíveis, humilhar em público, espalhar boatos e vigiar de forma excessiva são exemplos de assédio moral.",
+    "artigo": "Assédio moral (exemplos)"
+  },
+  {
+    "id": "10-014",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "Ética e moral",
+    "tags": [
+      "conceito",
+      "pegadinha-absoluta"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre ética e moral no serviço público, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "A ética é a reflexão teórica, filosófica, sobre o certo e o errado.",
+      "B": "A moral é o conjunto de regras e costumes praticados por um grupo e varia conforme a época e a cultura.",
+      "C": "Basta cumprir a lei para que o servidor aja de forma ética.",
+      "D": "Na administração pública, o ato legal mas imoral é inválido, pois a moralidade é princípio constitucional.",
+      "E": "Princípios são valores transformados em regras de conduta."
+    },
+    "correta": "C",
+    "explicacao": "Nem tudo que é legal é ético: a lei é o mínimo e a ética vai além. Desconfie de 'basta', 'sempre' e 'nunca'. As demais afirmações estão corretas: ética é reflexão e tende à universalidade; moral é prática e varia; a moralidade é princípio constitucional (art. 37).",
+    "artigo": "Ética no serviço público; CF, art. 37"
+  },
+  {
+    "id": "10-015",
+    "ficha": "10",
+    "bloco": "Legislação e Ética",
+    "assunto": "LGPD - incidente de segurança",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Ocorrendo um incidente de segurança (vazamento de dados) que possa causar risco relevante aos titulares, a LGPD determina que o controlador comunique o fato:",
+    "alternativas": {
+      "A": "somente à ANPD.",
+      "B": "somente aos titulares atingidos.",
+      "C": "ao Ministério Público, que notificará os titulares.",
+      "D": "ao operador, que fica responsável pelas providências.",
+      "E": "à ANPD e ao titular."
+    },
+    "correta": "E",
+    "explicacao": "Em incidente que possa causar risco relevante, o controlador comunica à ANPD E ao titular. Quem comunica é o controlador, não o operador.",
+    "artigo": "LGPD (incidente de segurança)"
+  }
+]

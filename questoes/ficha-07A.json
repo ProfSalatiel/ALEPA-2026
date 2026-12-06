@@ -1,0 +1,340 @@
+[
+  {
+    "id": "07A-001",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Organização administrativa",
+    "tags": [
+      "conceito",
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O Estado do Pará cria, dentro da SEDUC, uma Diretoria Regional de Ensino no Marajó. Esse fenômeno é exemplo de:",
+    "alternativas": {
+      "A": "descentralização por outorga.",
+      "B": "descentralização por delegação.",
+      "C": "concentração.",
+      "D": "desconcentração.",
+      "E": "centralização."
+    },
+    "correta": "D",
+    "explicacao": "Novo órgão dentro da mesma pessoa jurídica, com hierarquia: desconcentração. Macete: desCONcentração fica CONsigo mesma; descenTRAlização TRAnsfere para outra pessoa.",
+    "artigo": "Organização administrativa"
+  },
+  {
+    "id": "07A-002",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Organização administrativa",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um Município ribeirinho contrata, por concessão, uma empresa privada para operar as linhas de barco. Trata-se de:",
+    "alternativas": {
+      "A": "descentralização por delegação, que transfere apenas a execução do serviço.",
+      "B": "descentralização por outorga, que transfere a titularidade e a execução.",
+      "C": "desconcentração, com relação de hierarquia.",
+      "D": "descentralização por outorga, feita por contrato.",
+      "E": "concentração administrativa."
+    },
+    "correta": "A",
+    "explicacao": "Delegação (ou colaboração): por contrato (concessão, permissão) ou ato (autorização) a particular, transfere só a execução. Outorga: por lei, a entidade da administração indireta, transfere titularidade e execução.",
+    "artigo": "Organização administrativa"
+  },
+  {
+    "id": "07A-003",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Órgãos públicos",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo a teoria adotada no Brasil, a atuação do agente público é atribuída à pessoa jurídica a que ele pertence. Trata-se da teoria:",
+    "alternativas": {
+      "A": "do mandato.",
+      "B": "da representação.",
+      "C": "da dupla personalidade.",
+      "D": "da tutela.",
+      "E": "do órgão ou da imputação."
+    },
+    "correta": "E",
+    "explicacao": "Teoria do órgão ou da imputação (Otto Gierke): a atuação do agente é imputada à pessoa jurídica. As teorias do mandato e da representação foram rejeitadas.",
+    "artigo": "Órgãos públicos"
+  },
+  {
+    "id": "07A-004",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Administração indireta",
+    "tags": [
+      "pegadinha",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A sociedade de economia mista:",
+    "alternativas": {
+      "A": "é criada por lei específica e tem personalidade de direito público.",
+      "B": "pode adotar qualquer forma societária e tem capital exclusivamente público.",
+      "C": "tem sua criação autorizada por lei, personalidade de direito privado e forma de sociedade anônima.",
+      "D": "integra a administração direta.",
+      "E": "tem suas causas, quando da União, julgadas na Justiça Federal, como a empresa pública."
+    },
+    "correta": "C",
+    "explicacao": "Sociedade de economia mista: direito privado, autorizada por lei, maioria do capital votante com o poder público, sempre S.A., Justiça Estadual. Capital 100% público e qualquer forma societária é a empresa pública.",
+    "artigo": "CF, art. 37, XIX; Lei 13.303/2016"
+  },
+  {
+    "id": "07A-005",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Administração indireta",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as entidades da administração indireta, assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "A autarquia é criada por lei específica e tem personalidade de direito público.",
+      "B": "A agência reguladora é autarquia em regime especial, com dirigentes de mandato fixo.",
+      "C": "A agência executiva é nova entidade criada por lei para receber metas.",
+      "D": "A empresa pública tem capital 100% público e pode adotar qualquer forma societária.",
+      "E": "A fundação pública tem sua criação autorizada por lei, cabendo à lei complementar definir as áreas de atuação."
+    },
+    "correta": "C",
+    "explicacao": "Agência executiva não é nova entidade: é qualificação dada por decreto a autarquia ou fundação que tenha plano estratégico e celebre contrato de gestão.",
+    "artigo": "Administração indireta"
+  },
+  {
+    "id": "07A-006",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Terceiro setor",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A Organização Social (Lei 9.637/98) se vincula ao poder público por meio de:",
+    "alternativas": {
+      "A": "termo de parceria, com qualificação vinculada.",
+      "B": "contrato de concessão.",
+      "C": "convênio obrigatório.",
+      "D": "contrato de gestão, com qualificação discricionária.",
+      "E": "contrato de rateio anual."
+    },
+    "correta": "D",
+    "explicacao": "OS: contrato de Gestão, qualificação discricionária. OSCIP: termo de Parceria, qualificação vinculada. Contrato de rateio é dos consórcios públicos.",
+    "artigo": "Leis 9.637/98 e 9.790/99"
+  },
+  {
+    "id": "07A-007",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Consórcios públicos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre os consórcios públicos (Lei 11.107/2005), é correto afirmar:",
+    "alternativas": {
+      "A": "nascem de protocolo de intenções ratificado por lei de cada ente consorciado.",
+      "B": "só podem assumir personalidade de direito privado.",
+      "C": "os recursos são repassados por termo de parceria.",
+      "D": "a União pode participar de consórcio formado só por Municípios, sem os respectivos Estados.",
+      "E": "não integram a administração indireta em nenhuma hipótese."
+    },
+    "correta": "A",
+    "explicacao": "Consórcio nasce de protocolo de intenções ratificado por lei de cada ente; pode ser associação pública (direito público, integra a indireta de todos) ou pessoa de direito privado; recursos por contrato de rateio anual; a União só participa se os Estados dos Municípios consorciados também participarem.",
+    "artigo": "Lei 11.107/2005"
+  },
+  {
+    "id": "07A-008",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Atos administrativos - elementos",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "São elementos sempre vinculados do ato administrativo:",
+    "alternativas": {
+      "A": "motivo, objeto e forma.",
+      "B": "competência, finalidade e forma.",
+      "C": "objeto, finalidade e motivo.",
+      "D": "competência, motivo e objeto.",
+      "E": "forma, motivo e finalidade."
+    },
+    "correta": "B",
+    "explicacao": "CO-FI-FO-M-OB: competência, finalidade e forma são vinculados; motivo e objeto podem ser discricionários (ali está o mérito).",
+    "artigo": "Atos administrativos"
+  },
+  {
+    "id": "07A-009",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Atos administrativos - atributos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O atributo que permite à administração executar seus atos diretamente, sem necessidade de ordem judicial, como demolir construção que ameaça desabar, é a:",
+    "alternativas": {
+      "A": "autoexecutoriedade.",
+      "B": "tipicidade.",
+      "C": "presunção de legitimidade.",
+      "D": "imperatividade.",
+      "E": "coercibilidade judicial."
+    },
+    "correta": "A",
+    "explicacao": "Autoexecutoriedade: executa sem ordem judicial. Não está em todos os atos: multa não paga é cobrada na Justiça.",
+    "artigo": "Atributos (PATI)"
+  },
+  {
+    "id": "07A-010",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Teoria dos motivos determinantes",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "O Secretário exonera um ocupante de cargo em comissão declarando \"falta de verba\" e, na semana seguinte, nomeia outra pessoa para o mesmo cargo. Pela teoria dos motivos determinantes, a exoneração é:",
+    "alternativas": {
+      "A": "válida, porque o cargo em comissão é de livre exoneração e o motivo declarado é irrelevante.",
+      "B": "válida, porque o Judiciário não controla o mérito administrativo.",
+      "C": "anulável, podendo ser convalidada pela própria administração.",
+      "D": "revogável apenas pelo Judiciário.",
+      "E": "nula, porque o motivo declarado vincula o administrador e se mostrou falso."
+    },
+    "correta": "E",
+    "explicacao": "Declarado o motivo, o administrador fica preso a ele; motivo falso torna o ato nulo. Vício de motivo não se convalida.",
+    "artigo": "Teoria dos motivos determinantes"
+  },
+  {
+    "id": "07A-011",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Extinção dos atos",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A extinção de ato válido por razões de conveniência e oportunidade, com efeitos ex nunc, denomina-se:",
+    "alternativas": {
+      "A": "anulação.",
+      "B": "cassação.",
+      "C": "revogação.",
+      "D": "contraposição.",
+      "E": "caducidade."
+    },
+    "correta": "C",
+    "explicacao": "Revogação: ato válido, conveniência e oportunidade, só a administração, ex nunc. Anulação: ilegalidade, ex tunc. Cassação: beneficiário descumpriu condições. Caducidade: lei nova incompatível.",
+    "artigo": "Extinção dos atos"
+  },
+  {
+    "id": "07A-012",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Extinção dos atos",
+    "tags": [
+      "pegadinha",
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Dos atos abaixo, o único que pode ser objeto de revogação é:",
+    "alternativas": {
+      "A": "ato vinculado.",
+      "B": "ato já consumado.",
+      "C": "ato que gerou direito adquirido.",
+      "D": "certidão (ato enunciativo).",
+      "E": "autorização de uso de bem público ainda em vigor."
+    },
+    "correta": "E",
+    "explicacao": "Não se revogam: atos vinculados, consumados, que geraram direito adquirido, enunciativos e os que integram procedimento ultrapassado. A autorização é discricionária e precária, logo pode ser revogada.",
+    "artigo": "Extinção dos atos"
+  },
+  {
+    "id": "07A-013",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Convalidação e decadência",
+    "tags": [
+      "prazo",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa correta sobre convalidação e decadência.",
+    "alternativas": {
+      "A": "O vício de finalidade pode ser convalidado.",
+      "B": "O direito de anular atos favoráveis ao destinatário decai em 5 anos, salvo má-fé.",
+      "C": "O vício de competência exclusiva admite convalidação.",
+      "D": "A convalidação produz efeitos apenas ex nunc.",
+      "E": "O vício de objeto é sanável."
+    },
+    "correta": "B",
+    "explicacao": "Decadência: 5 anos, salvo má-fé (Lei 9.784, art. 54; no Pará, Lei 8.972, art. 67). Convalidação tem efeito retroativo e só cabe para vício de competência não exclusiva e de forma não essencial; motivo, objeto e finalidade não se convalidam.",
+    "artigo": "Lei 9.784/99, art. 54; Lei 8.972/2020, arts. 67 e 68"
+  },
+  {
+    "id": "07A-014",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Poderes administrativos",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O poder que permite à administração punir um aluno de escola pública por infração ao regimento escolar é o:",
+    "alternativas": {
+      "A": "poder de polícia.",
+      "B": "poder disciplinar.",
+      "C": "poder regulamentar.",
+      "D": "poder hierárquico.",
+      "E": "poder normativo."
+    },
+    "correta": "B",
+    "explicacao": "Disciplinar alcança servidores e particulares com vínculo especial (contratados, alunos de escola pública). O particular comum é alcançado pelo poder de polícia.",
+    "artigo": "Poderes administrativos"
+  },
+  {
+    "id": "07A-015",
+    "ficha": "07A",
+    "bloco": "Específicos",
+    "assunto": "Abuso de autoridade",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre a Lei 13.869/2019, é correto afirmar:",
+    "alternativas": {
+      "A": "a perda do cargo é efeito automático de qualquer condenação.",
+      "B": "os crimes nela previstos admitem a forma culposa.",
+      "C": "membros do Poder Judiciário e do Ministério Público não podem ser sujeitos ativos.",
+      "D": "a divergência na interpretação da lei, por si só, não configura abuso de autoridade.",
+      "E": "a ação penal é pública condicionada à representação da vítima."
+    },
+    "correta": "D",
+    "explicacao": "Proíbe o crime de hermenêutica. Exige dolo específico (não há forma culposa); alcança juízes, MP e todo agente público; ação penal pública incondicionada; perda do cargo depende de reincidência e deve ser declarada motivadamente.",
+    "artigo": "Lei 13.869/2019, art. 1º, § 2º"
+  }
+]

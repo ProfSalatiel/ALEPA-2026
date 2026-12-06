@@ -1,0 +1,341 @@
+[
+  {
+    "id": "01-001",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Fases do processo legislativo",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considerando as fases do processo legislativo, a lei nasce:",
+    "alternativas": {
+      "A": "com a promulgação, que atesta a sua existência.",
+      "B": "com a publicação, que a torna obrigatória.",
+      "C": "com a sanção ou com a derrubada do veto.",
+      "D": "com a apresentação do projeto pela autoridade competente.",
+      "E": "com a aprovação da redação final pelo Legislativo."
+    },
+    "correta": "C",
+    "explicacao": "A lei nasce com a sanção (ou com a derrubada do veto). Promulgação e publicação, na fase complementar, não criam a lei: a promulgação atesta que ela existe e a publicação a torna conhecida e obrigatória. A apresentação do projeto é a fase introdutória.",
+    "artigo": "CF, arts. 59 a 69"
+  },
+  {
+    "id": "01-002",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Espécies normativas - quórum e sanção",
+    "tags": [
+      "quórum",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as espécies normativas da Constituição Federal, é correto afirmar:",
+    "alternativas": {
+      "A": "A lei complementar é aprovada por maioria absoluta e está sujeita a sanção ou veto.",
+      "B": "A emenda constitucional é aprovada por 3/5, em dois turnos, e vai à sanção do Presidente da República.",
+      "C": "O decreto legislativo é promulgado pelo chefe do Poder Executivo.",
+      "D": "A resolução exige maioria absoluta para ser aprovada.",
+      "E": "A lei ordinária exige maioria absoluta, presente a maioria simples."
+    },
+    "correta": "A",
+    "explicacao": "Lei complementar: maioria absoluta (art. 69), com sanção. Emenda constitucional não tem sanção nem veto (é promulgada pelas Mesas). Decreto legislativo e resolução são aprovados por maioria simples e promulgados pelo Legislativo. Lei ordinária: maioria simples, presente a maioria absoluta (art. 47), e não o contrário.",
+    "artigo": "CF, arts. 47, 59, 60 e 69"
+  },
+  {
+    "id": "01-003",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Emenda à Constituição Federal - iniciativa",
+    "tags": [
+      "iniciativa",
+      "pará-x-cf"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o art. 60 da Constituição Federal, NÃO tem iniciativa para propor emenda à Constituição Federal:",
+    "alternativas": {
+      "A": "um terço, no mínimo, dos membros da Câmara dos Deputados.",
+      "B": "um terço, no mínimo, dos membros do Senado Federal.",
+      "C": "o Presidente da República.",
+      "D": "mais da metade das Assembleias Legislativas, cada uma pela maioria relativa de seus membros.",
+      "E": "a iniciativa popular, subscrita por 1% do eleitorado nacional."
+    },
+    "correta": "E",
+    "explicacao": "Na CF, propõem emenda: 1/3 da Câmara ou do Senado, o Presidente da República e mais da metade das Assembleias (maioria relativa de cada uma). Não há iniciativa popular de PEC no texto federal. Pegadinha com o Pará: a Constituição do Pará admite iniciativa popular de PEC.",
+    "artigo": "CF, art. 60"
+  },
+  {
+    "id": "01-004",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Iniciativa popular federal",
+    "tags": [
+      "fração",
+      "pará-x-cf"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A iniciativa popular de lei no âmbito federal exige projeto subscrito por, no mínimo:",
+    "alternativas": {
+      "A": "0,5% do eleitorado nacional, distribuído por pelo menos cinco Estados.",
+      "B": "1% do eleitorado nacional, distribuído por pelo menos cinco Estados, com não menos de 0,3% dos eleitores de cada um deles.",
+      "C": "1% do eleitorado nacional, distribuído por pelo menos nove Estados.",
+      "D": "0,5% do eleitorado nacional, com 0,3% em cada Estado.",
+      "E": "1% do eleitorado nacional, distribuído por pelo menos cinco Estados, com não menos de 0,5% dos eleitores de cada um deles."
+    },
+    "correta": "B",
+    "explicacao": "Federal: 1% do eleitorado nacional, em pelo menos 5 Estados, com no mínimo 0,3% dos eleitores de cada um. No Pará (CE, art. 8º), o mínimo é 0,5% do eleitorado do Estado: a banca mistura os dois percentuais.",
+    "artigo": "CF, art. 61; CE-PA, art. 8º"
+  },
+  {
+    "id": "01-005",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Vício de iniciativa",
+    "tags": [
+      "iniciativa",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Um Deputado apresenta projeto que cria cargos na administração direta do Estado, matéria de iniciativa privativa do Governador. O projeto é aprovado e o Governador o sanciona. Nesse caso, a lei é:",
+    "alternativas": {
+      "A": "válida, porque a sanção supre o vício de iniciativa.",
+      "B": "válida, desde que aprovada pela maioria absoluta da Assembleia.",
+      "C": "válida, porque o Governador manifestou concordância.",
+      "D": "inconstitucional, porque a sanção não corrige o vício de iniciativa.",
+      "E": "inconstitucional apenas se o Governador a tivesse vetado."
+    },
+    "correta": "D",
+    "explicacao": "Criar cargos na administração direta é iniciativa privativa do chefe do Executivo. Se um parlamentar apresenta o projeto, a lei é inconstitucional, mesmo que o Governador sancione depois: a sanção não corrige o vício de iniciativa.",
+    "artigo": "CF, art. 61 (por simetria)"
+  },
+  {
+    "id": "01-006",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Urgência constitucional",
+    "tags": [
+      "prazo",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a urgência constitucional prevista no art. 64 da Constituição Federal, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "O chefe do Executivo pode solicitar urgência para projetos de sua iniciativa.",
+      "B": "Se a Casa não se manifestar em 45 dias, a matéria passa a sobrestar as demais deliberações.",
+      "C": "Os prazos não correm no período de recesso.",
+      "D": "A urgência aplica-se também aos projetos de código.",
+      "E": "O sobrestamento não alcança as deliberações com prazo constitucional determinado."
+    },
+    "correta": "D",
+    "explicacao": "A urgência NÃO se aplica a projetos de código. As demais estão corretas: pedido do chefe do Executivo em projetos de sua iniciativa; 45 dias para trancar a pauta (salvo deliberações com prazo constitucional determinado); prazos suspensos no recesso.",
+    "artigo": "CF, art. 64"
+  },
+  {
+    "id": "01-007",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Veto - apreciação na CF",
+    "tags": [
+      "quórum",
+      "prazo",
+      "pará-x-cf"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na Constituição Federal, o veto será apreciado no prazo de ____ e só poderá ser rejeitado pelo voto da ____. Completam correta e respectivamente as lacunas:",
+    "alternativas": {
+      "A": "30 dias; maioria absoluta, em escrutínio secreto",
+      "B": "30 dias; maioria absoluta, em votação aberta",
+      "C": "15 dias úteis; maioria simples, em votação aberta",
+      "D": "45 dias; maioria de três quintos",
+      "E": "30 dias; maioria de dois terços, em votação aberta"
+    },
+    "correta": "B",
+    "explicacao": "Na CF, desde a EC 76/2013, o veto é apreciado em 30 dias e derrubado pela maioria absoluta em votação ABERTA. Na ALEPA (CE-PA, art. 108), a rejeição é por maioria absoluta em escrutínio SECRETO: a letra A é a regra do Pará. 15 dias úteis é o prazo para sancionar ou vetar.",
+    "artigo": "CF, art. 66"
+  },
+  {
+    "id": "01-008",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Sanção e veto - características",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere as afirmações sobre o veto:\nI. O veto é irretratável: depois de comunicado, o chefe do Executivo não pode voltar atrás.\nII. Existe veto tácito quando o chefe do Executivo silencia por 15 dias úteis.\nIII. O veto parcial pode recair sobre palavra isolada, desde que mantido o sentido do dispositivo.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "A",
+    "explicacao": "Só I está correta. II está errada: o silêncio por 15 dias úteis gera sanção tácita; não existe veto tácito, porque o veto é sempre expresso e motivado. III está errada: o veto parcial só abrange texto integral de artigo, parágrafo, inciso ou alínea.",
+    "artigo": "CF, art. 66"
+  },
+  {
+    "id": "01-009",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Projeto rejeitado x PEC rejeitada",
+    "tags": [
+      "quórum",
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre a reapresentação de matéria rejeitada, segundo a Constituição Federal, é correto afirmar:",
+    "alternativas": {
+      "A": "A PEC rejeitada pode ser reapresentada na mesma sessão legislativa por proposta da maioria absoluta.",
+      "B": "O projeto de lei rejeitado nunca pode ser reapresentado na mesma sessão legislativa.",
+      "C": "A PEC rejeitada pode ser reapresentada na mesma sessão legislativa por proposta de três quintos.",
+      "D": "O projeto de lei rejeitado só pode ser reapresentado na legislatura seguinte.",
+      "E": "O projeto de lei rejeitado pode ser reapresentado na mesma sessão legislativa por proposta da maioria absoluta dos membros; a PEC rejeitada, não."
+    },
+    "correta": "E",
+    "explicacao": "Projeto de lei rejeitado (art. 67): volta na mesma sessão legislativa só por proposta da maioria absoluta. PEC rejeitada ou prejudicada: nunca na mesma sessão legislativa, sem exceção.",
+    "artigo": "CF, arts. 60 e 67"
+  },
+  {
+    "id": "01-010",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "Lei delegada na CF",
+    "tags": [
+      "pará-x-cf",
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a lei delegada na Constituição Federal, é correto afirmar:",
+    "alternativas": {
+      "A": "A delegação ao chefe do Executivo tem a forma de decreto legislativo.",
+      "B": "Matéria reservada à lei complementar pode ser delegada.",
+      "C": "A delegação tem a forma de resolução e, se esta exigir apreciação do projeto pelo Legislativo, a votação será única, vedada qualquer emenda.",
+      "D": "Os planos plurianuais, as diretrizes orçamentárias e os orçamentos podem ser objeto de delegação.",
+      "E": "Havendo apreciação pelo Legislativo, a votação ocorre em dois turnos, admitidas emendas."
+    },
+    "correta": "C",
+    "explicacao": "Na CF, a delegação é feita por resolução; se ela exigir apreciação, a votação é única e sem emendas. Decreto legislativo é a forma no Pará (pegadinha clássica). Não podem ser delegados: matéria de lei complementar, competência exclusiva do Legislativo, organização do Judiciário e do MP, nacionalidade, cidadania, direitos individuais, políticos e eleitorais, PPA, LDO e orçamento.",
+    "artigo": "CF, art. 68"
+  },
+  {
+    "id": "01-011",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "LC 95 - vacatio legis",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Segundo a LC 95/1998, a contagem do prazo de vacatio legis:",
+    "alternativas": {
+      "A": "exclui a data da publicação e inclui o último dia do prazo.",
+      "B": "faz a lei entrar em vigor no último dia do prazo.",
+      "C": "exclui a data da publicação e o último dia do prazo.",
+      "D": "é feita em dias úteis.",
+      "E": "inclui a data da publicação e o último dia do prazo, e a lei entra em vigor no dia seguinte ao da consumação integral do prazo."
+    },
+    "correta": "E",
+    "explicacao": "Pelo art. 8º, § 1º, a contagem inclui a data da publicação e o último dia do prazo; a lei entra em vigor no dia seguinte à consumação integral. Fórmula: 'Esta lei entra em vigor após decorridos (número) dias de sua publicação oficial.'",
+    "artigo": "LC 95/1998, art. 8º, § 1º"
+  },
+  {
+    "id": "01-012",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "LC 95 - cláusula de revogação",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo a LC 95/1998, a cláusula de revogação:",
+    "alternativas": {
+      "A": "deve usar a fórmula 'revogam-se as disposições em contrário'.",
+      "B": "pode ser omitida quando a lei nova for incompatível com a anterior.",
+      "C": "deverá enumerar, expressamente, as leis ou disposições legais revogadas.",
+      "D": "pode reaproveitar o número de dispositivo revogado.",
+      "E": "integra a parte preliminar da lei, logo após a ementa."
+    },
+    "correta": "C",
+    "explicacao": "Art. 9º: a cláusula de revogação enumera expressamente o que é revogado; a fórmula genérica 'revogam-se as disposições em contrário' está errada pela técnica. Ela fica na parte final, com as disposições de transição e a cláusula de vigência. Reaproveitar número de dispositivo revogado é vedado (art. 12).",
+    "artigo": "LC 95/1998, arts. 3º e 9º"
+  },
+  {
+    "id": "01-013",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "LC 95 - articulação",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Quanto à articulação das leis na LC 95/1998, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "Os artigos são numerados em ordinal até o nono (Art. 9º).",
+      "B": "Os incisos são indicados por letras minúsculas seguidas de parêntese.",
+      "C": "Havendo um só parágrafo, usa-se a expressão 'Parágrafo único', por extenso.",
+      "D": "Os itens são indicados por algarismos arábicos.",
+      "E": "A partir do artigo dez, usa-se o cardinal seguido de ponto (Art. 10.)."
+    },
+    "correta": "B",
+    "explicacao": "Incisos usam algarismos romanos (I, II, III). Letras minúsculas com parêntese são as alíneas. Hierarquia: artigo, parágrafo ou inciso, alínea, item.",
+    "artigo": "LC 95/1998, art. 10"
+  },
+  {
+    "id": "01-014",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "LC 95 - estrutura da lei",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "De acordo com a LC 95/1998, integra a parte FINAL da lei:",
+    "alternativas": {
+      "A": "a epígrafe.",
+      "B": "a ementa.",
+      "C": "o preâmbulo.",
+      "D": "a cláusula de vigência.",
+      "E": "o enunciado do objeto e o âmbito de aplicação."
+    },
+    "correta": "D",
+    "explicacao": "Parte final: disposições de transição, cláusula de vigência e cláusula de revogação. Epígrafe, ementa, preâmbulo e enunciado do objeto compõem a parte preliminar. O conteúdo das normas é a parte normativa.",
+    "artigo": "LC 95/1998, art. 3º"
+  },
+  {
+    "id": "01-015",
+    "ficha": "01",
+    "bloco": "Específicos",
+    "assunto": "LC 95 - alteração das leis",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Uma lei estadual precisa receber um novo artigo entre os arts. 15 e 16 e ter a redação do art. 20 alterada. Segundo a LC 95/1998:",
+    "alternativas": {
+      "A": "o novo artigo será o Art. 15-A, e o art. 20 alterado receberá a indicação (NR) ao final.",
+      "B": "o novo artigo será o Art. 15-a, com letra minúscula.",
+      "C": "o novo artigo poderá usar o número de um artigo revogado da mesma lei.",
+      "D": "todos os artigos posteriores ao 15 deverão ser renumerados.",
+      "E": "o novo artigo será numerado como Art. 15.1."
+    },
+    "correta": "A",
+    "explicacao": "Art. 12: acréscimo usa letra maiúscula (Art. 15-A); nova redação é marcada com '(NR)'; é vedado aproveitar o número de dispositivo revogado ou vetado. Não se renumeram os artigos seguintes.",
+    "artigo": "LC 95/1998, art. 12"
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "14-001",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Dimensões",
+    "tags": [
+      "conceito",
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Os direitos humanos de primeira dimensão estão ligados ao valor da:",
+    "alternativas": {
+      "A": "igualdade.",
+      "B": "fraternidade.",
+      "C": "solidariedade.",
+      "D": "liberdade.",
+      "E": "democracia."
+    },
+    "correta": "D",
+    "explicacao": "Lema francês na ordem: Liberdade (1ª), Igualdade (2ª), Fraternidade (3ª).",
+    "artigo": "Dimensões (gerações)"
+  },
+  {
+    "id": "14-002",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Dimensões",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O direito ao meio ambiente ecologicamente equilibrado é exemplo de direito de:",
+    "alternativas": {
+      "A": "primeira dimensão.",
+      "B": "segunda dimensão.",
+      "C": "terceira dimensão.",
+      "D": "quinta dimensão, segundo Bonavides.",
+      "E": "direito individual de liberdade."
+    },
+    "correta": "C",
+    "explicacao": "3ª dimensão: fraternidade, direitos difusos e coletivos (meio ambiente, paz, desenvolvimento, patrimônio comum da humanidade). Para Bonavides, a 5ª é o direito à paz.",
+    "artigo": "Dimensões (gerações)"
+  },
+  {
+    "id": "14-003",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Dimensões",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Os direitos sociais, como saúde e educação, exigem do Estado, predominantemente:",
+    "alternativas": {
+      "A": "prestações positivas.",
+      "B": "abstenção.",
+      "C": "neutralidade.",
+      "D": "apenas fiscalização.",
+      "E": "titularidade coletiva."
+    },
+    "correta": "A",
+    "explicacao": "2ª dimensão (igualdade): direitos positivos, o Estado deve agir. 1ª dimensão: abstenção (direitos negativos).",
+    "artigo": "Dimensões (gerações)"
+  },
+  {
+    "id": "14-004",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Dimensões",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as dimensões dos direitos humanos, assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "A primeira dimensão abrange direitos civis e políticos, como vida, liberdade e voto.",
+      "B": "A segunda dimensão abrange direitos sociais, econômicos e culturais.",
+      "C": "Para Bonavides, a quinta dimensão corresponde ao direito à paz.",
+      "D": "Prefere-se o termo \"dimensões\" porque uma não substitui a outra: elas se somam.",
+      "E": "O termo \"gerações\" é preferido porque cada geração de direitos substitui a anterior."
+    },
+    "correta": "E",
+    "explicacao": "É o contrário: prefere-se \"dimensões\" justamente porque os direitos se somam, não se substituem.",
+    "artigo": "Dimensões (gerações)"
+  },
+  {
+    "id": "14-005",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Características",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A característica segundo a qual os direitos humanos não se perdem pelo decurso do tempo sem uso é a:",
+    "alternativas": {
+      "A": "inalienabilidade.",
+      "B": "irrenunciabilidade.",
+      "C": "imprescritibilidade.",
+      "D": "complementaridade.",
+      "E": "historicidade."
+    },
+    "correta": "C",
+    "explicacao": "Imprescritibilidade: não se perdem pelo tempo. Inalienabilidade: não se vendem nem se transferem. Irrenunciabilidade: ninguém pode abrir mão.",
+    "artigo": "Características"
+  },
+  {
+    "id": "14-006",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Características",
+    "tags": [
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A característica segundo a qual os direitos humanos não são absolutos, podendo ser ponderados quando entram em conflito, é a:",
+    "alternativas": {
+      "A": "universalidade.",
+      "B": "relatividade (limitabilidade).",
+      "C": "indivisibilidade.",
+      "D": "vedação do retrocesso.",
+      "E": "imprescritibilidade."
+    },
+    "correta": "B",
+    "explicacao": "Relatividade ou limitabilidade: não são absolutos e podem ser ponderados.",
+    "artigo": "Características"
+  },
+  {
+    "id": "14-007",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Características",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Uma vez reconhecidos, os direitos humanos não podem ser suprimidos ou reduzidos. Essa ideia corresponde à:",
+    "alternativas": {
+      "A": "historicidade.",
+      "B": "complementaridade.",
+      "C": "inalienabilidade.",
+      "D": "relatividade.",
+      "E": "vedação do retrocesso."
+    },
+    "correta": "E",
+    "explicacao": "Vedação do retrocesso: direito reconhecido não pode ser suprimido nem reduzido. Historicidade: surgem e evoluem com a história.",
+    "artigo": "Características"
+  },
+  {
+    "id": "14-008",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Direitos humanos x fundamentais",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A diferença usual entre direitos humanos e direitos fundamentais é que estes:",
+    "alternativas": {
+      "A": "são exclusivos de estrangeiros.",
+      "B": "não protegem a dignidade.",
+      "C": "estão positivados na Constituição de um Estado.",
+      "D": "têm origem apenas em tratados internacionais.",
+      "E": "valem em qualquer tempo e lugar, independentemente do ordenamento."
+    },
+    "correta": "C",
+    "explicacao": "O conteúdo pode ser o mesmo; muda onde está escrito. Tratado ou declaração: direito humano. Constituição de um Estado: direito fundamental, válido dentro daquele ordenamento.",
+    "artigo": "Direitos humanos x direitos fundamentais"
+  },
+  {
+    "id": "14-009",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Tratados de direitos humanos",
+    "tags": [
+      "quórum",
+      "números"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Segundo a CF (art. 5º, § 3º), o tratado de direitos humanos equivale a emenda constitucional quando aprovado em cada Casa do Congresso:",
+    "alternativas": {
+      "A": "em turno único, por maioria absoluta.",
+      "B": "em dois turnos, por 2/3 dos votos.",
+      "C": "em dois turnos, por maioria absoluta.",
+      "D": "em dois turnos, por 3/5 dos votos.",
+      "E": "em turno único, por 3/5 dos votos."
+    },
+    "correta": "D",
+    "explicacao": "Dois turnos, 3/5 dos votos, em cada Casa: equivale a emenda constitucional.",
+    "artigo": "CF, art. 5º, § 3º"
+  },
+  {
+    "id": "14-010",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Fundamentação",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A corrente que sustenta que os direitos humanos são anteriores ao Estado e decorrem da natureza humana ou da razão é o:",
+    "alternativas": {
+      "A": "jusnaturalismo.",
+      "B": "positivismo.",
+      "C": "relativismo cultural.",
+      "D": "historicismo.",
+      "E": "contratualismo."
+    },
+    "correta": "A",
+    "explicacao": "Jusnaturalismo: direitos naturais, anteriores ao Estado. Positivismo: só existem se previstos em norma escrita. Historicismo: conquistas de lutas sociais.",
+    "artigo": "Fundamentação e genealogia"
+  },
+  {
+    "id": "14-011",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Fundamentação - Bobbio",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Para Norberto Bobbio, o grande problema dos direitos humanos, hoje, é:",
+    "alternativas": {
+      "A": "fundamentá-los filosoficamente.",
+      "B": "protegê-los, isto é, efetivá-los.",
+      "C": "positivá-los nas Constituições.",
+      "D": "universalizá-los contra o relativismo.",
+      "E": "limitá-los em favor do Estado."
+    },
+    "correta": "B",
+    "explicacao": "Bobbio: o problema hoje não é fundamentar os direitos humanos, mas protegê-los. Também é dele a ideia historicista de que os direitos \"nascem quando devem ou podem nascer\".",
+    "artigo": "Fundamentação e genealogia"
+  },
+  {
+    "id": "14-012",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Paradoxo",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O chamado paradoxo dos direitos humanos consiste no fato de que:",
+    "alternativas": {
+      "A": "os direitos humanos só valem para os cidadãos do Estado que os reconhece.",
+      "B": "o Estado é, ao mesmo tempo, quem mais viola e quem deve garantir esses direitos.",
+      "C": "os direitos de 1ª dimensão anulam os de 2ª dimensão.",
+      "D": "os tratados internacionais não podem ser incorporados ao direito interno.",
+      "E": "os direitos humanos são absolutos, mas podem ser renunciados."
+    },
+    "correta": "B",
+    "explicacao": "Paradoxo: o Estado viola e deve garantir; e a proclamação de direitos universais convive com sua negação na prática.",
+    "artigo": "Fundamentação e genealogia"
+  },
+  {
+    "id": "14-013",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Universalismo x relativismo",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre o debate entre universalismo e relativismo cultural, é correto afirmar:",
+    "alternativas": {
+      "A": "o relativismo sustenta que os direitos humanos valem para todos pela simples condição humana.",
+      "B": "os críticos do universalismo apontam o risco de justificar violações em nome da tradição.",
+      "C": "a Declaração de Viena (1993) adotou o relativismo cultural.",
+      "D": "a Declaração de Viena (1993) adotou o universalismo, considerando as particularidades nacionais e regionais.",
+      "E": "o universalismo nega a existência de valores morais universais."
+    },
+    "correta": "D",
+    "explicacao": "Viena 1993: universalismo, levando em conta as particularidades, com direitos universais, indivisíveis, interdependentes e inter-relacionados. O risco de justificar violações em nome da tradição é apontado contra o relativismo; ao universalismo se critica impor valores ocidentais.",
+    "artigo": "Universalismo x relativismo cultural"
+  },
+  {
+    "id": "14-014",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Afirmação histórica",
+    "tags": [
+      "datas"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A Declaração Universal dos Direitos Humanos foi proclamada em:",
+    "alternativas": {
+      "A": "1789.",
+      "B": "1919.",
+      "C": "1993.",
+      "D": "1945.",
+      "E": "1948."
+    },
+    "correta": "E",
+    "explicacao": "DUDH: 1948 (a Carta da ONU é de 1945). 1789: Declaração francesa. 1919: Constituição de Weimar. 1993: Declaração de Viena.",
+    "artigo": "Afirmação histórica"
+  },
+  {
+    "id": "14-015",
+    "ficha": "14",
+    "bloco": "Específicos",
+    "assunto": "Afirmação histórica",
+    "tags": [
+      "datas",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Os primeiros direitos sociais previstos em Constituições surgiram nas Constituições:",
+    "alternativas": {
+      "A": "do México (1917) e de Weimar (1919).",
+      "B": "da Declaração de Direitos da Virgínia (1776) e da Declaração francesa (1789).",
+      "C": "da Inglaterra, com a Magna Carta (1215) e o Bill of Rights (1689).",
+      "D": "da Carta da ONU (1945) e da Declaração Universal (1948).",
+      "E": "da Virgínia (1776) e do México (1917)."
+    },
+    "correta": "A",
+    "explicacao": "México (1917) e Weimar (1919) trouxeram os primeiros direitos sociais constitucionais. A Magna Carta (1215) limitou o poder do rei; o Bill of Rights (1689) afirmou a supremacia do Parlamento.",
+    "artigo": "Afirmação histórica"
+  }
+]

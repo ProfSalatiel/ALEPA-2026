@@ -1,0 +1,339 @@
+[
+  {
+    "id": "13-001",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Word x Writer - atalhos",
+    "tags": [
+      "pegadinha",
+      "atalho"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O atalho Ctrl + B, no Microsoft Word em português e no LibreOffice Writer, executa, respectivamente:",
+    "alternativas": {
+      "A": "negrito e salvar.",
+      "B": "salvar e negrito.",
+      "C": "salvar e salvar.",
+      "D": "negrito e negrito.",
+      "E": "abrir e negrito."
+    },
+    "correta": "B",
+    "explicacao": "O Word em português traduziu os atalhos (Baixar = salvar; Negrito = Ctrl + N). O Writer manteve os do inglês (Bold = Ctrl + B; Save = Ctrl + S).",
+    "artigo": "Word e Writer"
+  },
+  {
+    "id": "13-002",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Windows - Lixeira",
+    "tags": [
+      "pegadinha",
+      "atalho"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "No Windows, o atalho que exclui um arquivo permanentemente, sem passar pela Lixeira, é:",
+    "alternativas": {
+      "A": "Delete.",
+      "B": "Ctrl + Delete.",
+      "C": "Shift + Delete.",
+      "D": "Alt + Delete.",
+      "E": "Ctrl + Z."
+    },
+    "correta": "C",
+    "explicacao": "Shift + Delete exclui direto. Delete envia para a Lixeira. Arquivos de pen drive e de unidades de rede também não passam pela Lixeira.",
+    "artigo": "Windows 10 e 11"
+  },
+  {
+    "id": "13-003",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Windows - atalhos",
+    "tags": [
+      "atalho"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "No Windows, os atalhos Win + E, Win + L e Ctrl + Shift + Esc abrem ou executam, respectivamente:",
+    "alternativas": {
+      "A": "Explorador de Arquivos, bloqueio do computador e Gerenciador de Tarefas.",
+      "B": "Executar, bloqueio do computador e Configurações.",
+      "C": "Explorador de Arquivos, área de trabalho e Gerenciador de Tarefas.",
+      "D": "Configurações, Executar e Gerenciador de Tarefas.",
+      "E": "Explorador de Arquivos, bloqueio do computador e Executar."
+    },
+    "correta": "A",
+    "explicacao": "Win + E: Explorador. Win + L: bloqueia. Ctrl + Shift + Esc: Gerenciador de Tarefas. Win + D mostra a área de trabalho; Win + R é Executar; Win + I, Configurações.",
+    "artigo": "Windows 10 e 11"
+  },
+  {
+    "id": "13-004",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Windows - arquivos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a manipulação de arquivos no Windows, assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "Arrastar um arquivo para outra unidade, com o mouse, copia o arquivo.",
+      "B": "Arrastar com a tecla Shift pressionada move o arquivo.",
+      "C": "Apagar um atalho (.lnk) não apaga o arquivo original.",
+      "D": "F2 renomeia o arquivo ou a pasta selecionada.",
+      "E": "Arrastar um arquivo para outra pasta da mesma unidade, com o mouse, copia o arquivo."
+    },
+    "correta": "E",
+    "explicacao": "Na mesma unidade, arrastar move; para outra unidade, copia. Com Ctrl, copia; com Shift, move.",
+    "artigo": "Windows 10 e 11"
+  },
+  {
+    "id": "13-005",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Hardware",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A memória principal do computador, volátil, que guarda os dados e programas em uso e é apagada ao desligar, é a:",
+    "alternativas": {
+      "A": "ROM.",
+      "B": "SSD.",
+      "C": "cache de disco.",
+      "D": "RAM.",
+      "E": "BIOS."
+    },
+    "correta": "D",
+    "explicacao": "RAM: principal e volátil. ROM: não volátil, guarda o firmware (BIOS/UEFI). SSD é armazenamento em memória flash.",
+    "artigo": "Hardware e periféricos"
+  },
+  {
+    "id": "13-006",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Excel - funções",
+    "tags": [
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Numa planilha, A1 = 5, A2 = 10, A3 = \"texto\" e A4 está vazia. Os resultados de =CONT.NÚM(A1:A4), =CONT.VALORES(A1:A4) e =SOMA(A1:A4) são, respectivamente:",
+    "alternativas": {
+      "A": "2, 3 e 15.",
+      "B": "2, 4 e 15.",
+      "C": "2, 3 e #VALOR!.",
+      "D": "3, 4 e 15.",
+      "E": "3, 3 e 15."
+    },
+    "correta": "A",
+    "explicacao": "CONT.NÚM conta só números (2). CONT.VALORES conta células não vazias (3). SOMA ignora o texto (15).",
+    "artigo": "Excel e Calc"
+  },
+  {
+    "id": "13-007",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Excel - referências",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A célula C1 contém a fórmula =A1+B1 e é copiada para a célula C2. A fórmula em C2 será:",
+    "alternativas": {
+      "A": "=A1+B1",
+      "B": "=A2+B2",
+      "C": "=B1+C1",
+      "D": "=A1+B2",
+      "E": "=A2+B1"
+    },
+    "correta": "B",
+    "explicacao": "Referência relativa muda ao copiar: uma linha abaixo, A1 vira A2 e B1 vira B2.",
+    "artigo": "Excel e Calc"
+  },
+  {
+    "id": "13-008",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Excel - erros",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Excel, a mensagem de erro #N/D costuma indicar:",
+    "alternativas": {
+      "A": "divisão por zero.",
+      "B": "nome de função digitado errado.",
+      "C": "valor não encontrado, comum no PROCV.",
+      "D": "coluna estreita demais para exibir o valor.",
+      "E": "referência a célula apagada."
+    },
+    "correta": "C",
+    "explicacao": "#N/D: valor não encontrado. #DIV/0!: divisão por zero. #NOME?: função com nome errado. ####: coluna estreita. #REF!: referência inválida.",
+    "artigo": "Excel e Calc"
+  },
+  {
+    "id": "13-009",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "PowerPoint",
+    "tags": [
+      "atalho",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "No PowerPoint, a tecla que inicia a apresentação a partir do slide atual é:",
+    "alternativas": {
+      "A": "F5.",
+      "B": "Ctrl + F5.",
+      "C": "F7.",
+      "D": "Esc.",
+      "E": "Shift + F5."
+    },
+    "correta": "E",
+    "explicacao": "F5 inicia do primeiro slide; Shift + F5, do slide atual; Esc encerra.",
+    "artigo": "PowerPoint e Impress"
+  },
+  {
+    "id": "13-010",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Redes - intranet",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A rede privada de uma organização, que utiliza as mesmas tecnologias da internet, como navegador e HTTP, é a:",
+    "alternativas": {
+      "A": "intranet.",
+      "B": "extranet.",
+      "C": "WAN.",
+      "D": "internet.",
+      "E": "MAN."
+    },
+    "correta": "A",
+    "explicacao": "Intranet: privada, mas com a tecnologia da internet. Extranet: parte da intranet aberta a parceiros autorizados.",
+    "artigo": "Redes, internet e intranet"
+  },
+  {
+    "id": "13-011",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Protocolos",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre os protocolos de rede, é correto afirmar:",
+    "alternativas": {
+      "A": "o POP3 é usado para enviar e-mails.",
+      "B": "o IMAP recebe as mensagens mantendo-as no servidor, sincronizando entre dispositivos.",
+      "C": "o DNS distribui endereços IP automaticamente.",
+      "D": "o HTTPS é usado para transferência de arquivos sem criptografia.",
+      "E": "o SMTP recebe e baixa as mensagens para o computador."
+    },
+    "correta": "B",
+    "explicacao": "SMTP envia; POP3 recebe e em geral baixa; IMAP recebe e mantém no servidor. DNS traduz nomes em IP; DHCP distribui IPs. HTTPS é HTTP com criptografia; FTP transfere arquivos.",
+    "artigo": "Redes, internet e intranet"
+  },
+  {
+    "id": "13-012",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Navegadores",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a navegação anônima (InPrivate no Edge), é correto afirmar que ela:",
+    "alternativas": {
+      "A": "esconde o usuário do provedor de internet e do empregador.",
+      "B": "apaga os favoritos e os downloads ao fechar a janela.",
+      "C": "impede os sites visitados de identificar o acesso.",
+      "D": "não salva histórico, cookies nem dados de formulário no computador depois de fechada.",
+      "E": "é aberta por Ctrl + Shift + T no Chrome."
+    },
+    "correta": "D",
+    "explicacao": "Não guarda dados no computador, mas não deixa ninguém anônimo na rede; downloads e favoritos continuam salvos. Chrome e Edge: Ctrl + Shift + N (Ctrl + Shift + T reabre a última aba fechada).",
+    "artigo": "Navegadores e busca"
+  },
+  {
+    "id": "13-013",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Busca no Google",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Para buscar no Google apenas arquivos PDF dentro do site da Assembleia, o usuário deve usar:",
+    "alternativas": {
+      "A": "\"site alepa.pa.gov.br\" -pdf",
+      "B": "site:alepa.pa.gov.br OR pdf",
+      "C": "alepa.pa.gov.br *pdf",
+      "D": "site:alepa.pa.gov.br filetype:pdf",
+      "E": "filetype:alepa.pa.gov.br site:pdf"
+    },
+    "correta": "D",
+    "explicacao": "site: limita ao site; filetype: limita ao tipo de arquivo. Aspas = frase exata; -palavra exclui; OR = um ou outro.",
+    "artigo": "Navegadores e busca"
+  },
+  {
+    "id": "13-014",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "E-mail",
+    "tags": [
+      "comparação",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre o envio e a resposta de e-mails, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Os destinatários em Cc não aparecem para os demais.",
+      "B": "\"Responder\" envia a mensagem com os anexos originais.",
+      "C": "Os destinatários em Cco não são vistos pelos outros destinatários.",
+      "D": "\"Encaminhar\" envia a mensagem sem os anexos.",
+      "E": "\"Responder a todos\" inclui também os destinatários em Cco."
+    },
+    "correta": "C",
+    "explicacao": "Cco: os outros não veem. Cc: todos veem. Responder não leva o anexo; encaminhar leva. Responder a todos vai para o remetente e os do Para e Cc.",
+    "artigo": "E-mail, colaboração e redes sociais"
+  },
+  {
+    "id": "13-015",
+    "ficha": "13",
+    "bloco": "Informática",
+    "assunto": "Colaboração e segurança",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Analise os itens.\nI. Wiki é um site de construção colaborativa, em que vários usuários editam o conteúdo.\nII. Hardening consiste em deixar o sistema mais seguro, desativando serviços e contas desnecessários e mantendo atualizações em dia.\nIII. Streaming exige baixar o arquivo inteiro antes de reproduzi-lo.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II e III, apenas.",
+      "C": "I e III, apenas.",
+      "D": "I, II e III.",
+      "E": "I e II, apenas."
+    },
+    "correta": "E",
+    "explicacao": "Streaming é reproduzir áudio ou vídeo pela internet sem baixar o arquivo inteiro; por isso o item III está errado.",
+    "artigo": "E-mail, colaboração; Segurança no computador"
+  }
+]

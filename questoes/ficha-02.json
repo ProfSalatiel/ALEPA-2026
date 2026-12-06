@@ -1,0 +1,336 @@
+[
+  {
+    "id": "02-001",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Mesa Diretora - composição",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Regimento Interno da ALEPA (Resolução nº 02/2022), a Mesa Diretora é composta por:",
+    "alternativas": {
+      "A": "5 membros: Presidente, Vice-Presidente e 3 Secretários.",
+      "B": "9 membros: Presidente, 3 Vice-Presidentes e 5 Secretários.",
+      "C": "7 membros: Presidente, 1º e 2º Vice-Presidentes e 1º, 2º, 3º e 4º Secretários.",
+      "D": "7 membros: Presidente, 3 Vice-Presidentes e 3 Secretários.",
+      "E": "11 membros, observada a proporcionalidade partidária."
+    },
+    "correta": "C",
+    "explicacao": "A Mesa tem 7 membros: Presidência (Presidente e 1º e 2º Vice-Presidentes) e Secretaria (1º a 4º Secretários). Atenção: durante as sessões do Plenário, a Mesa é formada só pelo Presidente e pelos 1º e 2º Secretários. 11 é o número de membros da CCJ e da CFFO.",
+    "artigo": "RI-ALEPA, arts. 23 a 26"
+  },
+  {
+    "id": "02-002",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Sessões ordinárias",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Pelo Regimento Interno da ALEPA, as sessões ordinárias são realizadas:",
+    "alternativas": {
+      "A": "uma por dia, de terça a quinta-feira, a partir das 9h.",
+      "B": "uma por dia, de segunda a sexta-feira, a partir das 9h.",
+      "C": "uma por dia, de terça a quinta-feira, a partir das 14h.",
+      "D": "uma por dia, de segunda a quinta-feira, a partir das 9h.",
+      "E": "duas por semana, às quartas e quintas-feiras."
+    },
+    "correta": "A",
+    "explicacao": "Sessões ordinárias: uma por dia, de terça a quinta-feira, a partir das 9h. Outro horário só pelo voto da maioria absoluta. Extraordinárias ocorrem em dias ou horas diferentes das ordinárias.",
+    "artigo": "RI-ALEPA, art. 2º"
+  },
+  {
+    "id": "02-003",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Eleição da Mesa",
+    "tags": [
+      "quórum",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a eleição da Mesa da ALEPA, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "A votação é por escrutínio secreto, pelo sistema eletrônico, por chapas.",
+      "B": "No primeiro escrutínio, exige-se maioria absoluta.",
+      "C": "No segundo escrutínio, disputado entre os dois mais votados, basta maioria simples, presente a maioria absoluta.",
+      "D": "Enquanto não eleito o Presidente, não se apuram os demais cargos.",
+      "E": "Em caso de empate, vence o candidato mais idoso."
+    },
+    "correta": "E",
+    "explicacao": "Empate: vence quem tem MAIS LEGISLATURAS na Assembleia; só persistindo o empate vale o mais idoso. As demais afirmações reproduzem o Regimento. Compare: o Presidente de comissão é eleito em votação nominal, e a Mesa, em voto secreto.",
+    "artigo": "RI-ALEPA, arts. 4º a 9º"
+  },
+  {
+    "id": "02-004",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Comissões Permanentes - composição",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Quanto ao número de membros das Comissões Permanentes da ALEPA, é correto afirmar:",
+    "alternativas": {
+      "A": "todas têm 7 membros.",
+      "B": "a CCJ e a Comissão de Fiscalização Financeira e Orçamentária têm 11 membros; as demais, 7, salvo a de Legislação Participativa.",
+      "C": "a CCJ tem 11 membros e as demais têm 9.",
+      "D": "todas têm 11 membros.",
+      "E": "a CCJ tem 9 membros e a Comissão de Fiscalização Financeira e Orçamentária, 11."
+    },
+    "correta": "B",
+    "explicacao": "São 19 Comissões Permanentes, todas com 7 membros, exceto CCJ e CFFO (11 membros cada) e a de Legislação Participativa, formada pelos Presidentes das demais comissões permanentes.",
+    "artigo": "RI-ALEPA, art. 54"
+  },
+  {
+    "id": "02-005",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Censura ao deputado",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No Regimento Interno da ALEPA, a censura verbal e a censura escrita ao deputado são aplicadas, respectivamente:",
+    "alternativas": {
+      "A": "pela Mesa e pelo Presidente.",
+      "B": "pela Comissão de Ética e pela Mesa.",
+      "C": "pelo Presidente e pelo Plenário.",
+      "D": "pelo Presidente e pela Mesa.",
+      "E": "pelo Plenário e pela Comissão de Ética."
+    },
+    "correta": "D",
+    "explicacao": "Censura verbal: Presidente. Censura escrita: Mesa (art. 25). Macete: a forma mais leve (verbal) é decisão de uma pessoa só; a escrita é do colegiado.",
+    "artigo": "RI-ALEPA, arts. 25 e 27 a 32"
+  },
+  {
+    "id": "02-006",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Líderes",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Regimento Interno da ALEPA, não havendo indicação do Líder pela maioria da bancada, será considerado Líder:",
+    "alternativas": {
+      "A": "o deputado com mais legislaturas na bancada.",
+      "B": "o deputado mais votado da bancada.",
+      "C": "o deputado sorteado pelo Presidente da Assembleia.",
+      "D": "o deputado mais idoso da bancada.",
+      "E": "o deputado indicado pelo Líder do Governo."
+    },
+    "correta": "D",
+    "explicacao": "O Líder é indicado por documento da maioria da bancada em até 3 dias úteis após a instalação do ano legislativo; sem indicação, é Líder o deputado mais idoso da bancada. Cada Líder pode ter até 3 Vice-Líderes.",
+    "artigo": "RI-ALEPA, arts. 12 a 17"
+  },
+  {
+    "id": "02-007",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Bloco Parlamentar",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre o Bloco Parlamentar no Regimento Interno da ALEPA, é correto afirmar:",
+    "alternativas": {
+      "A": "exige no mínimo três partidos.",
+      "B": "o deputado que deixar um bloco não pode formar ou integrar outro no mesmo ano legislativo.",
+      "C": "pode durar até duas legislaturas.",
+      "D": "as lideranças dos partidos que o integram mantêm todas as suas atribuições.",
+      "E": "pode ser formado por um único partido com bancada numerosa."
+    },
+    "correta": "B",
+    "explicacao": "Bloco: 2 ou mais partidos, sob liderança comum; as lideranças dos partidos do bloco perdem suas atribuições; quem sai (ou integrava bloco dissolvido) não forma nem integra outro no mesmo ano legislativo; dura no máximo uma legislatura.",
+    "artigo": "RI-ALEPA, arts. 12 a 17"
+  },
+  {
+    "id": "02-008",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Mesa - vedações",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere as afirmações sobre os membros da Mesa da ALEPA:\nI. Membro da Mesa não pode ser Líder.\nII. O Presidente, o 1º Vice-Presidente e o 1º Secretário não participam de Comissão Permanente nem de CPI.\nIII. O Presidente pode participar de comissões temporárias de estudo e externas.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I e II, apenas.",
+      "B": "I, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "A",
+    "explicacao": "I e II estão corretas. III está errada: os demais membros da Mesa podem participar de comissões temporárias de estudo e externas, EXCETO o Presidente.",
+    "artigo": "RI-ALEPA, arts. 23 a 26"
+  },
+  {
+    "id": "02-009",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Vaga na Mesa",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Ocorrendo vaga em cargo da Mesa da ALEPA até 30 de novembro do último ano do biênio:",
+    "alternativas": {
+      "A": "far-se-á nova eleição em até 3 sessões.",
+      "B": "o Presidente nomeará um deputado para o cargo.",
+      "C": "far-se-á nova eleição em até 10 sessões, se a vaga ocorrer até 31 de dezembro.",
+      "D": "o suplente do partido assumirá automaticamente.",
+      "E": "far-se-á nova eleição em 5 sessões; após essa data, a Mesa designará um titular para responder pelo cargo."
+    },
+    "correta": "E",
+    "explicacao": "Vaga até 30 de novembro do último ano do biênio: nova eleição em 5 sessões. Depois dessa data, a Mesa designa um titular para responder pelo cargo.",
+    "artigo": "RI-ALEPA, arts. 4º a 9º"
+  },
+  {
+    "id": "02-010",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Presidente - voto",
+    "tags": [
+      "quórum"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre o voto do Presidente da ALEPA, é correto afirmar:",
+    "alternativas": {
+      "A": "o Presidente vota obrigatoriamente em todas as deliberações.",
+      "B": "a presença do Presidente não é computada para efeito de quórum.",
+      "C": "o Presidente vota para desempatar votação ostensiva; nas demais, votar é facultativo, e sua presença conta para quórum.",
+      "D": "o Presidente nunca vota.",
+      "E": "o Presidente vota apenas nas votações por escrutínio secreto."
+    },
+    "correta": "C",
+    "explicacao": "O Presidente desempata a votação ostensiva; nas demais, votar é facultativo; sua presença conta para quórum. Para discutir uma proposição em Plenário, ele deixa a Presidência e só reassume depois.",
+    "artigo": "RI-ALEPA, arts. 27 a 32"
+  },
+  {
+    "id": "02-011",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Sede, legislatura e calendário",
+    "tags": [
+      "prazo",
+      "quórum"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a sede, a legislatura e o calendário da ALEPA, NÃO é correto afirmar:",
+    "alternativas": {
+      "A": "A sede é em Belém, no Palácio Cabanagem.",
+      "B": "A legislatura dura 4 anos, de 1º de fevereiro do ano seguinte à eleição até 31 de janeiro do 4º ano.",
+      "C": "O ano legislativo não é interrompido em 20 de dezembro sem a votação do orçamento anual.",
+      "D": "O recesso ocorre em julho e de 21 de dezembro a 1º de fevereiro.",
+      "E": "O ano legislativo pode ser prorrogado por ato do Presidente da Assembleia."
+    },
+    "correta": "E",
+    "explicacao": "A prorrogação do ano legislativo depende do voto da MAIORIA ABSOLUTA, não de ato do Presidente. As demais estão corretas. O ano legislativo também não é interrompido em 30 de junho sem a LDO e, nos dois casos, sem eleger a Comissão Representativa.",
+    "artigo": "RI-ALEPA, arts. 1º e 2º"
+  },
+  {
+    "id": "02-012",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Posse dos deputados",
+    "tags": [
+      "prazo",
+      "pará-x-federal"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Regimento Interno da ALEPA, o prazo para a posse do deputado é de:",
+    "alternativas": {
+      "A": "15 dias, improrrogável.",
+      "B": "30 dias, prorrogável por 15 dias.",
+      "C": "30 dias, prorrogável por igual período, a pedido do interessado.",
+      "D": "60 dias, contados da diplomação.",
+      "E": "10 sessões, contadas da instalação da legislatura."
+    },
+    "correta": "C",
+    "explicacao": "Deputado: 30 dias, prorrogável por igual período a pedido. Não confunda com a posse do servidor na Lei 5.810/1994 (30 dias, prorrogável por 15). A posse ocorre às 9h de 1º de fevereiro do 1º ano da legislatura, em sessão preparatória.",
+    "artigo": "RI-ALEPA, arts. 3º, 10 e 11"
+  },
+  {
+    "id": "02-013",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Procuradoria da Mulher",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a Procuradoria da Mulher da ALEPA, é correto afirmar:",
+    "alternativas": {
+      "A": "é composta por 1 Procuradora e 3 Procuradoras Adjuntas, com mandato de 4 anos.",
+      "B": "é composta por 1 Procuradora e 2 Procuradoras Adjuntas, de partidos diferentes, eleitas pelas deputadas para mandato de 2 anos.",
+      "C": "a Procuradora é nomeada pelo Presidente da Assembleia.",
+      "D": "a eleição é feita por todo o Plenário, em escrutínio secreto.",
+      "E": "tem as mesmas prerrogativas de uma liderança partidária."
+    },
+    "correta": "B",
+    "explicacao": "Procuradoria da Mulher: 1 Procuradora e 2 Procuradoras Adjuntas (de partidos diferentes), eleitas pelas deputadas, mandato de 2 anos, votação simbólica por maioria simples. Atua contra violência, discriminação e assédio. Quem não tem prerrogativas de liderança é a Bancada Feminina.",
+    "artigo": "RI-ALEPA, arts. 19 e 33 a 41"
+  },
+  {
+    "id": "02-014",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "Comissões - funcionamento",
+    "tags": [
+      "quórum",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as comissões da ALEPA, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "O Presidente e o Vice-Presidente da comissão são eleitos por maioria simples, em votação nominal.",
+      "B": "O mandato dos membros das comissões é de 2 anos legislativos, permitida a recondução.",
+      "C": "A reunião extraordinária pode ser convocada por 1/3 dos membros da comissão.",
+      "D": "O suplente pode ser eleito Presidente da comissão.",
+      "E": "O lugar na comissão pertence ao partido, e o Líder pode substituir o membro a qualquer tempo."
+    },
+    "correta": "D",
+    "explicacao": "Suplente NÃO pode ser eleito Presidente ou Vice da comissão. A reunião extraordinária pode ser convocada pelo Presidente da comissão, por 1/3 dos membros ou pelo Presidente da Assembleia, mas nunca no horário da Ordem do Dia do Plenário.",
+    "artigo": "RI-ALEPA, arts. 42 a 55"
+  },
+  {
+    "id": "02-015",
+    "ficha": "02",
+    "bloco": "Legislação e Ética",
+    "assunto": "CCJ - competência",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "NÃO é competência da Comissão de Constituição e Justiça e de Redação Final (CCJ) da ALEPA:",
+    "alternativas": {
+      "A": "elaborar a proposta orçamentária do Poder Legislativo.",
+      "B": "examinar a admissibilidade de proposta de emenda à Constituição.",
+      "C": "opinar sobre as razões dos vetos do Governador.",
+      "D": "elaborar a redação final das proposições.",
+      "E": "opinar sobre a perda de mandato nos casos dos incisos I, II e VI do art. 97 da Constituição do Pará."
+    },
+    "correta": "A",
+    "explicacao": "Elaborar a proposta orçamentária do Legislativo é competência da MESA (art. 25). À CCJ cabem os aspectos constitucional, legal, jurídico, regimental e de técnica legislativa, a admissibilidade de PEC, as razões dos vetos, a perda de mandato (incisos I, II e VI do art. 97 da CE) e a redação final.",
+    "artigo": "RI-ALEPA, arts. 25 e 55, III"
+  }
+]

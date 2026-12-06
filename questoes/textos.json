@@ -1,0 +1,8 @@
+[
+  {"id": "T01", "titulo": "Meio ambiente", "fonte": "Constituição da República Federativa do Brasil de 1988, art. 225, caput.",
+   "texto": "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações."},
+  {"id": "T02", "titulo": "Educação", "fonte": "Constituição da República Federativa do Brasil de 1988, art. 205.",
+   "texto": "A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho."},
+  {"id": "T03", "titulo": "Saúde", "fonte": "Constituição da República Federativa do Brasil de 1988, art. 196.",
+   "texto": "A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação."}
+]

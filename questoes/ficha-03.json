@@ -1,0 +1,345 @@
+[
+  {
+    "id": "03-001",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "PEC - votação",
+    "tags": [
+      "quórum",
+      "prazo",
+      "pará-x-cf"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Regimento Interno da ALEPA, a proposta de emenda à Constituição será considerada aprovada se obtiver:",
+    "alternativas": {
+      "A": "três quintos dos Deputados presentes, em dois turnos, com interstício de duas sessões.",
+      "B": "dois terços dos membros da Assembleia, em turno único, em votação nominal.",
+      "C": "três quintos dos membros da Assembleia em ambos os turnos, em votação nominal, com interstício de cinco sessões entre eles.",
+      "D": "maioria absoluta dos membros, em dois turnos, com interstício de cinco sessões.",
+      "E": "três quintos dos membros da Assembleia, em dois turnos, em escrutínio secreto."
+    },
+    "correta": "C",
+    "explicacao": "A PEC é votada em dois turnos, com interstício de cinco sessões (dispensável pela maioria absoluta), e aprovada por três quintos dos MEMBROS (25 dos 41) em ambos, em votação nominal. A erra ao contar 3/5 dos presentes e o interstício de duas sessões (o comum). B traz 2/3 e turno único. D traz maioria absoluta, que é o quórum da lei complementar. E troca a votação nominal por escrutínio secreto.",
+    "artigo": "RI-ALEPA, arts. 169 e 261; CE-PA, art. 103"
+  },
+  {
+    "id": "03-002",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Regimes de tramitação - urgência por deliberação do Plenário",
+    "tags": [
+      "quórum",
+      "iniciativa"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O requerimento de urgência por deliberação do Plenário, segundo o Regimento Interno da ALEPA, pode ser apresentado, entre outros, por:",
+    "alternativas": {
+      "A": "um décimo dos membros da Assembleia.",
+      "B": "um quinto dos membros da Assembleia ou Líderes que representem esse número.",
+      "C": "maioria absoluta dos membros da Assembleia, exclusivamente.",
+      "D": "um terço dos membros da Assembleia ou Líderes que representem esse número.",
+      "E": "qualquer Deputado, desde que justifique por escrito."
+    },
+    "correta": "D",
+    "explicacao": "O requerimento de urgência por deliberação do Plenário pode ser de 2/3 da Mesa (matéria da Mesa), de 1/3 dos membros da Assembleia ou Líderes que representem esse número, ou de 2/3 dos membros da Comissão de mérito. Um décimo é a fração do recurso contra apreciação conclusiva e das emendas de 2º turno; um quinto é a fração das emendas em matéria urgente; maioria absoluta é a da urgência urgentíssima.",
+    "artigo": "RI-ALEPA, art. 241, II"
+  },
+  {
+    "id": "03-003",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Sanção e veto",
+    "tags": [
+      "prazo",
+      "dias-úteis-x-corridos",
+      "pará-x-cf"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a sanção e o veto no processo legislativo do Pará, NÃO é correto afirmar:",
+    "alternativas": {
+      "A": "O Governador tem quinze dias úteis, contados do recebimento, para sancionar ou vetar, e o silêncio importa sanção.",
+      "B": "Os motivos do veto devem ser comunicados ao Presidente da Assembleia em quarenta e oito horas.",
+      "C": "O veto parcial somente abrange texto integral de artigo, parágrafo, inciso ou alínea.",
+      "D": "O veto é apreciado em trinta dias do recebimento e só pode ser rejeitado pela maioria absoluta dos Deputados, em escrutínio secreto.",
+      "E": "Esgotado o prazo de trinta dias sem deliberação, o veto considera-se mantido e o projeto é arquivado."
+    },
+    "correta": "E",
+    "explicacao": "Esgotado o prazo de 30 dias sem deliberação, o veto NÃO é mantido automaticamente: ele vai à Ordem do Dia da sessão imediata, sobrestadas as demais proposições (tranca a pauta). As demais estão corretas: 15 dias úteis com sanção tácita (A), comunicação em 48 horas (B), veto parcial só de dispositivo inteiro (C) e rejeição por maioria absoluta em escrutínio secreto (D), que é a regra do Pará (na CF, o voto é aberto).",
+    "artigo": "CE-PA, art. 108; RI-ALEPA, arts. 254 a 260"
+  },
+  {
+    "id": "03-004",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Lei delegada",
+    "tags": [
+      "pará-x-cf",
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "De acordo com o Regimento Interno da ALEPA e a Constituição do Pará, a delegação legislativa ao Governador terá a forma de:",
+    "alternativas": {
+      "A": "decreto legislativo, apreciado em turno único, que especificará o conteúdo, os termos e o prazo da delegação.",
+      "B": "resolução da Assembleia, apreciada em turno único, que especificará o conteúdo e os termos da delegação.",
+      "C": "resolução da Assembleia, aprovada em dois turnos.",
+      "D": "lei complementar aprovada pela maioria absoluta dos membros.",
+      "E": "decreto legislativo aprovado em dois turnos, admitidas emendas na votação do projeto pelo Plenário."
+    },
+    "correta": "A",
+    "explicacao": "No Pará a delegação tem a forma de decreto legislativo, apreciado em turno único, que especifica conteúdo, termos e prazo. B e C trazem resolução, que é a forma da CF (pegadinha clássica). D erra a espécie. E erra os turnos e as emendas: se o decreto legislativo exigir que o Plenário vote o projeto, a votação é em turno único, vedada qualquer emenda.",
+    "artigo": "RI-ALEPA, art. 174, § 2º; CE-PA, art. 112"
+  },
+  {
+    "id": "03-005",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Emendas - quem apresenta e quando",
+    "tags": [
+      "quórum",
+      "prazo"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere as afirmações sobre a apresentação de emendas, segundo o Regimento Interno da ALEPA:\nI. No 2º turno, em Plenário, podem apresentar emendas a Comissão, pela maioria absoluta de seus membros, ou um décimo dos membros da Casa ou Líderes que representem esse número.\nII. A proposição em regime de urgência só recebe emendas de Comissão ou de um quinto dos membros da Casa ou Líderes que representem esse número, até o início da votação.\nIII. Em projeto sujeito à apreciação conclusiva, qualquer Deputado pode apresentar emendas na Comissão, a partir da designação do Relator, no prazo de dez sessões.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "B",
+    "explicacao": "I e II reproduzem o Regimento: 2º turno exige Comissão (maioria absoluta) ou 1/10; matéria urgente exige Comissão ou 1/5, até o início da votação. III está errada: o prazo para emendas em Comissão, no projeto conclusivo, é de 5 sessões, não 10. Sequência para decorar: qualquer um (1º turno), 1/10 (2º turno), 1/5 (urgência).",
+    "artigo": "RI-ALEPA, arts. 185 a 193"
+  },
+  {
+    "id": "03-006",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Quóruns - abertura da sessão",
+    "tags": [
+      "quórum",
+      "regimento-x-ce",
+      "cálculo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Considerando que a ALEPA tem 41 Deputados, o número mínimo de Deputados presentes para que o Presidente declare aberta a sessão, segundo o Regimento Interno, é:",
+    "alternativas": {
+      "A": "21.",
+      "B": "14.",
+      "C": "25.",
+      "D": "28.",
+      "E": "4."
+    },
+    "correta": "E",
+    "explicacao": "Pelo Regimento, a sessão é aberta com um décimo do total de Deputados, desprezada a fração: 41 / 10 = 4,1, logo 4. 21 é a maioria absoluta (apreciar a Ordem do Dia), 25 são três quintos (PEC) e 28 são dois terços (autorizar processo contra o Governador). Cuidado: a Constituição do Pará fala em sessões públicas com pelo menos um quarto dos membros; se a questão citar o Regimento, vale um décimo.",
+    "artigo": "RI-ALEPA, arts. 229 e 230, I"
+  },
+  {
+    "id": "03-007",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Requerimentos - quem decide",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Regimento Interno da ALEPA, é requerimento verbal, decidido somente pelo Presidente, na hora e sem discussão, o que solicita:",
+    "alternativas": {
+      "A": "a retificação de ata.",
+      "B": "a prorrogação da sessão.",
+      "C": "informações a Secretário de Estado.",
+      "D": "a convocação de Secretário de Estado.",
+      "E": "a audiência de Comissão."
+    },
+    "correta": "A",
+    "explicacao": "Retificação de ata está no rol do art. 178 (verbal, decidido só pelo Presidente). Prorrogação da sessão é decidida pelo Plenário, de imediato (art. 182). Pedido de informação a Secretário é escrito e decidido pelo Presidente, ouvida a Mesa, em 5 dias úteis (art. 180). Convocação de Secretário é votada pelo Plenário (art. 183). Audiência de Comissão é escrita, decidida pelo Presidente em 24 horas (art. 179).",
+    "artigo": "RI-ALEPA, arts. 178 a 183"
+  },
+  {
+    "id": "03-008",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Fases do processo legislativo",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Conforme o art. 202 do Regimento Interno da ALEPA, a deliberação executiva (sanção ou veto) integra a fase:",
+    "alternativas": {
+      "A": "introdutória.",
+      "B": "constitutiva.",
+      "C": "complementar.",
+      "D": "preparatória.",
+      "E": "de publicação."
+    },
+    "correta": "B",
+    "explicacao": "A fase constitutiva reúne os atos de tramitação, a deliberação parlamentar (discussão e votação) e a deliberação executiva (sanção ou veto). A introdutória é a iniciativa. A complementar abrange promulgação e publicação. Pegadinha: a sanção não está na fase complementar.",
+    "artigo": "RI-ALEPA, art. 202"
+  },
+  {
+    "id": "03-009",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Arquivamento ao fim da legislatura",
+    "tags": [
+      "conceito",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Finda a legislatura, arquivam-se as proposições em tramitação, EXCETO as:",
+    "alternativas": {
+      "A": "que abram crédito suplementar.",
+      "B": "de iniciativa de Deputado que ainda não tenham recebido parecer.",
+      "C": "já aprovadas em primeiro turno.",
+      "D": "que tenham recebido parecer favorável de apenas uma das Comissões.",
+      "E": "de iniciativa de Deputado reeleito para a legislatura seguinte."
+    },
+    "correta": "C",
+    "explicacao": "Não se arquivam: as com pareceres favoráveis de TODAS as Comissões; as já aprovadas em turno único, 1º ou 2º turno; as de iniciativa popular; e as de outro Poder, do PGJ, dos Tribunais de Contas ou da Defensoria. As que abram crédito suplementar são expressamente arquivadas (A). Parecer favorável de só uma Comissão não basta (D). Reeleição do autor não é exceção (E). Desarquivamento: requerimento do autor nos primeiros 180 dias do primeiro ano da legislatura seguinte.",
+    "artigo": "RI-ALEPA, art. 213"
+  },
+  {
+    "id": "03-010",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Distribuição às Comissões",
+    "tags": [
+      "prazo",
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a distribuição das proposições às Comissões, prevista no Regimento Interno da ALEPA, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "A distribuição é feita pelo Presidente em até duas sessões.",
+      "B": "A matéria análoga é apensada à mais antiga.",
+      "C": "A Comissão de Constituição e Justiça e de Redação Final é ouvida obrigatoriamente.",
+      "D": "A proposição pode ser distribuída a até cinco Comissões de mérito.",
+      "E": "A Comissão de Fiscalização Financeira e Orçamentária é ouvida quando houver aspecto financeiro."
+    },
+    "correta": "D",
+    "explicacao": "O máximo é de TRÊS Comissões de mérito, não cinco. A ordem é: CCJ obrigatoriamente; Comissão de Fiscalização Financeira e Orçamentária quando houver aspecto financeiro; Comissões de mérito. A distribuição é feita pelo Presidente em até 2 sessões, e matéria análoga é apensada à mais antiga.",
+    "artigo": "RI-ALEPA, art. 223"
+  },
+  {
+    "id": "03-011",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Regimes de tramitação - urgência regimental x prioridade",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo o Regimento Interno da ALEPA, tramita em regime de urgência em razão da própria matéria (urgência regimental):",
+    "alternativas": {
+      "A": "o projeto de iniciativa popular.",
+      "B": "a licença do Governador e do Vice-Governador.",
+      "C": "o projeto de resolução que altere ou reforme o Regimento.",
+      "D": "o projeto de iniciativa do Tribunal de Contas do Estado.",
+      "E": "o projeto de lei com prazo determinado."
+    },
+    "correta": "B",
+    "explicacao": "A urgência regimental, pela matéria, abrange: licença do Governador e Vice; ausência da Capital por mais de 15 dias consecutivos; ausência do País; intervenção federal; intervenção em Município; emergência ou calamidade pública. As demais alternativas (iniciativa popular, reforma do Regimento, projetos do TCE e lei com prazo determinado) tramitam em regime de PRIORIDADE.",
+    "artigo": "RI-ALEPA, arts. 239 a 248"
+  },
+  {
+    "id": "03-012",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Urgência - o que não se dispensa",
+    "tags": [
+      "conceito",
+      "quórum"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O regime de urgência dispensa exigências, interstícios e formalidades regimentais, mas NÃO dispensa:",
+    "alternativas": {
+      "A": "a publicação e a distribuição, os pareceres das Comissões ou de Relator designado e o quórum para deliberação.",
+      "B": "o interstício de duas sessões entre a publicação dos pareceres e a discussão.",
+      "C": "a apreciação em dois turnos, quando se tratar de projeto de lei ordinária.",
+      "D": "o prazo de cinco sessões para apresentação de emendas em Comissão.",
+      "E": "as formalidades regimentais relativas à inclusão em pauta."
+    },
+    "correta": "A",
+    "explicacao": "Macete PPQ: Publicação (e distribuição), Parecer (de Comissão ou de Relator designado) e Quórum nunca se dispensam. Interstícios e formalidades são exatamente o que a urgência dispensa (B, D e E). Lei ordinária, aliás, já é votada em turno único (C).",
+    "artigo": "RI-ALEPA, art. 240, § 1º"
+  },
+  {
+    "id": "03-013",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Projetos - decreto legislativo",
+    "tags": [
+      "competência",
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Sobre o projeto de decreto legislativo, segundo o Regimento Interno da ALEPA, é correto afirmar:",
+    "alternativas": {
+      "A": "depende de sanção do Governador para produzir efeitos.",
+      "B": "é apreciado em dois turnos, com interstício de cinco sessões.",
+      "C": "exige o voto da maioria absoluta dos membros da Assembleia.",
+      "D": "é promulgado pelo Governador em quarenta e oito horas.",
+      "E": "não vai à sanção e é promulgado pela Mesa em até duas sessões após a aprovação."
+    },
+    "correta": "E",
+    "explicacao": "O decreto legislativo trata de matérias de competência exclusiva da Assembleia: não há sanção, a apreciação é em turno único, por maioria simples, e a promulgação é da Mesa, em até 2 sessões após a aprovação (tem eficácia de lei ordinária). Dois turnos com cinco sessões e maioria absoluta são marcas da lei complementar.",
+    "artigo": "RI-ALEPA, arts. 170 a 176; CE-PA, art. 114"
+  },
+  {
+    "id": "03-014",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Regimes de tramitação - urgência urgentíssima",
+    "tags": [
+      "quórum"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre a urgência urgentíssima, prevista no art. 242 do Regimento Interno da ALEPA, é correto afirmar:",
+    "alternativas": {
+      "A": "é requerida por um terço dos membros da Assembleia e aprovada pela maioria simples.",
+      "B": "está sujeita ao limite de duas matérias em urgência por requerimento.",
+      "C": "dispensa a publicação prévia da matéria.",
+      "D": "é requerida pela maioria absoluta dos membros ou Líderes que representem esse número e aprovada pela maioria absoluta, com votação da matéria na mesma sessão.",
+      "E": "permite a retirada da matéria de pauta na mesma sessão, a pedido do autor."
+    },
+    "correta": "D",
+    "explicacao": "Urgência urgentíssima: matéria de relevante e célere interesse estadual; maioria absoluta pede e maioria absoluta aprova; votação na mesma sessão, SEM o limite de duas urgências (B errada); exige publicação prévia (C errada) e impede retirada de pauta na mesma sessão (E errada). Um terço é o quórum do requerimento de urgência comum por deliberação do Plenário (A).",
+    "artigo": "RI-ALEPA, art. 242"
+  },
+  {
+    "id": "03-015",
+    "ficha": "03",
+    "bloco": "Legislação e Ética",
+    "assunto": "Envio à sanção",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Aprovada a redação final de um projeto de lei que tramitou em regime ordinário, o Regimento Interno da ALEPA determina o envio à sanção em até:",
+    "alternativas": {
+      "A": "quarenta e oito horas.",
+      "B": "duas sessões.",
+      "C": "cinco dias.",
+      "D": "quinze dias úteis.",
+      "E": "dez dias."
+    },
+    "correta": "C",
+    "explicacao": "O envio à sanção ocorre em até 5 dias da aprovação da redação final; em regime de urgência, 48 horas (A). Duas sessões é o prazo da Mesa para promulgar decreto legislativo e resolução (B). Quinze dias úteis é o prazo do Governador para sancionar ou vetar (D).",
+    "artigo": "RI-ALEPA, art. 173, § 2º"
+  }
+]

@@ -1,0 +1,343 @@
+[
+  {
+    "id": "06-001",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Classificação da CF/88",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Quanto à classificação, a Constituição Federal de 1988 é:",
+    "alternativas": {
+      "A": "outorgada, flexível e sintética.",
+      "B": "promulgada, rígida e analítica.",
+      "C": "promulgada, semirrígida e sintética.",
+      "D": "costumeira, rígida e analítica.",
+      "E": "outorgada, rígida e histórica."
+    },
+    "correta": "B",
+    "explicacao": "A CF/88 é escrita, promulgada (feita por assembleia eleita), rígida (mudança mais difícil que a da lei), analítica (longa), formal e dogmática.",
+    "artigo": "Teoria da Constituição"
+  },
+  {
+    "id": "06-002",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Aplicabilidade das normas",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A norma constitucional que se aplica imediatamente, mas cujo alcance pode ser restringido por lei, como a liberdade de profissão \"atendidas as qualificações que a lei estabelecer\", é de eficácia:",
+    "alternativas": {
+      "A": "plena.",
+      "B": "limitada de princípio institutivo.",
+      "C": "limitada de princípio programático.",
+      "D": "contida.",
+      "E": "exaurida."
+    },
+    "correta": "D",
+    "explicacao": "Contida: a torneira já está aberta e a lei pode fechar um pouco. Limitada: depende de lei para produzir todos os efeitos (ex.: greve do servidor). Plena: aplica-se por inteiro, sem restrição.",
+    "artigo": "Classificação de José Afonso da Silva"
+  },
+  {
+    "id": "06-003",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Poder constituinte",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A elaboração da Constituição do Estado do Pará é manifestação do poder constituinte:",
+    "alternativas": {
+      "A": "derivado decorrente.",
+      "B": "originário.",
+      "C": "derivado reformador.",
+      "D": "derivado revisor.",
+      "E": "difuso."
+    },
+    "correta": "A",
+    "explicacao": "Os Estados fazem suas Constituições pelo poder derivado decorrente. Reformador = emendas; revisor = revisão de 1993, já esgotado; originário = cria Constituição nova.",
+    "artigo": "Poder constituinte"
+  },
+  {
+    "id": "06-004",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Remédios constitucionais",
+    "tags": [
+      "remédios",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre os remédios constitucionais, assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "O habeas corpus pode ser impetrado por qualquer pessoa, sem advogado, e é gratuito.",
+      "B": "O habeas data é gratuito e exige prévia recusa administrativa.",
+      "C": "A ação popular só pode ser proposta pelo cidadão (eleitor) e prescreve em 5 anos.",
+      "D": "O mandado de segurança exige prova pré-constituída.",
+      "E": "O cidadão, sozinho, é legitimado para propor ação civil pública."
+    },
+    "correta": "E",
+    "explicacao": "Na ação civil pública (Lei 7.347/85) os legitimados são MP, Defensoria, entes federativos, entidades da administração indireta e associações com pelo menos 1 ano. Cidadão sozinho não propõe; para ele existe a ação popular.",
+    "artigo": "Leis 9.507/97, 4.717/65 e 7.347/85"
+  },
+  {
+    "id": "06-005",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Mandado de segurança",
+    "tags": [
+      "prazo",
+      "remédios"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O mandado de segurança deve ser impetrado no prazo de:",
+    "alternativas": {
+      "A": "30 dias da ciência do ato.",
+      "B": "90 dias da ciência do ato.",
+      "C": "120 dias da ciência do ato.",
+      "D": "1 ano da ciência do ato.",
+      "E": "5 anos da ciência do ato."
+    },
+    "correta": "C",
+    "explicacao": "MS: 120 dias contados da ciência do ato (art. 23 da Lei 12.016/09). Não confunda com os 5 anos de prescrição da ação popular.",
+    "artigo": "Lei 12.016/09, art. 23"
+  },
+  {
+    "id": "06-006",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Mandado de segurança coletivo",
+    "tags": [
+      "remédios",
+      "números"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Pode impetrar mandado de segurança coletivo, segundo a ficha:",
+    "alternativas": {
+      "A": "qualquer partido político registrado no TSE.",
+      "B": "associação legalmente constituída há pelo menos 6 meses.",
+      "C": "o cidadão eleitor, em defesa do patrimônio público.",
+      "D": "sindicato, entidade de classe ou associação em funcionamento há pelo menos 1 ano.",
+      "E": "o Ministério Público, exclusivamente."
+    },
+    "correta": "D",
+    "explicacao": "MS coletivo: partido com representação no Congresso; sindicato, entidade de classe ou associação em funcionamento há pelo menos 1 ano.",
+    "artigo": "Lei 12.016/09"
+  },
+  {
+    "id": "06-007",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Organização do Estado",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "São entes federativos, todos autônomos, EXCETO:",
+    "alternativas": {
+      "A": "a União.",
+      "B": "os Estados.",
+      "C": "os Territórios.",
+      "D": "o Distrito Federal.",
+      "E": "os Municípios."
+    },
+    "correta": "C",
+    "explicacao": "Art. 18: União, Estados, DF e Municípios. Territórios não são entes federativos; integram a União.",
+    "artigo": "CF, art. 18"
+  },
+  {
+    "id": "06-008",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Competências",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No campo da competência legislativa concorrente (art. 24 da CF), é correto afirmar:",
+    "alternativas": {
+      "A": "a União edita normas gerais e os Estados não podem suplementá-las.",
+      "B": "inexistindo lei federal, o Estado exerce a competência legislativa plena, e a lei federal superveniente suspende a eficácia da lei estadual no que lhe for contrário.",
+      "C": "a lei federal superveniente revoga integralmente a lei estadual.",
+      "D": "os Municípios são expressamente mencionados no art. 24.",
+      "E": "trata-se de competência administrativa comum de todos os entes."
+    },
+    "correta": "B",
+    "explicacao": "Na concorrente, a União faz normas gerais e os Estados suplementam. Sem lei federal, o Estado tem competência plena; a lei federal posterior suspende (não revoga) a estadual no que for contrário. Município não aparece no art. 24. Competência administrativa comum é o art. 23.",
+    "artigo": "CF, arts. 23 e 24"
+  },
+  {
+    "id": "06-009",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Intervenção",
+    "tags": [
+      "prazo",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a intervenção estadual em Município, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É decretada pelo Presidente da República e apreciada pelo Congresso em 24 horas.",
+      "B": "É decretada pelo Governador e apreciada pela Assembleia em 10 dias.",
+      "C": "Cabe quando a dívida fundada deixar de ser paga por 1 ano, ainda que por força maior.",
+      "D": "É decretada pelo Presidente do Tribunal de Justiça.",
+      "E": "É decretada pelo Governador e apreciada pela Assembleia Legislativa em 24 horas."
+    },
+    "correta": "E",
+    "explicacao": "Intervenção estadual (art. 35): decretada pelo Governador e apreciada pela Assembleia em 24 horas. Uma hipótese é a dívida fundada não paga por 2 anos seguidos sem força maior.",
+    "artigo": "CF, art. 35"
+  },
+  {
+    "id": "06-010",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Administração pública",
+    "tags": [
+      "prazo",
+      "pegadinha"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O prazo de validade do concurso público é de:",
+    "alternativas": {
+      "A": "até 2 anos, prorrogável uma vez por igual período.",
+      "B": "2 anos improrrogáveis.",
+      "C": "até 4 anos, prorrogável uma vez.",
+      "D": "até 2 anos, prorrogável indefinidamente.",
+      "E": "até 3 anos, prorrogável uma vez por igual período."
+    },
+    "correta": "A",
+    "explicacao": "Concurso: validade de até 2 anos, prorrogável uma vez, por igual período. 3 anos é o prazo da estabilidade.",
+    "artigo": "CF, art. 37, III"
+  },
+  {
+    "id": "06-011",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Acumulação de cargos",
+    "tags": [
+      "regra-exceção"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Havendo compatibilidade de horários, a Constituição admite a acumulação remunerada de, EXCETO:",
+    "alternativas": {
+      "A": "dois cargos de professor.",
+      "B": "um cargo de professor com outro técnico ou científico.",
+      "C": "dois cargos de profissionais de saúde com profissão regulamentada.",
+      "D": "dois cargos técnicos ou científicos.",
+      "E": "um cargo de professor com outro técnico."
+    },
+    "correta": "D",
+    "explicacao": "As exceções do art. 37, XVI: dois de professor; um de professor com outro técnico ou científico; dois de profissionais de saúde regulamentados. Dois cargos técnicos não estão na lista.",
+    "artigo": "CF, art. 37, XVI"
+  },
+  {
+    "id": "06-012",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Poderes - CPI",
+    "tags": [
+      "pegadinha",
+      "quórum"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as comissões parlamentares de inquérito, é correto afirmar:",
+    "alternativas": {
+      "A": "são criadas a requerimento de um terço dos membros, para apuração de fato determinado e por prazo certo.",
+      "B": "podem decretar interceptação telefônica e busca domiciliar.",
+      "C": "julgam e aplicam sanções aos investigados.",
+      "D": "são criadas por deliberação da maioria absoluta do Plenário.",
+      "E": "não podem quebrar sigilo bancário nem fiscal."
+    },
+    "correta": "A",
+    "explicacao": "CPI: requerimento de 1/3, fato determinado e prazo certo; poderes de investigação de autoridade judicial; não julga, manda conclusões ao MP. Pode quebrar sigilos bancário, fiscal e telefônico (dados), mas não decreta interceptação, busca domiciliar nem prisão (salvo flagrante).",
+    "artigo": "CF, art. 58, § 3º"
+  },
+  {
+    "id": "06-013",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Controle de constitucionalidade",
+    "tags": [
+      "competência",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Pode propor ação direta de inconstitucionalidade perante o STF, EXCETO:",
+    "alternativas": {
+      "A": "a Mesa de Assembleia Legislativa.",
+      "B": "o Governador de Estado.",
+      "C": "partido político com representação no Congresso Nacional.",
+      "D": "o Conselho Federal da OAB.",
+      "E": "o Deputado Federal, individualmente."
+    },
+    "correta": "E",
+    "explicacao": "Os 9 legitimados do art. 103 incluem Mesas, Governador, PGR, Conselho Federal da OAB, partido com representação no Congresso e confederação sindical ou entidade de classe nacional. Deputado isolado não propõe: quem propõe é a Mesa ou o partido.",
+    "artigo": "CF, art. 103"
+  },
+  {
+    "id": "06-014",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "Controle de constitucionalidade",
+    "tags": [
+      "quórum",
+      "números"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre o controle concentrado no STF, analise os itens.\nI. A sessão exige a presença de pelo menos 8 Ministros.\nII. A declaração de inconstitucionalidade exige maioria absoluta (6 Ministros).\nIII. A modulação dos efeitos exige maioria absoluta.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "B",
+    "explicacao": "Sessão com pelo menos 8 Ministros e decisão por maioria absoluta (6). A modulação dos efeitos exige 2/3 (8 Ministros), por isso o item III está errado.",
+    "artigo": "Lei 9.868/99, art. 27"
+  },
+  {
+    "id": "06-015",
+    "ficha": "06",
+    "bloco": "Específicos",
+    "assunto": "ADPF e súmula vinculante",
+    "tags": [
+      "pegadinha",
+      "comparação"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A ADPF não pode ter como objeto lei municipal.",
+      "B": "A súmula vinculante vincula o Poder Legislativo no exercício da função de legislar.",
+      "C": "A ADPF tem caráter subsidiário e alcança normas anteriores à Constituição de 1988.",
+      "D": "A súmula vinculante é aprovada pela maioria absoluta dos membros do STF.",
+      "E": "Contra o descumprimento de súmula vinculante cabe ação popular."
+    },
+    "correta": "C",
+    "explicacao": "ADPF é subsidiária (só sem outro meio eficaz) e alcança lei municipal e norma pré-1988. Súmula vinculante: 2/3 do STF; não vincula o Legislativo ao legislar; descumprida, cabe reclamação ao STF.",
+    "artigo": "Leis 9.882/99 e 11.417/06"
+  }
+]

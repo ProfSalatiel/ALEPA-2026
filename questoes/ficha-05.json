@@ -1,0 +1,343 @@
+[
+  {
+    "id": "05-001",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - sanções do art. 9º",
+    "tags": [
+      "sanções",
+      "lei-antiga-x-nova",
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 8.429/1992, com a redação da Lei 14.230/2021, ao agente que pratica ato de improbidade que importa enriquecimento ilícito (art. 9º) aplica-se, entre outras sanções, a suspensão dos direitos políticos por até:",
+    "alternativas": {
+      "A": "8 anos.",
+      "B": "10 anos.",
+      "C": "12 anos.",
+      "D": "14 anos.",
+      "E": "4 anos."
+    },
+    "correta": "D",
+    "explicacao": "Macete 14 - 12 - 4: enriquecimento ilícito (art. 9º) até 14 anos de suspensão dos direitos políticos; lesão ao erário (art. 10) até 12 anos; atentado aos princípios (art. 11) não tem suspensão de direitos políticos (o 4 é o prazo máximo da proibição de contratar no art. 11). '8 a 10 anos' é da lei antiga, antes de 2021.",
+    "artigo": "Lei 8.429/1992, art. 12, I"
+  },
+  {
+    "id": "05-002",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - sanções do art. 10",
+    "tags": [
+      "sanções",
+      "valores"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Para os atos de improbidade que causam lesão ao erário (art. 10 da Lei 8.429/1992), a lei prevê, entre outras sanções:",
+    "alternativas": {
+      "A": "suspensão dos direitos políticos até 12 anos e multa civil equivalente ao valor do dano.",
+      "B": "suspensão dos direitos políticos até 14 anos e multa civil equivalente ao valor do acréscimo patrimonial.",
+      "C": "multa civil de até 24 vezes o valor da remuneração do agente, sem perda da função pública.",
+      "D": "proibição de contratar com o poder público por até 4 anos, sem perda da função pública.",
+      "E": "suspensão dos direitos políticos até 8 anos e multa de até 2 vezes o valor do dano."
+    },
+    "correta": "A",
+    "explicacao": "Art. 10 (lesão ao erário): perda dos bens acrescidos, se concorrer essa circunstância; perda da função; suspensão dos direitos políticos até 12 anos; multa até o valor do dano; proibição de contratar até 12 anos. B descreve o art. 9º. C e D descrevem o art. 11. E traz número da lei antiga.",
+    "artigo": "Lei 8.429/1992, art. 12, II"
+  },
+  {
+    "id": "05-003",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - elemento subjetivo (dolo)",
+    "tags": [
+      "lei-antiga-x-nova",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considerando a Lei 8.429/1992, com as alterações da Lei 14.230/2021, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "Somente as condutas dolosas configuram ato de improbidade, nos três tipos previstos na lei.",
+      "B": "Dolo é a vontade livre e consciente de alcançar o resultado ilícito tipificado.",
+      "C": "Admite-se a modalidade culposa nos atos de improbidade que causam lesão ao erário.",
+      "D": "A ação ou omissão baseada em interpretação da lei apoiada em jurisprudência, ainda que não pacificada e depois não prevalecente, não configura improbidade.",
+      "E": "Não basta a mera voluntariedade do agente para caracterizar o dolo."
+    },
+    "correta": "C",
+    "explicacao": "Desde 2021 acabou a improbidade culposa: só dolo, nos três tipos. Dolo é a vontade livre e consciente de alcançar o resultado ilícito, não bastando a voluntariedade (B e E). A divergência de interpretação apoiada em jurisprudência não é improbidade (D, § 8º). Pelo STF (Tema 1.199), o fim da culpa vale para processos sem trânsito em julgado.",
+    "artigo": "Lei 8.429/1992, art. 1º, §§ 1º, 2º e 8º"
+  },
+  {
+    "id": "05-004",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - prescrição",
+    "tags": [
+      "prazo",
+      "lei-antiga-x-nova"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A ação para aplicação das sanções da Lei de Improbidade prescreve em ____, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência. Interrompida a prescrição, o prazo recomeça a correr pela metade, ou seja, ____. Completam correta e respectivamente as lacunas:",
+    "alternativas": {
+      "A": "5 anos; 2 anos e meio.",
+      "B": "10 anos; 5 anos.",
+      "C": "8 anos; 8 anos.",
+      "D": "5 anos após o término do mandato; 4 anos.",
+      "E": "8 anos; 4 anos."
+    },
+    "correta": "E",
+    "explicacao": "Prescrição: 8 anos do fato (ou do fim da permanência); interrompida, recomeça pela metade, 4 anos (prescrição intercorrente). '5 anos após o término do mandato' era a regra antiga. Não confunda com a Lei Anticorrupção (5 anos da ciência). O ressarcimento ao erário por ato doloso de improbidade é imprescritível (STF, Tema 897).",
+    "artigo": "Lei 8.429/1992, art. 23"
+  },
+  {
+    "id": "05-005",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - sujeito ativo (particular, sócios, herdeiros)",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere as afirmações sobre a Lei 8.429/1992:\nI. O particular, sem a participação de agente público, não pratica ato de improbidade.\nII. Os sócios e cotistas da pessoa jurídica respondem sempre pelos atos de improbidade a ela imputados, independentemente de participação.\nIII. O herdeiro ou sucessor responde pela obrigação de reparar o dano até o limite da herança.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e III, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e II, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "B",
+    "explicacao": "I está correta: o particular só responde se induzir ou concorrer dolosamente com o agente público (art. 3º). II está errada: sócios e cotistas só respondem se participarem do ato e obtiverem benefício direto. III está correta: o herdeiro responde pela reparação até o limite da herança (art. 8º).",
+    "artigo": "Lei 8.429/1992, arts. 3º e 8º"
+  },
+  {
+    "id": "05-006",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - rol dos tipos (taxativo x exemplificativo)",
+    "tags": [
+      "lei-antiga-x-nova",
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Quanto à natureza dos róis de condutas dos arts. 9º, 10 e 11 da Lei 8.429/1992, após a Lei 14.230/2021, é correto afirmar:",
+    "alternativas": {
+      "A": "os três róis são exemplificativos.",
+      "B": "o rol do art. 11 é taxativo, enquanto os dos arts. 9º e 10 continuam exemplificativos.",
+      "C": "os três róis são taxativos.",
+      "D": "o rol do art. 9º é taxativo e o do art. 11 é exemplificativo.",
+      "E": "o rol do art. 10 é taxativo e o do art. 11 é exemplificativo."
+    },
+    "correta": "B",
+    "explicacao": "Após 2021, o art. 11 (atentado aos princípios) passou a ter rol taxativo: só configura improbidade a conduta listada. Os arts. 9º e 10 seguem exemplificativos (usam 'notadamente'). Exemplo: o nepotismo é punido porque está expressamente no rol do art. 11.",
+    "artigo": "Lei 8.429/1992, arts. 9º, 10 e 11"
+  },
+  {
+    "id": "05-007",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - indisponibilidade de bens",
+    "tags": [
+      "valores",
+      "lei-antiga-x-nova"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre a indisponibilidade de bens na ação de improbidade (art. 16 da Lei 8.429/1992), é correto afirmar:",
+    "alternativas": {
+      "A": "dispensa a demonstração de perigo de dano, que é presumido.",
+      "B": "deve preservar até 20 salários mínimos depositados em conta.",
+      "C": "jamais pode ser decretada sem a prévia oitiva do réu.",
+      "D": "só pode ser decretada após o trânsito em julgado da sentença.",
+      "E": "exige a demonstração de perigo de dano irreparável ou de risco ao resultado útil do processo e preserva até 40 salários mínimos em conta."
+    },
+    "correta": "E",
+    "explicacao": "Após 2021, a indisponibilidade exige demonstrar perigo de dano irreparável ou risco ao resultado útil do processo (A errada) e preserva até 40 salários mínimos em conta (B errada). Pode ser decretada sem ouvir o réu antes, em caráter excepcional (C errada). É medida cautelar, não depende de trânsito em julgado (D errada).",
+    "artigo": "Lei 8.429/1992, art. 16"
+  },
+  {
+    "id": "05-008",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - legitimidade para a ação",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considerando a Lei 8.429/1992 e o entendimento do STF nas ADIs 7042 e 7043, tem legitimidade para propor a ação de improbidade administrativa:",
+    "alternativas": {
+      "A": "somente o Ministério Público.",
+      "B": "qualquer cidadão, por meio de representação.",
+      "C": "somente a pessoa jurídica lesada.",
+      "D": "o Ministério Público e a pessoa jurídica interessada (lesada).",
+      "E": "o Tribunal de Contas competente."
+    },
+    "correta": "D",
+    "explicacao": "O texto de 2021 deixou só o MP, mas o STF (ADIs 7042 e 7043) devolveu a legitimidade à pessoa jurídica lesada: hoje, MP e ente interessado. Qualquer pessoa pode REPRESENTAR à autoridade administrativa pedindo investigação (art. 14), mas isso não é propor a ação. Representação sabidamente falsa contra inocente é crime (art. 19).",
+    "artigo": "Lei 8.429/1992 (legitimidade ativa); STF, ADIs 7042 e 7043"
+  },
+  {
+    "id": "05-009",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Improbidade - inquérito civil",
+    "tags": [
+      "prazo",
+      "dias-úteis-x-corridos"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 8.429/1992, com a redação atual, o inquérito civil para apuração de ato de improbidade será concluído no prazo de:",
+    "alternativas": {
+      "A": "365 dias corridos, prorrogável uma única vez por igual período.",
+      "B": "180 dias, prorrogável sucessivamente.",
+      "C": "365 dias úteis, improrrogável.",
+      "D": "90 dias, prorrogável por igual período.",
+      "E": "2 anos, improrrogável."
+    },
+    "correta": "A",
+    "explicacao": "O inquérito civil deve ser concluído em 365 dias CORRIDOS, prorrogável uma vez por igual período. Atenção ao 'corridos': a banca troca por 'úteis'. 180 dias é o prazo do PAR da Lei Anticorrupção.",
+    "artigo": "Lei 8.429/1992 (inquérito civil)"
+  },
+  {
+    "id": "05-010",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Lei Anticorrupção - responsabilidade",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Sobre a responsabilização prevista na Lei 12.846/2013 (Lei Anticorrupção), é correto afirmar:",
+    "alternativas": {
+      "A": "A pessoa jurídica responde subjetivamente, exigindo-se a prova de culpa de seus dirigentes.",
+      "B": "Os dirigentes respondem objetivamente pelos atos lesivos praticados em benefício da empresa.",
+      "C": "A pessoa jurídica responde objetivamente, nas esferas administrativa e civil, e os dirigentes respondem na medida da sua culpabilidade.",
+      "D": "A responsabilização da pessoa jurídica exclui a responsabilidade individual de seus dirigentes.",
+      "E": "A fusão ou incorporação da empresa extingue a responsabilidade pelos atos lesivos anteriores."
+    },
+    "correta": "C",
+    "explicacao": "A empresa responde de forma OBJETIVA (sem prova de dolo ou culpa) nas esferas administrativa e civil; os dirigentes, de forma subjetiva, na medida da culpabilidade, e a punição de um não exclui a do outro. Fusão, incorporação ou alteração contratual não apagam a responsabilidade: a sucessora responde por multa e reparação até o limite do patrimônio transferido.",
+    "artigo": "Lei 12.846/2013, arts. 1º a 3º"
+  },
+  {
+    "id": "05-011",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Lei Anticorrupção - multa administrativa",
+    "tags": [
+      "valores",
+      "sanções"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Na esfera administrativa, a multa da Lei 12.846/2013 é calculada sobre o faturamento bruto. Não sendo possível utilizar esse critério, a multa será de:",
+    "alternativas": {
+      "A": "R$ 6 mil a R$ 60 milhões.",
+      "B": "R$ 1 mil a R$ 1 milhão.",
+      "C": "R$ 6 mil a R$ 6 milhões.",
+      "D": "R$ 60 mil a R$ 60 milhões.",
+      "E": "até R$ 50 milhões por infração."
+    },
+    "correta": "A",
+    "explicacao": "Regra: 0,1% a 20% do faturamento bruto do último exercício anterior à instauração do processo, excluídos os tributos, nunca menor que a vantagem auferida, quando estimável. Sem o faturamento como base: R$ 6 mil a R$ 60 milhões. 'Até R$ 50 milhões por infração' é o teto da multa simples da LGPD.",
+    "artigo": "Lei 12.846/2013, art. 6º"
+  },
+  {
+    "id": "05-012",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Acordo de leniência - requisitos",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "NÃO é requisito para a celebração do acordo de leniência previsto na Lei 12.846/2013:",
+    "alternativas": {
+      "A": "ser a pessoa jurídica a primeira a manifestar interesse em cooperar para a apuração do ato ilícito.",
+      "B": "cessar completamente seu envolvimento na infração investigada.",
+      "C": "possuir programa de integridade implantado antes da prática do ato lesivo.",
+      "D": "admitir sua participação no ilícito.",
+      "E": "cooperar plena e permanentemente com as investigações e o processo."
+    },
+    "correta": "C",
+    "explicacao": "Os requisitos cumulativos são quatro: ser a primeira a manifestar interesse, cessar o envolvimento, admitir a participação e cooperar plena e permanentemente. O programa de integridade efetivo não é requisito da leniência: é um atenuante no cálculo da multa (Decreto 11.129/2022).",
+    "artigo": "Lei 12.846/2013, art. 16"
+  },
+  {
+    "id": "05-013",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Acordo de leniência - efeitos",
+    "tags": [
+      "fração",
+      "sanções"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre o acordo de leniência da Lei 12.846/2013, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "Pode reduzir em até 2/3 o valor da multa aplicável.",
+      "B": "Isenta a pessoa jurídica da publicação extraordinária da decisão condenatória.",
+      "C": "A proposta rejeitada não importa reconhecimento da prática do ato lesivo.",
+      "D": "É celebrado pela autoridade máxima do órgão ou entidade; no Executivo federal, pela CGU.",
+      "E": "Isenta a pessoa jurídica da obrigação de reparar integralmente o dano causado."
+    },
+    "correta": "E",
+    "explicacao": "A leniência NÃO exime da reparação integral do dano. Os benefícios são: isenção da publicação extraordinária e da proibição de receber incentivos, e redução da multa em até 2/3. A proposta rejeitada não importa reconhecimento do ato. Quem celebra é a autoridade máxima do órgão; no Executivo federal, a CGU.",
+    "artigo": "Lei 12.846/2013, art. 16, §§ 2º e 3º"
+  },
+  {
+    "id": "05-014",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Lei Anticorrupção - prescrição",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "As infrações previstas na Lei 12.846/2013 prescrevem em:",
+    "alternativas": {
+      "A": "8 anos, contados da ocorrência do fato.",
+      "B": "5 anos, contados da data da ciência da infração ou, no caso de infração permanente, do dia em que tiver cessado.",
+      "C": "4 anos, contados da instauração do processo.",
+      "D": "5 anos, contados da ocorrência do fato.",
+      "E": "prazo indeterminado, por serem imprescritíveis."
+    },
+    "correta": "B",
+    "explicacao": "Lei Anticorrupção: 5 anos da CIÊNCIA da infração (ou, se permanente, da data em que cessou). A letra A é a prescrição da improbidade (8 anos do fato). D erra o marco inicial (fato, em vez de ciência).",
+    "artigo": "Lei 12.846/2013 (prescrição)"
+  },
+  {
+    "id": "05-015",
+    "ficha": "05",
+    "bloco": "Legislação e Ética",
+    "assunto": "Lei Anticorrupção - PAR",
+    "tags": [
+      "prazo",
+      "competência"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre o Processo Administrativo de Responsabilização (PAR) da Lei 12.846/2013, é correto afirmar:",
+    "alternativas": {
+      "A": "É conduzido por comissão de três servidores estáveis, no prazo de sessenta dias.",
+      "B": "Deve ser concluído em sessenta dias, prorrogável por igual período.",
+      "C": "A pessoa jurídica tem dez dias para apresentar defesa.",
+      "D": "É conduzido por comissão composta por dois ou mais servidores estáveis, com prazo de cento e oitenta dias, prorrogável.",
+      "E": "É instaurado e julgado exclusivamente pela CGU, em todos os entes da Federação."
+    },
+    "correta": "D",
+    "explicacao": "PAR: instaurado e julgado pela autoridade máxima do órgão ou entidade; comissão de 2 ou mais servidores estáveis; 180 dias, prorrogável; defesa em 30 dias (C errada). A letra A mistura o PAD da Lei 5.810 (comissão de 3 estáveis, 60 dias). No Executivo federal a CGU tem competência CONCORRENTE, não exclusiva, e não para todos os entes (E errada).",
+    "artigo": "Lei 12.846/2013 (PAR)"
+  }
+]

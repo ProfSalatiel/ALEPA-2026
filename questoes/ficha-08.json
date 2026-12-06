@@ -1,0 +1,341 @@
+[
+  {
+    "id": "08-001",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Leis orçamentárias",
+    "tags": [
+      "conceito",
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A lei que estabelece, de forma regionalizada, as diretrizes, objetivos e metas para as despesas de capital e para as relativas aos programas de duração continuada é a:",
+    "alternativas": {
+      "A": "LOA.",
+      "B": "LDO.",
+      "C": "Lei 4.320/1964.",
+      "D": "LRF.",
+      "E": "PPA."
+    },
+    "correta": "E",
+    "explicacao": "PPA: 4 anos, regionalizado, despesas de capital e programas de duração continuada. LDO: metas e prioridades do ano seguinte. LOA: estima receita e fixa despesa.",
+    "artigo": "CF, art. 165, § 1º"
+  },
+  {
+    "id": "08-002",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Leis orçamentárias",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as leis orçamentárias, assinale a alternativa INCORRETA.",
+    "alternativas": {
+      "A": "O PPA vigora do 2º ano do mandato até o 1º ano do mandato seguinte.",
+      "B": "A LDO traz, pela LRF, os Anexos de Metas Fiscais e de Riscos Fiscais.",
+      "C": "A LOA contém os orçamentos fiscal, de investimento das estatais e da seguridade social.",
+      "D": "A LOA estima a despesa e fixa a receita.",
+      "E": "As três leis são de iniciativa do Poder Executivo."
+    },
+    "correta": "D",
+    "explicacao": "É o contrário: a LOA estima a receita e fixa a despesa. As demais afirmações estão na ficha.",
+    "artigo": "CF, art. 165"
+  },
+  {
+    "id": "08-003",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Prazos - Pará",
+    "tags": [
+      "prazo",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Constituição do Estado do Pará, os projetos de LDO e de LOA devem ser enviados, respectivamente, até:",
+    "alternativas": {
+      "A": "15 de abril e 31 de agosto.",
+      "B": "30 de abril e 30 de setembro.",
+      "C": "30 de abril e 31 de agosto.",
+      "D": "15 de abril e 30 de setembro.",
+      "E": "30 de junho e 30 de setembro."
+    },
+    "correta": "B",
+    "explicacao": "Pará (CE, art. 204): LDO até 30/4 (apreciada até 30/6) e LOA até 30/9. Na União: LDO até 15/4 e LOA até 31/8.",
+    "artigo": "CE, art. 204"
+  },
+  {
+    "id": "08-004",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Princípios orçamentários",
+    "tags": [
+      "conceito",
+      "regra-exceção"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O princípio segundo o qual a lei orçamentária não conterá dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas a autorização para créditos suplementares e operações de crédito, é o da:",
+    "alternativas": {
+      "A": "universalidade.",
+      "B": "unidade.",
+      "C": "exclusividade.",
+      "D": "anualidade.",
+      "E": "não afetação."
+    },
+    "correta": "C",
+    "explicacao": "Exclusividade (CF, art. 165, § 8º), com exceção para créditos suplementares e operações de crédito, inclusive por antecipação de receita.",
+    "artigo": "CF, art. 165, § 8º"
+  },
+  {
+    "id": "08-005",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Tramitação na ALEPA",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Na ALEPA, as emendas aos projetos de leis orçamentárias são apresentadas:",
+    "alternativas": {
+      "A": "diretamente no Plenário, por qualquer cidadão.",
+      "B": "ao Tribunal de Contas do Estado.",
+      "C": "na Comissão de Constituição e Justiça, que decide terminativamente.",
+      "D": "ao Governador, que as incorpora ao projeto.",
+      "E": "na Comissão de Fiscalização Financeira e Orçamentária, que emite parecer, sendo depois apreciadas pelo Plenário."
+    },
+    "correta": "E",
+    "explicacao": "A CFFO emite parecer sobre PPA, LDO, LOA, créditos adicionais e contas do Governador; as emendas são apresentadas nela e depois vão ao Plenário.",
+    "artigo": "CE, art. 205"
+  },
+  {
+    "id": "08-006",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Emendas impositivas",
+    "tags": [
+      "números",
+      "pegadinha"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Segundo a ficha, a Constituição do Pará (art. 204-A) reserva, para emendas impositivas dos Deputados:",
+    "alternativas": {
+      "A": "2% da receita corrente líquida, metade em saúde.",
+      "B": "1,2% da receita líquida de impostos, nas áreas de saúde e educação.",
+      "C": "1,2% da receita corrente líquida, em qualquer área.",
+      "D": "2% da receita líquida de impostos, só em educação.",
+      "E": "3% da receita corrente líquida, metade em saúde."
+    },
+    "correta": "B",
+    "explicacao": "Pará: 1,2% da receita líquida de impostos, em saúde e educação. Os 2% da RCL, metade em saúde, são a regra da União para emendas individuais.",
+    "artigo": "CE, art. 204-A"
+  },
+  {
+    "id": "08-007",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Vedações orçamentárias",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A chamada \"regra de ouro\" veda:",
+    "alternativas": {
+      "A": "a realização de operações de crédito que excedam o montante das despesas de capital, salvo créditos suplementares ou especiais aprovados por maioria absoluta.",
+      "B": "a vinculação de receita de impostos a órgão, fundo ou despesa.",
+      "C": "o início de programas não incluídos na LOA.",
+      "D": "a instituição de fundos sem autorização legislativa.",
+      "E": "a concessão de créditos ilimitados."
+    },
+    "correta": "A",
+    "explicacao": "Regra de ouro: não se pega empréstimo para pagar despesa corrente. As outras alternativas também são vedações, mas não são a regra de ouro.",
+    "artigo": "CF, art. 167"
+  },
+  {
+    "id": "08-008",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Créditos adicionais",
+    "tags": [
+      "comparação"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Uma enchente destrói escolas no Marajó e o Estado precisa reconstruí-las com urgência. O crédito adicional adequado é o:",
+    "alternativas": {
+      "A": "suplementar, aberto por decreto com prévia indicação de recursos.",
+      "B": "especial, autorizado por lei específica.",
+      "C": "ordinário.",
+      "D": "extraordinário, aberto nos Estados por decreto do Executivo, com imediato conhecimento ao Legislativo.",
+      "E": "extraordinário, aberto por lei específica aprovada pela Assembleia."
+    },
+    "correta": "D",
+    "explicacao": "Extraordinário: despesa imprevisível e urgente (guerra, comoção interna, calamidade). Na União, por MP; nos Estados, por decreto, com imediato conhecimento ao Legislativo. Dispensa indicação prévia de recursos.",
+    "artigo": "Lei 4.320, arts. 40 a 46"
+  },
+  {
+    "id": "08-009",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Créditos adicionais",
+    "tags": [
+      "regra-exceção",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "NÃO é fonte de recursos para abertura de créditos suplementares e especiais:",
+    "alternativas": {
+      "A": "superávit financeiro do exercício anterior.",
+      "B": "excesso de arrecadação.",
+      "C": "anulação de dotações.",
+      "D": "operações de crédito.",
+      "E": "receita prevista para o exercício seguinte."
+    },
+    "correta": "E",
+    "explicacao": "Fontes: superávit financeiro do exercício anterior, excesso de arrecadação, anulação de dotações e operações de crédito.",
+    "artigo": "Lei 4.320, art. 43, § 1º"
+  },
+  {
+    "id": "08-010",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Receita e despesa",
+    "tags": [
+      "conceito",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 4.320/1964, pertencem ao exercício financeiro:",
+    "alternativas": {
+      "A": "as receitas lançadas e as despesas pagas.",
+      "B": "as receitas previstas e as despesas liquidadas.",
+      "C": "as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
+      "D": "as receitas e despesas efetivamente pagas.",
+      "E": "as receitas arrecadadas e as despesas pagas."
+    },
+    "correta": "C",
+    "explicacao": "Regime misto: receita pelo regime de caixa (arrecadada) e despesa pelo de competência (empenhada).",
+    "artigo": "Lei 4.320, art. 35"
+  },
+  {
+    "id": "08-011",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Estágios da despesa",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "O estágio da despesa que consiste na verificação do direito adquirido pelo credor, com base nos documentos comprobatórios, é a:",
+    "alternativas": {
+      "A": "liquidação.",
+      "B": "fixação.",
+      "C": "empenho.",
+      "D": "pagamento.",
+      "E": "arrecadação."
+    },
+    "correta": "A",
+    "explicacao": "Estágios: empenho (cria a obrigação), liquidação (verifica o direito do credor com nota fiscal e atesto) e pagamento (só depois da liquidação).",
+    "artigo": "Lei 4.320, art. 63"
+  },
+  {
+    "id": "08-012",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Restos a pagar e empenho",
+    "tags": [
+      "conceito",
+      "comparação"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Restos a pagar processados são despesas empenhadas e ainda não liquidadas.",
+      "B": "O empenho estimativo é usado para valor certo pago em parcelas, como um aluguel.",
+      "C": "É permitida a realização de despesa sem prévio empenho em casos de urgência.",
+      "D": "Restos a pagar são despesas empenhadas e não pagas até 31 de dezembro.",
+      "E": "A ordem de pagamento pode ser dada antes da liquidação."
+    },
+    "correta": "D",
+    "explicacao": "Restos a pagar: empenhadas e não pagas até 31/12; processados já foram liquidados. Empenho global: valor certo em parcelas; estimativo: valor incerto, como conta de luz. É vedada despesa sem prévio empenho.",
+    "artigo": "Lei 4.320, art. 36"
+  },
+  {
+    "id": "08-013",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "Classificação econômica",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A construção de uma escola e a compra de um barco escolar classificam-se como:",
+    "alternativas": {
+      "A": "investimentos (despesas de capital).",
+      "B": "transferências correntes.",
+      "C": "inversões financeiras.",
+      "D": "despesas de custeio.",
+      "E": "despesas correntes."
+    },
+    "correta": "A",
+    "explicacao": "Obras e equipamentos são investimentos, despesa de capital. Inversão financeira é, por exemplo, comprar imóvel já pronto ou participar de empresa.",
+    "artigo": "Lei 4.320"
+  },
+  {
+    "id": "08-014",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "LRF - pessoal",
+    "tags": [
+      "números",
+      "pegadinha"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Para os Estados, a LRF limita a despesa total com pessoal a 60% da RCL. Nesse total, o limite do Poder Legislativo, incluído o Tribunal de Contas, é de:",
+    "alternativas": {
+      "A": "6%.",
+      "B": "2%.",
+      "C": "3%.",
+      "D": "49%.",
+      "E": "54%."
+    },
+    "correta": "C",
+    "explicacao": "Estados: Legislativo (com TCE) 3%, Judiciário 6%, MP 2%, Executivo 49%. Nos Municípios: Legislativo 6% e Executivo 54%.",
+    "artigo": "LRF (LC 101/2000)"
+  },
+  {
+    "id": "08-015",
+    "ficha": "08",
+    "bloco": "Específicos",
+    "assunto": "LRF - transparência e ARO",
+    "tags": [
+      "prazo",
+      "números"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Analise os itens sobre a LRF.\nI. O RREO é bimestral e o RGF é quadrimestral.\nII. A ARO é proibida no último ano de mandato.\nIII. O limite prudencial corresponde a 90% do limite de despesa com pessoal.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e III, apenas.",
+      "D": "I e III, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "B",
+    "explicacao": "RREO bimestral, RGF quadrimestral, ambos até 30 dias depois. ARO: a partir do 10º dia do exercício, quitada até 10/12 e proibida no último ano de mandato. Alerta é 90%; prudencial é 95%.",
+    "artigo": "LRF (LC 101/2000)"
+  }
+]

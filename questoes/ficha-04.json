@@ -1,0 +1,343 @@
+[
+  {
+    "id": "04-001",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Reuniões - sessão legislativa",
+    "tags": [
+      "pará-x-cf",
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Nos termos da Constituição do Estado do Pará, a Assembleia Legislativa reunir-se-á anualmente, na Capital, independentemente de convocação:",
+    "alternativas": {
+      "A": "de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.",
+      "B": "de 2 de fevereiro a 30 de junho e de 1º de agosto a 20 de dezembro.",
+      "C": "de 1º de fevereiro a 30 de junho e de 1º de agosto a 20 de dezembro.",
+      "D": "de 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro.",
+      "E": "de 2 de fevereiro a 30 de junho e de 1º de agosto a 22 de dezembro."
+    },
+    "correta": "B",
+    "explicacao": "No Pará: 2/2 a 30/6 e 1/8 a 20/12. A letra A é a sessão legislativa da CF (2/2 a 17/7 e 1/8 a 22/12). C troca o início pelo 1º de fevereiro, que é a data das sessões preparatórias do primeiro ano da legislatura. E mistura o fim do Pará no 1º período com o fim da CF no 2º. Data em sábado, domingo ou feriado passa para o primeiro dia útil seguinte.",
+    "artigo": "CE-PA, art. 99"
+  },
+  {
+    "id": "04-002",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Deputados - perda do mandato",
+    "tags": [
+      "competência",
+      "quórum"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Constituição do Pará, a perda do mandato será DECLARADA pela Mesa da Assembleia, de ofício ou por provocação de qualquer de seus membros ou de partido político, assegurada ampla defesa, no caso do Deputado que:",
+    "alternativas": {
+      "A": "infringir qualquer das proibições do art. 96.",
+      "B": "tiver procedimento declarado incompatível com o decoro parlamentar.",
+      "C": "sofrer condenação criminal em sentença transitada em julgado.",
+      "D": "deixar de comparecer, em cada sessão legislativa, à terça parte das reuniões ordinárias, salvo licença ou missão autorizada.",
+      "E": "receber, a qualquer título, vantagens indevidas."
+    },
+    "correta": "D",
+    "explicacao": "A Mesa DECLARA a perda nos casos de faltas à terça parte das reuniões ordinárias (III), perda ou suspensão dos direitos políticos (IV) e decisão da Justiça Eleitoral (V). Nos casos de infringir as proibições do art. 96 (I), quebra de decoro (II; recebimento de vantagens indevidas é caso de decoro) e condenação criminal transitada em julgado (VI), quem DECIDE é a Assembleia, por voto secreto e maioria absoluta, mediante provocação da Mesa ou de partido político representado.",
+    "artigo": "CE-PA, art. 97"
+  },
+  {
+    "id": "04-003",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Deputados - imunidades",
+    "tags": [
+      "prazo",
+      "quórum"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as imunidades dos Deputados Estaduais, previstas na Constituição do Pará, é correto afirmar:",
+    "alternativas": {
+      "A": "Desde a expedição do diploma, não poderão ser presos, salvo em flagrante de crime inafiançável, caso em que os autos serão remetidos à Assembleia em vinte e quatro horas, para que resolva sobre a prisão pelo voto da maioria de seus membros.",
+      "B": "Em caso de prisão em flagrante de crime inafiançável, os autos serão remetidos à Assembleia em quarenta e oito horas.",
+      "C": "Desde a posse, serão submetidos a julgamento perante o Superior Tribunal de Justiça.",
+      "D": "A sustação do andamento da ação penal pode ser requerida por qualquer Deputado, e o pedido será apreciado em trinta dias.",
+      "E": "As imunidades ficam automaticamente suspensas durante o estado de sítio."
+    },
+    "correta": "A",
+    "explicacao": "A reproduz o art. 95: prisão só em flagrante de crime inafiançável, autos em 24 horas, decisão pela maioria dos membros. B erra o prazo (24 h, não 48 h). C erra o marco (diploma, não posse) e o tribunal (TJ, não STJ). D erra a iniciativa (partido político representado na Assembleia) e o prazo (45 dias improrrogáveis). E erra porque as imunidades subsistem no estado de sítio e só podem ser suspensas por dois terços, por atos fora do recinto incompatíveis com a medida.",
+    "artigo": "CE-PA, art. 95"
+  },
+  {
+    "id": "04-004",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Assembleia - número de Deputados",
+    "tags": [
+      "cálculo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "O art. 87 da Constituição do Pará fixa o número de Deputados Estaduais em correspondência ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, acresce um para cada Deputado Federal acima de doze. Considerando que o Pará tem 17 Deputados Federais, a Assembleia tem:",
+    "alternativas": {
+      "A": "51 Deputados.",
+      "B": "36 Deputados.",
+      "C": "39 Deputados.",
+      "D": "45 Deputados.",
+      "E": "41 Deputados."
+    },
+    "correta": "E",
+    "explicacao": "Triplo de 12 = 36 (teto da primeira etapa). Os 5 Deputados Federais acima de 12 (17 - 12) somam 1 cada: 36 + 5 = 41. A letra A (51) é o erro de multiplicar 17 por 3 sem respeitar o limite de 36.",
+    "artigo": "CE-PA, art. 87"
+  },
+  {
+    "id": "04-005",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Comissões - CPI",
+    "tags": [
+      "quórum",
+      "pegadinha-absoluta"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "As Comissões Parlamentares de Inquérito da Assembleia Legislativa do Pará serão criadas:",
+    "alternativas": {
+      "A": "por deliberação da maioria absoluta do Plenário, para apurar fato determinado.",
+      "B": "a requerimento de um quinto dos membros, com aprovação da Mesa.",
+      "C": "a requerimento de um terço dos membros, independentemente de aprovação plenária, para apuração de fato determinado e por prazo certo.",
+      "D": "a requerimento de um terço dos membros, desde que aprovado pelo Plenário.",
+      "E": "por ato do Presidente da Assembleia, para apurar qualquer fato de interesse público, sem prazo definido."
+    },
+    "correta": "C",
+    "explicacao": "CPI: requerimento de 1/3 dos membros, independentemente de aprovação plenária, para fato determinado e por prazo certo; tem poderes de investigação próprios das autoridades judiciais, e as conclusões vão ao Ministério Público. D é a pegadinha: a fração está certa, mas não há aprovação do Plenário.",
+    "artigo": "CE-PA, art. 101, § 4º"
+  },
+  {
+    "id": "04-006",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Soberania popular - iniciativa popular",
+    "tags": [
+      "pará-x-cf",
+      "fração"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Constituição do Pará, a iniciativa popular de proposta de emenda à Constituição exige a subscrição de:",
+    "alternativas": {
+      "A": "1% do eleitorado nacional, distribuído em pelo menos cinco Estados, com não menos de 0,3% dos eleitores de cada um.",
+      "B": "1% do eleitorado estadual, distribuído em pelo menos cinco Municípios.",
+      "C": "0,5% do eleitorado estadual, distribuído em pelo menos dez Municípios, com o mínimo de 0,3% dos eleitores de cada Município.",
+      "D": "0,5% do eleitorado estadual, distribuído em pelo menos cinco Municípios, com o mínimo de 0,3% dos eleitores de cada Município.",
+      "E": "0,3% do eleitorado estadual, distribuído em pelo menos dez Municípios."
+    },
+    "correta": "C",
+    "explicacao": "Iniciativa popular no Pará: 0,5% do eleitorado estadual, com mínimo de 0,3% dos eleitores de cada Município; PEC em pelo menos 10 Municípios, projeto de lei em pelo menos 5 (D descreve o projeto de lei). A letra A é a iniciativa popular de lei na CF. O 1% do eleitorado estadual aparece no Pará para requerer plebiscito e referendo, não para iniciativa popular.",
+    "artigo": "CE-PA, arts. 8º e 103"
+  },
+  {
+    "id": "04-007",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Fiscalização - contas do Governador",
+    "tags": [
+      "prazo",
+      "competência"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Sobre as contas prestadas anualmente pelo Governador, é correto afirmar, de acordo com a Constituição do Pará:",
+    "alternativas": {
+      "A": "O Tribunal de Contas do Estado as aprecia mediante parecer prévio elaborado em sessenta dias, e o julgamento cabe à Assembleia Legislativa.",
+      "B": "O Tribunal de Contas do Estado as julga no prazo de sessenta dias.",
+      "C": "O Tribunal de Contas do Estado emite parecer prévio em trinta dias, e o julgamento cabe à Assembleia Legislativa.",
+      "D": "A Assembleia Legislativa emite parecer prévio, e o julgamento cabe ao Tribunal de Contas do Estado.",
+      "E": "O Tribunal de Contas do Estado emite parecer prévio em noventa dias, e o julgamento cabe ao Tribunal de Justiça."
+    },
+    "correta": "A",
+    "explicacao": "O TCE APRECIA as contas do Governador mediante parecer prévio em 60 dias; quem JULGA é a Assembleia (art. 92, XXVI). B troca apreciar por julgar. C e E erram o prazo, e E também erra o órgão julgador. D inverte os papéis. O TCE julga, sim, as contas dos demais administradores (art. 116, II).",
+    "artigo": "CE-PA, arts. 92, XXVI, e 116, I"
+  },
+  {
+    "id": "04-008",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Controle de constitucionalidade - legitimados da ADI estadual",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Pode propor ação direta de inconstitucionalidade de LEI ESTADUAL em face da Constituição do Pará, EXCETO:",
+    "alternativas": {
+      "A": "o Governador do Estado.",
+      "B": "a Mesa da Assembleia Legislativa.",
+      "C": "o Procurador-Geral de Justiça.",
+      "D": "o Conselho Seccional da Ordem dos Advogados do Brasil.",
+      "E": "o Prefeito Municipal."
+    },
+    "correta": "E",
+    "explicacao": "Contra lei estadual (ou municipal) propõem: Governador, Mesa da Assembleia, PGJ, Defensor Público Geral, Conselho Seccional da OAB, partido com representação na Assembleia e confederação sindical, federação sindical ou entidade de classe de âmbito estadual. O Prefeito só tem legitimidade contra lei ou ato MUNICIPAL, assim como a Mesa da Câmara (ou 1/4 dos Vereadores), o Promotor Público, a Subseção da OAB e as associações locais.",
+    "artigo": "CE-PA, art. 162"
+  },
+  {
+    "id": "04-009",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Processo legislativo - urgência constitucional",
+    "tags": [
+      "prazo",
+      "pará-x-cf"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a solicitação de urgência para apreciação de projetos, prevista no art. 107 da Constituição do Pará, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "O Presidente do Tribunal de Justiça pode solicitar urgência para projetos de sua iniciativa.",
+      "B": "O prazo de quarenta e cinco dias corre normalmente durante o recesso parlamentar.",
+      "C": "A urgência não se aplica aos projetos de código.",
+      "D": "A urgência pode ser solicitada em qualquer fase da tramitação, contando-se o prazo do recebimento do pedido.",
+      "E": "Sem manifestação da Assembleia em até quarenta e cinco dias, o projeto sobrestará as demais deliberações."
+    },
+    "correta": "B",
+    "explicacao": "O prazo de 45 dias NÃO corre no recesso. Podem pedir urgência o Governador, o Presidente da Assembleia e o Presidente do TJ, em projetos de sua iniciativa (na CF, só o Presidente da República). Não se aplica a códigos nem a leis orgânicas; pode ser pedida em qualquer fase, contado o prazo do recebimento do pedido; vencido o prazo, o projeto sobrestá as demais deliberações.",
+    "artigo": "CE-PA, art. 107"
+  },
+  {
+    "id": "04-010",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Mesa - mandato e reeleição",
+    "tags": [
+      "pará-x-cf",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Quanto à Mesa da Assembleia Legislativa, a Constituição do Pará, diferentemente da CF/88, estabelece:",
+    "alternativas": {
+      "A": "mandato de quatro anos, coincidente com a legislatura.",
+      "B": "mandato de dois anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.",
+      "C": "mandato de um ano, permitida uma reeleição.",
+      "D": "mandato de dois anos, podendo a Mesa ser reeleita na mesma legislatura.",
+      "E": "mandato de dois anos, permitida a recondução somente na legislatura seguinte."
+    },
+    "correta": "D",
+    "explicacao": "No Pará, a Mesa tem mandato de 2 anos e pode ser reeleita na mesma legislatura (EC 67/2015). A letra B é a regra da CF (vedada a recondução na eleição imediatamente seguinte). A legislatura é que dura 4 anos (A).",
+    "artigo": "CE-PA, arts. 92, I, e 99"
+  },
+  {
+    "id": "04-011",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Competência exclusiva - Governador e crimes de responsabilidade",
+    "tags": [
+      "quórum",
+      "competência"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Considere as afirmações, segundo a Constituição do Pará:\nI. Depende de autorização da Assembleia a ausência do Governador da Capital por mais de quinze dias consecutivos.\nII. No julgamento do Governador por crime de responsabilidade, a condenação somente será proferida por dois terços, limitada à perda do cargo com inabilitação por oito anos para o exercício de função pública, sem prejuízo de outras sanções.\nIII. Nos julgamentos de crime de responsabilidade do Governador pela Assembleia, funciona como Presidente o Presidente do Tribunal de Justiça.\nEstá correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "E",
+    "explicacao": "As três estão corretas. I: art. 92, XXI a XXIII (ausência da Capital por mais de 15 dias consecutivos; a ausência do País, inciso XXIV, foi revogada pela EC 87/2023). II e III: parágrafo único do art. 92 (preside o Presidente do TJ, condenação por 2/3, perda do cargo com inabilitação por 8 anos). Lembre que AUTORIZAR a instauração do processo contra o Governador também exige 2/3 (art. 92, XXXII).",
+    "artigo": "CE-PA, art. 92, XXI a XXIII, XXXIII e parágrafo único"
+  },
+  {
+    "id": "04-012",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Convocação e pedidos de informação",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "A Mesa da Assembleia pode encaminhar pedidos escritos de informação a Secretários de Estado. Segundo a Constituição do Pará, importa crime de responsabilidade a recusa, a prestação de informações falsas ou o não atendimento no prazo de:",
+    "alternativas": {
+      "A": "quinze dias.",
+      "B": "trinta dias.",
+      "C": "quarenta e cinco dias.",
+      "D": "sessenta dias.",
+      "E": "dez dias úteis."
+    },
+    "correta": "B",
+    "explicacao": "O prazo é de 30 dias. Também é crime de responsabilidade a ausência sem justificação adequada do Secretário convocado. Não confunda com os 45 dias (urgência e sustação da ação penal contra Deputado) nem com os 60 dias (parecer prévio do TCE e projeto parado na Ordem do Dia).",
+    "artigo": "CE-PA, art. 93"
+  },
+  {
+    "id": "04-013",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Fiscalização - sustação de contrato",
+    "tags": [
+      "competência",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "No caso de contrato impugnado pelo Tribunal de Contas do Estado, a Constituição do Pará estabelece que:",
+    "alternativas": {
+      "A": "o próprio Tribunal susta o contrato, comunicando a decisão à Assembleia em trinta dias.",
+      "B": "o Governador susta o contrato por decreto, ouvido o Tribunal de Contas.",
+      "C": "a sustação é feita pela Assembleia, que tem trinta dias para agir, sob pena de o contrato ser considerado válido.",
+      "D": "o ato de sustação é adotado diretamente pela Assembleia, que solicita ao Executivo as medidas cabíveis; se a Assembleia ou o Executivo não as efetivar em noventa dias, o Tribunal decidirá a respeito.",
+      "E": "a sustação depende de decisão judicial transitada em julgado."
+    },
+    "correta": "D",
+    "explicacao": "Em CONTRATO, a sustação é da Assembleia; omissão da Assembleia ou do Executivo por 90 dias faz o TCE decidir. Já em ATO não corrigido, o próprio TCE susta, comunicando à Assembleia (art. 116, X). A é a confusão entre as duas regras.",
+    "artigo": "CE-PA, art. 116, §§ 1º e 2º"
+  },
+  {
+    "id": "04-014",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Deputados - hipóteses em que não perde o mandato",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "De acordo com a Constituição do Pará, é correto afirmar:",
+    "alternativas": {
+      "A": "Não perde o mandato o Deputado investido no cargo de Secretário de Estado, podendo optar pela remuneração do mandato.",
+      "B": "Não perde o mandato o Deputado licenciado para tratar de interesse particular, sem remuneração, por até cento e oitenta dias por sessão legislativa.",
+      "C": "Ocorrendo vaga sem suplente, far-se-á eleição se faltarem mais de doze meses para o término do mandato.",
+      "D": "O suplente só será convocado em caso de licença por doença superior a sessenta dias.",
+      "E": "Perde o mandato o Deputado investido no cargo de Secretário de Prefeitura de Capital."
+    },
+    "correta": "A",
+    "explicacao": "A está no art. 98: investidura em Secretário de Estado (e também Ministro, Secretário de Prefeitura de Capital, chefe de missão diplomática temporária, entre outros) não gera perda, e o Deputado pode optar pela remuneração do mandato; por isso E está errada. B erra o prazo: 120 dias. C erra o prazo: mais de 15 meses. D erra o prazo: licença por doença superior a 120 dias (além de vaga e investidura nos cargos citados).",
+    "artigo": "CE-PA, art. 98"
+  },
+  {
+    "id": "04-015",
+    "ficha": "04",
+    "bloco": "Legislação e Ética",
+    "assunto": "Comissões - Comissão Representativa e Plenário",
+    "tags": [
+      "competência",
+      "quórum"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as Comissões e o Plenário da Assembleia, segundo a Constituição do Pará, é correto afirmar:",
+    "alternativas": {
+      "A": "A Comissão Representativa é eleita na primeira sessão ordinária de cada período legislativo.",
+      "B": "A Comissão Representativa pode deliberar sobre projetos de lei em regime de urgência durante o recesso.",
+      "C": "A Comissão Representativa funciona durante o recesso, salvo convocação extraordinária, e não pode deliberar sobre emendas à Constituição e projetos de lei.",
+      "D": "Na composição das Comissões, é dispensada a participação de Deputado da oposição.",
+      "E": "O Plenário pode avocar matéria da Mesa ou das Comissões somente pelo voto de dois terços de seus membros."
+    },
+    "correta": "C",
+    "explicacao": "A Comissão Representativa funciona no recesso (salvo convocação extraordinária), é eleita na ÚLTIMA sessão ordinária do período (A errada) e não delibera sobre emendas à Constituição e projetos de lei (B errada). Na Mesa e em cada Comissão haverá pelo menos um Deputado da oposição (D errada). O Plenário é soberano e avoca matéria pelo voto da MAIORIA de seus membros (E errada).",
+    "artigo": "CE-PA, arts. 100 e 101"
+  }
+]

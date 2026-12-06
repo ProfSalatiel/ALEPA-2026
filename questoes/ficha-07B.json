@@ -1,0 +1,339 @@
+[
+  {
+    "id": "07B-001",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - posse e exercício",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 5.810/1994 (Regime Jurídico Único dos Servidores do Pará), os prazos para a posse e para o início do exercício são, respectivamente:",
+    "alternativas": {
+      "A": "30 dias da publicação do ato de provimento e 30 dias da posse, ambos prorrogáveis por 15 dias.",
+      "B": "30 dias da publicação e 15 dias da posse, ambos improrrogáveis.",
+      "C": "30 dias da publicação e 30 dias da posse, ambos prorrogáveis por igual período.",
+      "D": "15 dias da publicação e 15 dias da posse, prorrogáveis por igual período.",
+      "E": "30 dias da publicação, prorrogável por 15 dias, e 15 dias da posse, improrrogável."
+    },
+    "correta": "A",
+    "explicacao": "Posse: 30 dias da publicação do ato, prorrogável por 15 (sem posse, o ato de provimento fica sem efeito). Exercício: 30 dias da posse, prorrogável por 15 (o empossado que não entra em exercício é exonerado). A pegadinha é trocar 'por 15 dias' por 'por igual período' (C).",
+    "artigo": "Lei 5.810/1994, arts. 22 e 25"
+  },
+  {
+    "id": "07B-002",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - prescrição disciplinar",
+    "tags": [
+      "prazo",
+      "pará-x-federal"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na Lei 5.810/1994, a ação disciplinar relativa à penalidade de repreensão prescreve em:",
+    "alternativas": {
+      "A": "2 anos.",
+      "B": "5 anos.",
+      "C": "180 dias.",
+      "D": "120 dias.",
+      "E": "1 ano."
+    },
+    "correta": "C",
+    "explicacao": "Prescrição disciplinar no Pará: repreensão em 180 dias; suspensão em 2 anos; demissão, destituição e cassação em 5 anos. O prazo conta da data em que o fato se tornou conhecido, e a abertura de sindicância ou processo interrompe.",
+    "artigo": "Lei 5.810/1994 (penalidades e prescrição)"
+  },
+  {
+    "id": "07B-003",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - competência para aplicar penalidades",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "De acordo com a Lei 5.810/1994, a penalidade de suspensão superior a 30 dias será aplicada:",
+    "alternativas": {
+      "A": "pelo chefe da repartição em que o servidor estiver lotado.",
+      "B": "pela autoridade que houver feito a nomeação.",
+      "C": "exclusivamente pelo Governador do Estado.",
+      "D": "pela comissão do processo administrativo disciplinar.",
+      "E": "pelos Secretários de Estado e dirigentes de órgãos equiparados."
+    },
+    "correta": "E",
+    "explicacao": "Art. 197: demissão, destituição e cassação são aplicadas pela autoridade que nomeia (B); suspensão acima de 30 dias, pelos Secretários e dirigentes equiparados; repreensão e suspensão até 30 dias, pelos chefes de repartição (A). A comissão do PAD apura e relata, mas não aplica pena (D).",
+    "artigo": "Lei 5.810/1994, art. 197"
+  },
+  {
+    "id": "07B-004",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - penalidades",
+    "tags": [
+      "pará-x-federal",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre as penalidades disciplinares da Lei 5.810/1994, é correto afirmar:",
+    "alternativas": {
+      "A": "A penalidade mais leve prevista é a advertência.",
+      "B": "A suspensão não pode exceder 90 dias e pode ser convertida em multa de 50% por dia de vencimento, ficando o servidor obrigado a permanecer em serviço.",
+      "C": "A suspensão não pode exceder 60 dias e pode ser convertida em multa de 50% por dia de vencimento.",
+      "D": "A suspensão não pode exceder 90 dias e pode ser convertida em multa de 100% por dia de vencimento.",
+      "E": "A suspensão prescreve em 5 anos."
+    },
+    "correta": "B",
+    "explicacao": "No Pará, a pena mais leve é a REPREENSÃO, não advertência (A). A suspensão vai até 90 dias e pode virar multa de 50% por dia de vencimento, com o servidor em serviço. A suspensão prescreve em 2 anos (E). Ordem das penas: repreensão, suspensão, demissão, destituição de cargo em comissão ou função gratificada e cassação de aposentadoria ou disponibilidade.",
+    "artigo": "Lei 5.810/1994, art. 183"
+  },
+  {
+    "id": "07B-005",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 5.810 - sindicância e PAD",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre a apuração disciplinar na Lei 5.810/1994, é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "A sindicância tem prazo de até 30 dias, prorrogável por igual período.",
+      "B": "O processo administrativo disciplinar é conduzido por comissão de três servidores estáveis.",
+      "C": "O processo administrativo disciplinar tem prazo de 60 dias, prorrogável por igual período.",
+      "D": "O afastamento preventivo do servidor é de até 60 dias, sem remuneração.",
+      "E": "Da revisão do processo não poderá resultar agravamento da penalidade."
+    },
+    "correta": "D",
+    "explicacao": "O afastamento preventivo é de até 60 dias, prorrogável por igual período, COM remuneração. As demais estão corretas: sindicância em até 30 dias prorrogáveis; PAD com comissão de 3 servidores estáveis e prazo de 60 dias prorrogáveis; revisão a qualquer tempo diante de fatos novos, com ônus da prova do requerente, sem agravar a pena.",
+    "artigo": "Lei 5.810/1994 (regime disciplinar)"
+  },
+  {
+    "id": "07B-006",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 8.972 - recurso administrativo",
+    "tags": [
+      "dias-úteis-x-corridos",
+      "pará-x-federal",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Sobre o recurso no processo administrativo do Estado do Pará (Lei 8.972/2020), é correto afirmar:",
+    "alternativas": {
+      "A": "Os prazos são contados em dias corridos, admitindo-se até três instâncias recursais.",
+      "B": "O recurso deve ser interposto em 15 dias úteis e tem, em regra, efeito suspensivo.",
+      "C": "O recurso deve ser interposto em 10 dias corridos, admitindo-se até três instâncias.",
+      "D": "O recurso deve ser interposto em 10 dias úteis, dirigido à autoridade que decidiu, que terá 5 dias úteis para reconsiderar ou encaminhar à superior, tramitando por no máximo duas instâncias.",
+      "E": "O recurso tem, em regra, efeito suspensivo, e deve ser julgado em 60 dias úteis."
+    },
+    "correta": "D",
+    "explicacao": "Lei do Pará: recurso em 10 dias ÚTEIS, à autoridade que decidiu, que tem 5 dias úteis para reconsiderar ou encaminhar; no máximo DUAS instâncias; julgamento em 30 dias úteis; sem efeito suspensivo, em regra. A e C descrevem a lógica da lei federal 9.784 (dias corridos e até três instâncias).",
+    "artigo": "Lei 8.972/2020, arts. 69 a 75"
+  },
+  {
+    "id": "07B-007",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 8.972 - dever de decidir",
+    "tags": [
+      "dias-úteis-x-corridos",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Concluída a instrução do processo administrativo, a Lei 8.972/2020 estabelece que a Administração deve decidir em até:",
+    "alternativas": {
+      "A": "30 dias corridos, e o silêncio importa aprovação do pedido.",
+      "B": "30 dias úteis, prorrogável por igual período com motivação expressa, sendo que o silêncio não importa aprovação nem rejeição.",
+      "C": "5 dias úteis, improrrogável.",
+      "D": "60 dias corridos, prorrogável uma vez.",
+      "E": "30 dias úteis, e o silêncio importa indeferimento do pedido."
+    },
+    "correta": "B",
+    "explicacao": "Decisão em até 30 dias úteis após a instrução, prorrogável por igual período com motivação. O silêncio não aprova nem rejeita: a Administração tem o dever de decidir. 5 dias úteis é o prazo geral para atos sem prazo específico (C).",
+    "artigo": "Lei 8.972/2020, art. 61"
+  },
+  {
+    "id": "07B-008",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 8.972 - prazos e intimação",
+    "tags": [
+      "dias-úteis-x-corridos",
+      "prazo"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Na Lei 8.972/2020, inexistindo prazo específico, os atos do processo devem ser praticados no prazo de ____, e a intimação deve observar a antecedência mínima de ____. Completam correta e respectivamente as lacunas:",
+    "alternativas": {
+      "A": "5 dias úteis; 3 dias úteis.",
+      "B": "5 dias corridos; 3 dias corridos.",
+      "C": "10 dias úteis; 5 dias úteis.",
+      "D": "3 dias úteis; 5 dias úteis.",
+      "E": "15 dias; 3 dias úteis."
+    },
+    "correta": "A",
+    "explicacao": "Prazo geral para atos: 5 dias úteis (pode ser dobrado com justificativa). Intimação: antecedência mínima de 3 dias úteis. Na contagem, exclui-se o dia do início e inclui-se o do vencimento, sempre em dias úteis.",
+    "artigo": "Lei 8.972/2020, arts. 33 e 83"
+  },
+  {
+    "id": "07B-009",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 8.972 - delegação",
+    "tags": [
+      "competência"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "Considere os seguintes atos, à luz da Lei 8.972/2020:\nI. Edição de atos de caráter normativo.\nII. Decisão de recursos administrativos.\nIII. Matérias de competência exclusiva do órgão ou autoridade.\nÉ vedada a delegação em:",
+    "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+    },
+    "correta": "E",
+    "explicacao": "A lei veda a delegação de atos normativos, de decisão de recursos, de competência exclusiva e de atribuições recebidas por delegação. Os três itens estão vedados.",
+    "artigo": "Lei 8.972/2020, art. 22"
+  },
+  {
+    "id": "07B-010",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Lei 8.972 - decadência",
+    "tags": [
+      "prazo"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "Segundo a Lei 8.972/2020, o direito da Administração de anular seus atos decai em:",
+    "alternativas": {
+      "A": "10 anos.",
+      "B": "2 anos.",
+      "C": "5 anos, salvo comprovada má-fé.",
+      "D": "5 anos, inclusive em caso de má-fé.",
+      "E": "qualquer tempo, por se tratar de autotutela."
+    },
+    "correta": "C",
+    "explicacao": "Decadência para anular: 5 anos, salvo má-fé. Já a convalidação é possível quando o ato não violar a Constituição, não lesar o patrimônio público e for mais benéfica (art. 68).",
+    "artigo": "Lei 8.972/2020, art. 67"
+  },
+  {
+    "id": "07B-011",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Concessão - formas de extinção",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A empresa concessionária da linha fluvial Belém-Ponta de Pedras deixa os barcos sem coletes salva-vidas e atrasa as viagens repetidamente, descumprindo o contrato. A extinção da concessão por falta da concessionária, declarada por decreto do poder concedente após processo administrativo, denomina-se:",
+    "alternativas": {
+      "A": "encampação.",
+      "B": "rescisão.",
+      "C": "caducidade.",
+      "D": "reversão.",
+      "E": "advento do termo contratual."
+    },
+    "correta": "C",
+    "explicacao": "Caducidade é a extinção por falta da concessionária, declarada por decreto após processo administrativo. Encampação é a retomada por interesse público, com lei autorizativa específica e indenização prévia, sem culpa da empresa. Rescisão é por iniciativa da concessionária, sempre por via judicial. Reversão é a volta dos bens reversíveis ao poder concedente na extinção. Advento do termo é o fim do prazo.",
+    "artigo": "Lei 8.987/1995"
+  },
+  {
+    "id": "07B-012",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "PPP - Lei 11.079",
+    "tags": [
+      "valores",
+      "prazo"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Sobre as parcerias público-privadas (Lei 11.079/2004), é INCORRETO afirmar:",
+    "alternativas": {
+      "A": "Na concessão patrocinada, há cobrança de tarifa dos usuários somada à contraprestação pública.",
+      "B": "Na concessão administrativa, a administração é a usuária direta ou indireta do serviço.",
+      "C": "É obrigatória a constituição de sociedade de propósito específico.",
+      "D": "A contraprestação pública só pode ser paga depois que o serviço estiver disponível.",
+      "E": "O contrato deve ter valor mínimo de R$ 10 milhões e prazo de 5 a 30 anos, incluída a prorrogação."
+    },
+    "correta": "E",
+    "explicacao": "O valor mínimo de R$ 10 milhões está certo, mas o prazo é de 5 a 35 anos, incluída a prorrogação. As demais estão corretas. Também é vedado o contrato que tenha por objeto único fornecer mão de obra, equipamentos ou executar obra.",
+    "artigo": "Lei 11.079/2004"
+  },
+  {
+    "id": "07B-013",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "MROSC - Lei 13.019",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 2,
+    "texto_base_id": null,
+    "enunciado": "A Secretaria de Assistência Social elabora uma proposta de parceria com uma organização da sociedade civil para atender famílias ribeirinhas, com repasse de recursos públicos. Segundo a Lei 13.019/2014, o instrumento adequado é o:",
+    "alternativas": {
+      "A": "termo de colaboração.",
+      "B": "termo de fomento.",
+      "C": "acordo de cooperação.",
+      "D": "contrato de concessão.",
+      "E": "termo de permissão."
+    },
+    "correta": "A",
+    "explicacao": "Termo de colaboração: proposta da administração, com repasse de recursos. Termo de fomento: proposta da OSC, com repasse. Acordo de cooperação: sem repasse de recursos. A seleção é, em regra, por chamamento público.",
+    "artigo": "Lei 13.019/2014"
+  },
+  {
+    "id": "07B-014",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Licitações - modalidades (Lei 14.133)",
+    "tags": [
+      "lei-antiga-x-nova"
+    ],
+    "dificuldade": 1,
+    "texto_base_id": null,
+    "enunciado": "NÃO é modalidade de licitação prevista na Lei 14.133/2021:",
+    "alternativas": {
+      "A": "pregão.",
+      "B": "concorrência.",
+      "C": "diálogo competitivo.",
+      "D": "tomada de preços.",
+      "E": "leilão."
+    },
+    "correta": "D",
+    "explicacao": "As modalidades da Lei 14.133 são pregão, concorrência, concurso, leilão e diálogo competitivo. A tomada de preços e o convite (e o RDC) acabaram. Lembre também: leilão é para alienação, pelo maior lance; pregão é para bens e serviços comuns.",
+    "artigo": "Lei 14.133/2021"
+  },
+  {
+    "id": "07B-015",
+    "ficha": "07B",
+    "bloco": "Específicos",
+    "assunto": "Responsabilidade civil - omissão específica",
+    "tags": [
+      "conceito"
+    ],
+    "dificuldade": 3,
+    "texto_base_id": null,
+    "enunciado": "Um aluno se fere numa briga entre colegas dentro de uma escola estadual, durante o horário de aula. Quanto à responsabilidade civil do Estado, é correto afirmar:",
+    "alternativas": {
+      "A": "É subjetiva, por se tratar de omissão genérica, exigindo-se prova da culpa do serviço.",
+      "B": "É objetiva, por se tratar de omissão específica, já que o Estado tinha o dever especial de guarda do aluno.",
+      "C": "Não existe, pois o dano decorreu de fato exclusivo de terceiro.",
+      "D": "Segue a teoria do risco integral, que não admite excludentes.",
+      "E": "Deve ser cobrada diretamente do professor responsável pela turma, e não do Estado."
+    },
+    "correta": "B",
+    "explicacao": "Na omissão específica, quando o Estado tem dever especial de guarda (preso na cadeia, aluno dentro da escola pública), a responsabilidade é objetiva. A omissão genérica é que é, em regra, subjetiva (A). O risco integral fica para casos excepcionais, como dano nuclear e ambiental (D). Pela dupla garantia (STF, Tema 940), a vítima processa o Estado, não o agente, que responde depois em ação de regresso se houver dolo ou culpa (E).",
+    "artigo": "CF, art. 37, § 6º"
+  }
+]

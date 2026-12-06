@@ -1,0 +1,681 @@
+[
+ {
+  "id": "F01-01",
+  "ficha": "01",
+  "frente": "PEC na CF: quem propõe?",
+  "verso": "1/3 da Câmara ou do Senado; Presidente da República; mais da metade das Assembleias Legislativas (cada uma por maioria relativa).",
+  "artigo": "CF, art. 60"
+ },
+ {
+  "id": "F01-02",
+  "ficha": "01",
+  "frente": "PEC na CF: votação",
+  "verso": "2 turnos em cada Casa, 3/5 dos votos. Não vai à sanção: promulgada pelas Mesas.",
+  "artigo": "CF, art. 60"
+ },
+ {
+  "id": "F01-03",
+  "ficha": "01",
+  "frente": "Iniciativa popular federal x Pará",
+  "verso": "Federal: 1% do eleitorado nacional, em 5 Estados, 0,3% em cada. Pará: 0,5% do eleitorado estadual.",
+  "artigo": "CF, art. 61; CE, art. 8º"
+ },
+ {
+  "id": "F01-04",
+  "ficha": "01",
+  "frente": "Urgência constitucional: prazo",
+  "verso": "45 dias; depois tranca a pauta. Não corre no recesso e não vale para códigos.",
+  "artigo": "CF, art. 64"
+ },
+ {
+  "id": "F01-05",
+  "ficha": "01",
+  "frente": "Sanção tácita e veto: prazos",
+  "verso": "Silêncio por 15 dias úteis = sanção. Veto em até 15 dias úteis, motivos comunicados em 48 horas.",
+  "artigo": "CF, art. 66"
+ },
+ {
+  "id": "F01-06",
+  "ficha": "01",
+  "frente": "Apreciação do veto na CF",
+  "verso": "30 dias; derrubada pela maioria absoluta em votação aberta (EC 76/2013).",
+  "artigo": "CF, art. 66"
+ },
+ {
+  "id": "F01-07",
+  "ficha": "01",
+  "frente": "Projeto de lei rejeitado x PEC rejeitada",
+  "verso": "Projeto: reapresentado na mesma sessão legislativa por maioria absoluta. PEC: nunca na mesma sessão.",
+  "artigo": "CF, arts. 60 e 67"
+ },
+ {
+  "id": "F02-01",
+  "ficha": "02",
+  "frente": "ALEPA: número de deputados e quóruns",
+  "verso": "41 deputados. Maioria absoluta = 21; 3/5 = 25; 2/3 = 28.",
+  "artigo": "RI-ALEPA, art. 1º"
+ },
+ {
+  "id": "F02-02",
+  "ficha": "02",
+  "frente": "ALEPA: períodos do ano legislativo",
+  "verso": "2/2 a 30/6 e 1/8 a 20/12. Recesso: julho e 21/12 a 1/2.",
+  "artigo": "RI-ALEPA, art. 1º"
+ },
+ {
+  "id": "F02-03",
+  "ficha": "02",
+  "frente": "Sessões ordinárias da ALEPA",
+  "verso": "Uma por dia, de terça a quinta, a partir das 9h.",
+  "artigo": "RI-ALEPA, art. 2º"
+ },
+ {
+  "id": "F02-04",
+  "ficha": "02",
+  "frente": "Prazo para posse do deputado",
+  "verso": "30 dias, prorrogável por igual período a pedido do interessado.",
+  "artigo": "RI-ALEPA, art. 3º"
+ },
+ {
+  "id": "F02-05",
+  "ficha": "02",
+  "frente": "Mesa Diretora da ALEPA: composição",
+  "verso": "7 membros: Presidente, 1º e 2º Vice-Presidentes e 1º a 4º Secretários. Mandato de 2 anos.",
+  "artigo": "RI-ALEPA, arts. 23 a 26"
+ },
+ {
+  "id": "F02-06",
+  "ficha": "02",
+  "frente": "Eleição da Mesa: quórum",
+  "verso": "Maioria absoluta no 1º escrutínio; maioria simples no 2º, presente a maioria absoluta. Empate: mais legislaturas, depois o mais idoso.",
+  "artigo": "RI-ALEPA, arts. 4º a 9º"
+ },
+ {
+  "id": "F02-07",
+  "ficha": "02",
+  "frente": "Membro da Mesa perde o lugar quando...",
+  "verso": "Falta a 5 reuniões ordinárias consecutivas sem causa justificada.",
+  "artigo": "RI-ALEPA, arts. 23 a 26"
+ },
+ {
+  "id": "F03-01",
+  "ficha": "03",
+  "frente": "Rejeição de veto na ALEPA",
+  "verso": "Escrutínio secreto (na CF, voto aberto desde 2013).",
+  "artigo": "Ficha 03"
+ },
+ {
+  "id": "F03-02",
+  "ficha": "03",
+  "frente": "Delegação ao Governador",
+  "verso": "Decreto legislativo (na CF, resolução).",
+  "artigo": "Ficha 03"
+ },
+ {
+  "id": "F03-03",
+  "ficha": "03",
+  "frente": "Lei complementar na ALEPA",
+  "verso": "Dois turnos, votação nominal, interstício de 5 sessões. Interstício comum: 2 sessões.",
+  "artigo": "Ficha 03"
+ },
+ {
+  "id": "F03-04",
+  "ficha": "03",
+  "frente": "Urgência por requerimento x urgência urgentíssima",
+  "verso": "Urgência: 1/3 dos membros. Urgentíssima: maioria absoluta pede e maioria absoluta aprova.",
+  "artigo": "Ficha 03"
+ },
+ {
+  "id": "F03-05",
+  "ficha": "03",
+  "frente": "Emendas: quem pode apresentar?",
+  "verso": "1º turno: qualquer Deputado. 2º turno e destaque de parte: 1/10. Matéria urgente: 1/5.",
+  "artigo": "Ficha 03"
+ },
+ {
+  "id": "F03-06",
+  "ficha": "03",
+  "frente": "Decreto legislativo e resolução: promulgação",
+  "verso": "Pela Mesa, em até duas sessões.",
+  "artigo": "Ficha 03"
+ },
+ {
+  "id": "F04-01",
+  "ficha": "04",
+  "frente": "Sessão legislativa: CF x Pará",
+  "verso": "CF: 2/2 a 17/7 e 1/8 a 22/12. Pará: 2/2 a 30/6 e 1/8 a 20/12.",
+  "artigo": "Ficha 04, quadro CF x Pará"
+ },
+ {
+  "id": "F04-02",
+  "ficha": "04",
+  "frente": "PEC estadual: quem propõe?",
+  "verso": "1/3 dos Deputados; Governador; TJ; mais da metade das Câmaras de Vereadores; iniciativa popular.",
+  "artigo": "Ficha 04, quadro CF x Pará"
+ },
+ {
+  "id": "F04-03",
+  "ficha": "04",
+  "frente": "Iniciativa popular no Pará",
+  "verso": "0,5% do eleitorado estadual; 5 Municípios (lei) ou 10 (PEC); 0,3% em cada.",
+  "artigo": "Ficha 04, quadro CF x Pará"
+ },
+ {
+  "id": "F04-04",
+  "ficha": "04",
+  "frente": "Urgência no Pará: quem pede?",
+  "verso": "Governador, Presidente da Assembleia e Presidente do TJ (45 dias).",
+  "artigo": "Ficha 04, quadro CF x Pará"
+ },
+ {
+  "id": "F04-05",
+  "ficha": "04",
+  "frente": "TCE e TCM do Pará",
+  "verso": "7 Conselheiros cada: 3 indicados pelo Governador, 4 pela Assembleia. (TCU: 9 Ministros.)",
+  "artigo": "Ficha 04, quadro CF x Pará"
+ },
+ {
+  "id": "F04-06",
+  "ficha": "04",
+  "frente": "Ausência do Governador",
+  "verso": "Da Capital (região metropolitana de Belém) por mais de 15 dias consecutivos depende da Assembleia.",
+  "artigo": "Ficha 04, quadro CF x Pará"
+ },
+ {
+  "id": "F04-07",
+  "ficha": "04",
+  "frente": "Medida provisória no Pará",
+  "verso": "Não existe no rol do art. 102 da CE.",
+  "artigo": "Ficha 04, quadro CF x Pará"
+ },
+ {
+  "id": "F05-01",
+  "ficha": "05",
+  "frente": "Suspensão de direitos políticos na improbidade",
+  "verso": "14 anos (art. 9º, enriquecimento ilícito) e 12 anos (art. 10, dano ao erário). Art. 11: não tem.",
+  "artigo": "Lei 8.429/92"
+ },
+ {
+  "id": "F05-02",
+  "ficha": "05",
+  "frente": "Prescrição: improbidade x anticorrupção",
+  "verso": "Improbidade: 8 anos. Lei Anticorrupção: 5 anos.",
+  "artigo": "Leis 8.429/92 e 12.846/13"
+ },
+ {
+  "id": "F05-03",
+  "ficha": "05",
+  "frente": "Multa da Lei Anticorrupção",
+  "verso": "0,1% a 20% do faturamento bruto.",
+  "artigo": "Lei 12.846/13"
+ },
+ {
+  "id": "F05-04",
+  "ficha": "05",
+  "frente": "Acordo de leniência",
+  "verso": "Reduz a multa em até 2/3 e não dispensa a reparação do dano.",
+  "artigo": "Lei 12.846/13"
+ },
+ {
+  "id": "F05-05",
+  "ficha": "05",
+  "frente": "Responsabilidade na Lei 12.846",
+  "verso": "Objetiva da empresa; subjetiva dos dirigentes.",
+  "artigo": "Lei 12.846/13"
+ },
+ {
+  "id": "F05-06",
+  "ficha": "05",
+  "frente": "Improbidade culposa existe?",
+  "verso": "Não. A improbidade culposa por dano ao erário não existe mais.",
+  "artigo": "Lei 8.429/92"
+ },
+ {
+  "id": "F06-01",
+  "ficha": "06",
+  "frente": "Mandado de segurança: prazo",
+  "verso": "120 dias da ciência do ato.",
+  "artigo": "Lei 12.016/09, art. 23"
+ },
+ {
+  "id": "F06-02",
+  "ficha": "06",
+  "frente": "Concurso público: validade",
+  "verso": "Até 2 anos, prorrogável uma vez por igual período.",
+  "artigo": "CF, art. 37, III"
+ },
+ {
+  "id": "F06-03",
+  "ficha": "06",
+  "frente": "Estabilidade x vitaliciedade",
+  "verso": "Estabilidade: 3 anos com avaliação especial. Vitaliciedade de juiz e promotor: 2 anos.",
+  "artigo": "CF, art. 41"
+ },
+ {
+  "id": "F06-04",
+  "ficha": "06",
+  "frente": "Ação popular: quem propõe e prescrição",
+  "verso": "Só o cidadão (eleitor); prescreve em 5 anos.",
+  "artigo": "Lei 4.717/65"
+ },
+ {
+  "id": "F06-05",
+  "ficha": "06",
+  "frente": "CPI: criação",
+  "verso": "Requerimento de 1/3 dos membros, fato determinado e prazo certo.",
+  "artigo": "CF, art. 58, § 3º"
+ },
+ {
+  "id": "F06-06",
+  "ficha": "06",
+  "frente": "Quóruns no STF (controle concentrado)",
+  "verso": "Sessão: 8 Ministros. Declarar inconstitucionalidade: maioria absoluta (6). Modulação e súmula vinculante: 2/3 (8).",
+  "artigo": "Lei 9.868/99"
+ },
+ {
+  "id": "F06-07",
+  "ficha": "06",
+  "frente": "ADPF: características",
+  "verso": "Subsidiária; alcança lei municipal e norma anterior a 1988.",
+  "artigo": "Lei 9.882/99"
+ },
+ {
+  "id": "F06-08",
+  "ficha": "06",
+  "frente": "Intervenção: apreciação do decreto",
+  "verso": "Federal: Congresso em 24 horas. Estadual em Município: Assembleia em 24 horas.",
+  "artigo": "CF, arts. 34 e 35"
+ },
+ {
+  "id": "F06-09",
+  "ficha": "06",
+  "frente": "Legitimados da ADI",
+  "verso": "9: Presidente; Mesas do Senado, da Câmara e de Assembleia; Governador; PGR; Conselho Federal da OAB; partido com representação no Congresso; confederação sindical ou entidade de classe nacional.",
+  "artigo": "CF, art. 103"
+ },
+ {
+  "id": "F07A-01",
+  "ficha": "07A",
+  "frente": "Criada x autorizada por lei",
+  "verso": "Autarquia é criada por lei. Empresa pública, sociedade de economia mista e fundação são autorizadas.",
+  "artigo": "CF, art. 37, XIX"
+ },
+ {
+  "id": "F07A-02",
+  "ficha": "07A",
+  "frente": "Empresa pública x sociedade de economia mista",
+  "verso": "EP: capital 100% público, qualquer forma. SEM: maioria do capital votante público, sempre S.A.",
+  "artigo": "Ficha 07A"
+ },
+ {
+  "id": "F07A-03",
+  "ficha": "07A",
+  "frente": "OS x OSCIP",
+  "verso": "OS: contrato de gestão, qualificação discricionária. OSCIP: termo de parceria, vinculada.",
+  "artigo": "Leis 9.637/98 e 9.790/99"
+ },
+ {
+  "id": "F07A-04",
+  "ficha": "07A",
+  "frente": "Elementos do ato: vinculados x discricionários",
+  "verso": "Competência, finalidade e forma: vinculados. Motivo e objeto: podem ser discricionários.",
+  "artigo": "Ficha 07A"
+ },
+ {
+  "id": "F07A-05",
+  "ficha": "07A",
+  "frente": "Anulação x revogação",
+  "verso": "Anulação: ilegalidade, administração ou Judiciário, ex tunc. Revogação: conveniência, só a administração, ex nunc.",
+  "artigo": "Ficha 07A"
+ },
+ {
+  "id": "F07A-06",
+  "ficha": "07A",
+  "frente": "Decadência para anular atos favoráveis",
+  "verso": "5 anos, salvo má-fé.",
+  "artigo": "Lei 9.784/99, art. 54; Lei 8.972/2020, art. 67"
+ },
+ {
+  "id": "F07A-07",
+  "ficha": "07A",
+  "frente": "O que se convalida?",
+  "verso": "Vício de competência (não exclusiva) e de forma (não essencial).",
+  "artigo": "Ficha 07A"
+ },
+ {
+  "id": "F07A-08",
+  "ficha": "07A",
+  "frente": "Abuso de autoridade: inabilitação",
+  "verso": "1 a 5 anos; depende de reincidência e declaração motivada na sentença.",
+  "artigo": "Lei 13.869/2019"
+ },
+ {
+  "id": "F07B-01",
+  "ficha": "07B",
+  "frente": "Lei 5.810: penalidade mais leve e suspensão",
+  "verso": "Repreensão (não advertência). Suspensão até 90 dias.",
+  "artigo": "Lei 5.810/94"
+ },
+ {
+  "id": "F07B-02",
+  "ficha": "07B",
+  "frente": "Prescrição disciplinar no Pará",
+  "verso": "180 dias, 2 anos e 5 anos.",
+  "artigo": "Lei 5.810/94"
+ },
+ {
+  "id": "F07B-03",
+  "ficha": "07B",
+  "frente": "Posse e exercício (Lei 5.810)",
+  "verso": "30 dias cada, prorrogáveis por 15.",
+  "artigo": "Lei 5.810/94"
+ },
+ {
+  "id": "F07B-04",
+  "ficha": "07B",
+  "frente": "Processo administrativo: Pará x federal",
+  "verso": "Pará: dias úteis, até duas instâncias. Federal: dias corridos, até três. Recurso 10 dias; reconsideração 5.",
+  "artigo": "Lei 8.972/2020; Lei 9.784/99"
+ },
+ {
+  "id": "F07B-05",
+  "ficha": "07B",
+  "frente": "PPP: valor e prazo",
+  "verso": "Mínimo R$ 10 milhões; prazo de 5 a 35 anos.",
+  "artigo": "Lei 11.079/2004"
+ },
+ {
+  "id": "F07B-06",
+  "ficha": "07B",
+  "frente": "Encampação x caducidade",
+  "verso": "Encampação: interesse público, lei e indenização prévia. Caducidade: falta da concessionária.",
+  "artigo": "Lei 8.987/95"
+ },
+ {
+  "id": "F07B-07",
+  "ficha": "07B",
+  "frente": "Ouvidoria: prazo de resposta",
+  "verso": "30 dias, prorrogável uma vez por igual período.",
+  "artigo": "Lei 13.460/2017"
+ },
+ {
+  "id": "F08-01",
+  "ficha": "08",
+  "frente": "Prazos de envio: Pará x União",
+  "verso": "Pará: PPA 31/8, LDO 30/4, LOA 30/9. União: PPA 31/8, LDO 15/4, LOA 31/8.",
+  "artigo": "CE, art. 204; ADCT, art. 35"
+ },
+ {
+  "id": "F08-02",
+  "ficha": "08",
+  "frente": "Despesa com pessoal (LRF)",
+  "verso": "União 50%; Estados 60% (Legislativo com TCE 3%, Judiciário 6%, MP 2%, Executivo 49%); Municípios 60% (Legislativo 6%, Executivo 54%).",
+  "artigo": "LRF"
+ },
+ {
+  "id": "F08-03",
+  "ficha": "08",
+  "frente": "Limites de alerta e prudencial",
+  "verso": "Alerta: 90% do limite. Prudencial: 95%.",
+  "artigo": "LRF"
+ },
+ {
+  "id": "F08-04",
+  "ficha": "08",
+  "frente": "RREO x RGF",
+  "verso": "RREO: bimestral. RGF: quadrimestral. Ambos até 30 dias depois do período.",
+  "artigo": "LRF"
+ },
+ {
+  "id": "F08-05",
+  "ficha": "08",
+  "frente": "ARO",
+  "verso": "A partir do 10º dia do exercício; quitada até 10/12; proibida no último ano de mandato.",
+  "artigo": "LRF"
+ },
+ {
+  "id": "F08-06",
+  "ficha": "08",
+  "frente": "Fim de mandato (LRF)",
+  "verso": "Nulo ato que aumente despesa com pessoal nos 180 dias anteriores ao fim do mandato.",
+  "artigo": "LRF, art. 21"
+ },
+ {
+  "id": "F08-07",
+  "ficha": "08",
+  "frente": "Emendas impositivas no Pará",
+  "verso": "1,2% da receita líquida de impostos, em saúde e educação.",
+  "artigo": "CE, art. 204-A"
+ },
+ {
+  "id": "F08-08",
+  "ficha": "08",
+  "frente": "Créditos adicionais",
+  "verso": "Suplementar: reforça. Especial: despesa nova. Extraordinário: urgente e imprevisível (Estados: decreto).",
+  "artigo": "Lei 4.320, arts. 40 a 46"
+ },
+ {
+  "id": "F08-09",
+  "ficha": "08",
+  "frente": "Duodécimos",
+  "verso": "Entregues até o dia 20 de cada mês.",
+  "artigo": "CF, art. 168"
+ },
+ {
+  "id": "F09-01",
+  "ficha": "09",
+  "frente": "Fechos",
+  "verso": "Respeitosamente: superior. Atenciosamente: mesma hierarquia ou inferior.",
+  "artigo": "Manual de Redação, 2018"
+ },
+ {
+  "id": "F09-02",
+  "ficha": "09",
+  "frente": "Margens do padrão ofício",
+  "verso": "Esquerda 3 cm, direita 1,5 cm, superior e inferior 2 cm.",
+  "artigo": "Manual de Redação, 2018"
+ },
+ {
+  "id": "F09-03",
+  "ficha": "09",
+  "frente": "Fonte do padrão ofício",
+  "verso": "Calibri ou Carlito; 12 no texto, 11 nas citações, 10 nas notas.",
+  "artigo": "Manual de Redação, 2018"
+ },
+ {
+  "id": "F09-04",
+  "ficha": "09",
+  "frente": "Dígito-terminal: 286.415",
+  "verso": "28 - 64 - 15. Primário: 15 (o último par).",
+  "artigo": "Ficha 09"
+ },
+ {
+  "id": "F09-05",
+  "ficha": "09",
+  "frente": "Métodos diretos x indiretos",
+  "verso": "Diretos: alfabético, geográfico, variadex. Indiretos: numéricos.",
+  "artigo": "Ficha 09"
+ },
+ {
+  "id": "F09-06",
+  "ficha": "09",
+  "frente": "5W2H",
+  "verso": "What, Why, Where, When, Who; How, How much.",
+  "artigo": "Ficha 09"
+ },
+ {
+  "id": "F09-07",
+  "ficha": "09",
+  "frente": "Eficiência, eficácia, efetividade",
+  "verso": "Recursos bem usados; meta atingida; impacto real na sociedade.",
+  "artigo": "Ficha 09"
+ },
+ {
+  "id": "F10-01",
+  "ficha": "10",
+  "frente": "Assinatura digital garante...",
+  "verso": "Autenticidade, integridade e não repúdio. Não garante confidencialidade.",
+  "artigo": "Ficha 10"
+ },
+ {
+  "id": "F10-02",
+  "ficha": "10",
+  "frente": "Vírus x worm",
+  "verso": "Vírus precisa de hospedeiro; worm se replica sozinho pela rede.",
+  "artigo": "Ficha 10"
+ },
+ {
+  "id": "F10-03",
+  "ficha": "10",
+  "frente": "Backup incremental x diferencial",
+  "verso": "Incremental: desde o último backup de qualquer tipo. Diferencial: desde o último completo.",
+  "artigo": "Ficha 10"
+ },
+ {
+  "id": "F10-04",
+  "ficha": "10",
+  "frente": "Dado anonimizado é dado pessoal?",
+  "verso": "Não, salvo se a anonimização puder ser revertida.",
+  "artigo": "LGPD, art. 5º"
+ },
+ {
+  "id": "F10-05",
+  "ficha": "10",
+  "frente": "Órgão público e sanções da ANPD",
+  "verso": "Não leva multa, mas leva as demais sanções.",
+  "artigo": "LGPD"
+ },
+ {
+  "id": "F10-06",
+  "ficha": "10",
+  "frente": "Assédio sexual x moral",
+  "verso": "Sexual pode ocorrer com um só ato; o moral, em regra, exige repetição.",
+  "artigo": "Ficha 10"
+ },
+ {
+  "id": "F11-01",
+  "ficha": "11",
+  "frente": "Haver = existir",
+  "verso": "Impessoal, sempre no singular: Havia muitos candidatos.",
+  "artigo": "Ficha 11"
+ },
+ {
+  "id": "F11-02",
+  "ficha": "11",
+  "frente": "Verbo + SE",
+  "verso": "Apassivador concorda (Alugam-se casas). Indeterminação fica no singular (Precisa-se de servidores).",
+  "artigo": "Ficha 11"
+ },
+ {
+  "id": "F11-03",
+  "ficha": "11",
+  "frente": "Visar (objetivar), assistir (ver), preferir",
+  "verso": "Visar a; assistir a; preferir algo a algo.",
+  "artigo": "Ficha 11"
+ },
+ {
+  "id": "F11-04",
+  "ficha": "11",
+  "frente": "Crase: teste do masculino",
+  "verso": "Trocou por masculino e virou \"ao\"? Tem crase.",
+  "artigo": "Ficha 11"
+ },
+ {
+  "id": "F11-05",
+  "ficha": "11",
+  "frente": "Discurso direto para indireto",
+  "verso": "Presente vira imperfeito; futuro do presente vira futuro do pretérito; amanhã vira no dia seguinte.",
+  "artigo": "Ficha 11"
+ },
+ {
+  "id": "F12-01",
+  "ficha": "12",
+  "frente": "Negação de p → q",
+  "verso": "p e não q (MANÉ).",
+  "artigo": "Ficha 12"
+ },
+ {
+  "id": "F12-02",
+  "ficha": "12",
+  "frente": "Equivalências de p → q",
+  "verso": "~q → ~p (contrapositiva) e ~p ou q (NEyMAR).",
+  "artigo": "Ficha 12"
+ },
+ {
+  "id": "F12-03",
+  "ficha": "12",
+  "frente": "Negação de \"todo\" e \"nenhum\"",
+  "verso": "Todo A é B: algum A não é B. Nenhum A é B: algum A é B.",
+  "artigo": "Ficha 12"
+ },
+ {
+  "id": "F12-04",
+  "ficha": "12",
+  "frente": "Linhas da tabela-verdade",
+  "verso": "2 elevado a n (n = proposições simples).",
+  "artigo": "Ficha 12"
+ },
+ {
+  "id": "F12-05",
+  "ficha": "12",
+  "frente": "Aumentos e descontos sucessivos",
+  "verso": "Multiplique os fatores, nunca some: +20% e -20% = 0,96 (cai 4%).",
+  "artigo": "Ficha 12"
+ },
+ {
+  "id": "F13-01",
+  "ficha": "13",
+  "frente": "Ctrl + B",
+  "verso": "Word: salvar. Writer: negrito.",
+  "artigo": "Ficha 13"
+ },
+ {
+  "id": "F13-02",
+  "ficha": "13",
+  "frente": "Shift + Delete",
+  "verso": "Exclui sem passar pela Lixeira.",
+  "artigo": "Ficha 13"
+ },
+ {
+  "id": "F13-03",
+  "ficha": "13",
+  "frente": "SMTP, POP3, IMAP",
+  "verso": "SMTP envia; POP3 recebe e baixa; IMAP recebe e mantém no servidor.",
+  "artigo": "Ficha 13"
+ },
+ {
+  "id": "F13-04",
+  "ficha": "13",
+  "frente": "CONT.NÚM x CONT.VALORES",
+  "verso": "CONT.NÚM conta números; CONT.VALORES conta células não vazias.",
+  "artigo": "Ficha 13"
+ },
+ {
+  "id": "F13-05",
+  "ficha": "13",
+  "frente": "F5 x Shift + F5 (PowerPoint)",
+  "verso": "F5: do primeiro slide. Shift + F5: do slide atual.",
+  "artigo": "Ficha 13"
+ },
+ {
+  "id": "F14-01",
+  "ficha": "14",
+  "frente": "Dimensões e o lema francês",
+  "verso": "1ª Liberdade, 2ª Igualdade, 3ª Fraternidade.",
+  "artigo": "Ficha 14"
+ },
+ {
+  "id": "F14-02",
+  "ficha": "14",
+  "frente": "Tratado de direitos humanos com status de emenda",
+  "verso": "Dois turnos, 3/5, em cada Casa do Congresso.",
+  "artigo": "CF, art. 5º, § 3º"
+ },
+ {
+  "id": "F14-03",
+  "ficha": "14",
+  "frente": "Marcos históricos",
+  "verso": "1215 Magna Carta; 1789 Declaração francesa; 1917/1919 México e Weimar; 1948 DUDH; 1993 Viena.",
+  "artigo": "Ficha 14"
+ }
+]
