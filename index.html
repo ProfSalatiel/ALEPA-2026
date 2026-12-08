@@ -144,7 +144,7 @@ nav.tabs a[aria-current=page]{color:var(--red)}
 <section class="view" id="v-inicio">
   <div class="card" style="display:flex;align-items:center;gap:14px">
     <div class="count" id="dias">0</div>
-    <div><b id="diasTxt">dias para a prova</b><div class="mute">13/12/2026, 50 questões em 3 horas. Meta: 40 acertos e 70% em cada bloco.</div></div>
+    <div><b id="diasTxt">dias para a prova</b><div class="mute">13/12/2026, 50 questões em 3 horas, cada uma vale 0,2 ponto. Meta: 42 acertos (nota 8,4). Mínimo do edital: 30 acertos (nota 6,0).</div></div>
   </div>
   <div class="stats">
     <div class="stat"><b id="sHoje">0</b><span>hoje</span></div>
@@ -293,7 +293,8 @@ nav.tabs a[aria-current=page]{color:var(--red)}
   <div id="provaInicio">
     <h2>Modo Prova</h2>
     <div class="card">
-      <p>50 questões na proporção da ALEPA: Português 10, Legislação e Ética 10, Informática 5, Raciocínio Lógico 5 e Conhecimentos Específicos 20 (peso 2).</p>
+      <p>50 questões na proporção da ALEPA: Português 10, Legislação e Ética 10, Informática 5, Raciocínio Lógico 5 e Conhecimentos Específicos 20. Todas valem o mesmo: 0,2 ponto cada, total de 10 pontos.</p>
+      <p>Metas: 42 acertos no total. Por bloco: Português 9/10, Legislação 9/10, Informática 4/5, Raciocínio Lógico 3/5 e Específicos 17/20.</p>
       <p>Cronômetro de 3 horas, sem correção até entregar. Dá para ir e voltar entre as questões e marcar "revisar depois".</p>
       <p class="mute" id="provaAviso"></p>
     </div>
@@ -380,7 +381,7 @@ nav.tabs a[aria-current=page]{color:var(--red)}
     <div class="stat"><b id="dTot">0</b><span>respondidas</span></div>
     <div class="stat"><b id="dPct">-</b><span>acerto geral</span></div>
   </div>
-  <p class="mute">Verde: 70% ou mais. Amarelo: de 50% a 69%. Vermelho: abaixo de 50%. Conta todas as tentativas.</p>
+  <p class="mute">Verde: 84% ou mais (ritmo da meta de 42). Amarelo: de 60% a 83%. Vermelho: abaixo de 60% (ritmo abaixo do mínimo de 30). Conta todas as tentativas.</p>
   <h3>Por bloco</h3><div id="dBloco"></div>
   <h3>Top 5 assuntos mais fracos</h3><div id="dFracos"></div>
   <h3>Evolução diária</h3><div id="dEvol"></div>
@@ -715,8 +716,8 @@ function renderResultado() {
   $("#rPct").textContent = n ? p + "%" : "-";
   $("#rPct").className = "big-res " + (p >= 70 ? "ok-t" : p >= 50 ? "warn-t" : "bad-t");
   $("#rAc").textContent = `${ac} acerto${ac === 1 ? "" : "s"} em ${n} questõe${n === 1 ? "" : "s"}` + (n < R.total ? ` (encerrado antes, de ${R.total})` : "");
-  $("#rMeta").textContent = !n ? "Nenhuma questão respondida." : p >= 70 ? "Meta de 70% batida." : "Abaixo da meta de 70%.";
-  $("#rMeta").className = p >= 70 ? "ok-t" : "bad-t";
+  $("#rMeta").textContent = !n ? "Nenhuma questão respondida." : p >= 84 ? "Meta de 84% batida (ritmo de 42 acertos)." : "Abaixo da meta de 84% (ritmo de 42 acertos).";
+  $("#rMeta").className = p >= 84 ? "ok-t" : "bad-t";
   const tempo = R.itens.reduce((a, it) => a + it.s, 0);
   $("#rExtra").textContent = n ? `${inseg} acerto${inseg === 1 ? "" : "s"} inseguro${inseg === 1 ? "" : "s"} (chute). Tempo médio: ${mmss(tempo / n)} por questão.` : "";
   const rever = R.itens.filter(it => !it.ok || it.c);
@@ -801,6 +802,11 @@ $("#cBaixar").addEventListener("click", () => {
 
 /* ---------- modo prova ---------- */
 const BLOCOS = [["Português", 10], ["Legislação e Ética", 10], ["Informática", 5], ["RL", 5], ["Específicos", 20]];
+const METABLOCO = { "Português": 9, "Legislação e Ética": 9, "Informática": 4, "RL": 3, "Específicos": 17 };
+const META_GERAL = 42, MINIMO = 30, VALOR_Q = 0.2;
+const nota1 = ac => (ac * VALOR_Q).toFixed(1).replace(".", ",");
+/* meta do bloco; se a prova tiver menos questões no bloco (banco incompleto), proporcional */
+const metaDoBloco = (b, n) => { const tot = BLOCOS.find(x => x[0] === b)[1]; return n >= tot ? METABLOCO[b] : Math.ceil(METABLOCO[b] * n / tot); };
 const NOMEBLOCO = { "Português": "Português", "Legislação e Ética": "Legislação e Ética", "Informática": "Informática", "RL": "Raciocínio Lógico", "Específicos": "Conhecimentos Específicos" };
 const PKEY = "alepa-prova-atual";
 const DURACAO = 3 * 3600;
@@ -900,18 +906,21 @@ function renderProvaRes() {
   const P = ultimaProva, n = P.itens.length;
   const ok = it => it.m && it.m === QI[it.id].correta;
   const ac = P.itens.filter(ok).length;
-  let nota = 0, max = 0;
-  for (const it of P.itens) { const w = it.b === "Específicos" ? 2 : 1; max += w; if (ok(it)) nota += w; }
-  $("#prAc").textContent = ac + "/" + n;
-  $("#prAc").className = "big-res " + (ac >= 40 ? "ok-t" : pct(ac, n) >= 70 ? "warn-t" : "bad-t");
-  $("#prAcTxt").textContent = `Nota ponderada: ${nota} de ${max} pontos (Específicos valem 2).`;
-  $("#prMeta").textContent = n < 50 ? `Prova com ${n} questões (banco incompleto). Proporcional à meta de 40: ${Math.ceil(n * 0.8)}.` : ac >= 40 ? `Meta de 40 acertos batida (${ac - 40 >= 0 ? "+" + (ac - 40) : ac - 40}).` : `Faltaram ${40 - ac} acertos para a meta de 40.`;
-  $("#prMeta").className = (n < 50 ? ac >= Math.ceil(n * 0.8) : ac >= 40) ? "ok-t" : "bad-t";
+  const minimo = n < 50 ? Math.ceil(n * MINIMO / 50) : MINIMO, metaG = n < 50 ? Math.ceil(n * META_GERAL / 50) : META_GERAL;
+  $("#prAc").textContent = ac + " acertos de " + n;
+  $("#prAc").className = "big-res " + (ac >= metaG ? "ok-t" : ac >= minimo ? "warn-t" : "bad-t");
+  const esp = P.itens.filter(it => it.b === "Específicos"), espAc = esp.filter(ok).length;
+  $("#prAcTxt").innerHTML = `Nota ${nota1(ac)} de ${nota1(n)}` + (ac < minimo ? ` · <b class="bad-t">abaixo do mínimo</b> (${nota1(minimo)}, ${minimo} acertos)` : "") +
+    (esp.length ? `<br><span style="font-size:15px">Específicos: ${espAc} de ${esp.length}, nota ${nota1(espAc)} de ${nota1(esp.length)} (1º critério de desempate)</span>` : "");
+  $("#prMeta").textContent = (n < 50 ? `Prova com ${n} questões (banco incompleto); meta proporcional: ${metaG}. ` : "") +
+    (ac >= metaG ? `Meta de ${metaG} acertos batida (+${ac - metaG}).` : `Faltaram ${metaG - ac} acertos para a meta de ${metaG}.`);
+  $("#prMeta").className = ac >= metaG ? "ok-t" : "bad-t";
   $("#prExtra").textContent = `Tempo usado: ${Math.floor(P.gasto / 3600)}h${pad(Math.floor(P.gasto % 3600 / 60))}min. Tempo médio: ${mmss(P.gasto / Math.max(n, 1))} por questão. Em branco: ${P.itens.filter(it => !it.m).length}.`;
   $("#prBlocos").innerHTML = BLOCOS.map(([b]) => {
     const its = P.itens.filter(it => it.b === b); if (!its.length) return "";
     const a = its.filter(ok).length;
-    return linhaMetrica(NOMEBLOCO[b], a, its.length, `${a} de ${its.length}` + (pct(a, its.length) >= 70 ? " · bateu 70%" : " · abaixo de 70%"));
+    const m = metaDoBloco(b, its.length);
+    return linhaMetrica(NOMEBLOCO[b], a, its.length, `${a} de ${its.length} · meta ${m}` + (a >= m ? " · bateu a meta" : ` · faltaram ${m - a}`));
   }).join("");
   const rever = P.itens.filter(it => !ok(it) || it.c);
   $("#prErrTit").hidden = $("#prRev").hidden = !rever.length;
@@ -924,7 +933,7 @@ function cartaoBranco(q, k) {
 }
 
 /* ---------- métricas ---------- */
-function cor(p) { return p >= 70 ? "g" : p >= 50 ? "y" : "r"; }
+function cor(p) { return p >= 84 ? "g" : p >= 60 ? "y" : "r"; }
 function linhaMetrica(nome, a, n, sub) {
   const p = pct(a, n);
   return `<div class="mrow"><span class="nm">${esc(nome)}</span><span class="vl ${n ? cor(p) : ""}">${n ? p + "%" : "-"}</span>
@@ -1008,7 +1017,7 @@ function renderPainel() {
   $("#dTot").textContent = rs.length;
   $("#dPct").textContent = rs.length ? pct(rs.filter(r => r.ok).length, rs.length) + "%" : "-";
   const gb = agrupar(q => q.bloco);
-  $("#dBloco").innerHTML = BLOCOS.map(([b]) => { const x = gb[b] || { a: 0, n: 0 }; return linhaMetrica(NOMEBLOCO[b], x.a, x.n); }).join("");
+  $("#dBloco").innerHTML = BLOCOS.map(([b]) => { const x = gb[b] || { a: 0, n: 0 }; return linhaMetrica(NOMEBLOCO[b], x.a, x.n, x.n ? `${x.a} de ${x.n} tentativas · meta ${pct(METABLOCO[b], BLOCOS.find(y => y[0] === b)[1])}%` : ""); }).join("");
   const ga = agrupar(q => "F" + q.ficha + "|" + q.assunto);
   const assuntos = Object.entries(ga).map(([k, x]) => ({ k, f: k.slice(1).split("|")[0], nome: k.split("|").slice(1).join("|"), ...x }));
   const fracos = assuntos.filter(x => x.n >= 2).sort((a, b) => a.a / a.n - b.a / b.n || b.n - a.n).slice(0, 5);
