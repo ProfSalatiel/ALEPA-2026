@@ -873,5 +873,103 @@
   "frente": "Inquilinato: números",
   "verso": "10 anos vênia conjugal; 30 meses denúncia vazia; 90 dias comprador; renovatória 5 anos de contrato e 3 no ramo.",
   "artigo": "Lei 8.245/1991"
+ },
+ {
+  "id": "F13-T01",
+  "ficha": "13",
+  "frente": "Teams: onde fica arquivo postado em canal?",
+  "verso": "No SharePoint (cada canal tem uma pasta na biblioteca do site da equipe).",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T02",
+  "ficha": "13",
+  "frente": "Teams: onde fica a gravação de reunião?",
+  "verso": "Reunião comum: OneDrive do organizador. Reunião de canal: SharePoint do canal.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T03",
+  "ficha": "13",
+  "frente": "Meet: onde fica a gravação?",
+  "verso": "Google Drive do organizador, pasta \"Google Meet\". Link por e-mail ao organizador e a quem gravou.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T04",
+  "ficha": "13",
+  "frente": "Teams: 3 tipos de canal",
+  "verso": "Padrão (todos da equipe), privado (alguns da equipe), compartilhado (gente de dentro e de fora da equipe).",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T05",
+  "ficha": "13",
+  "frente": "Teams: canal compartilhado aceita convidado?",
+  "verso": "Não. Convidado entra em canal padrão e privado.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T06",
+  "ficha": "13",
+  "frente": "Teams: o participante pode compartilhar tela ou gravar?",
+  "verso": "Não. Fala, vídeo e chat sim. Compartilhar, silenciar, remover e gravar: apresentador para cima.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T07",
+  "ficha": "13",
+  "frente": "Teams: o que só organizador e coorganizador fazem?",
+  "verso": "Gerenciar salas de grupo e alterar opções da reunião.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T08",
+  "ficha": "13",
+  "frente": "Teams: limites de equipe",
+  "verso": "25.000 membros e 1.000 canais por equipe.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T09",
+  "ficha": "13",
+  "frente": "Teams: salas de grupo",
+  "verso": "Reuniões de até 1.000 pessoas, até 50 salas.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T10",
+  "ficha": "13",
+  "frente": "Teams: reunião instantânea",
+  "verso": "Reunir agora.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T11",
+  "ficha": "13",
+  "frente": "Meet: tipos de acesso",
+  "verso": "Aberto (ninguém pede), Confiável (organização e convidados entram), Restrito (só convidados; o resto pede).",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T12",
+  "ficha": "13",
+  "frente": "Meet: o que dá para apresentar?",
+  "verso": "Uma guia, uma janela ou a tela inteira. Máximo de 10 apresentações simultâneas.",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T13",
+  "ficha": "13",
+  "frente": "Meet: a transcrição traz o chat?",
+  "verso": "Não, só a fala. Para guardar o chat, grave a reunião (arquivo .SBV).",
+  "artigo": "Ficha 13, item 12"
+ },
+ {
+  "id": "F13-T14",
+  "ficha": "13",
+  "frente": "Meet: coorganizadores",
+  "verso": "1 organizador por padrão, até 25 coorganizadores.",
+  "artigo": "Ficha 13, item 12"
  }
 ]
